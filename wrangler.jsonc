@@ -3,7 +3,14 @@
   "name": "byrwiki",
   "compatibility_date": "2026-05-15",
   "assets": {
-    "directory": "./public",
+    "directory": "./dist",
     "html_handling": "auto-trailing-slash"
+  },
+  "build": {
+    "command": "node scripts/build.mjs",
+    "watch_dir": [
+      "public",
+      "scripts"
+    ]
   }
 }

@@ -7,6 +7,7 @@
 /blog /legacy/blog/ 301
 /mail /legacy/mail/ 301
 /new /legacy/new/ 301
+/favicon.ico /legacy/favicon.ico 301
 /blog/* /legacy/blog/:splat 301
 /mail/* /legacy/mail/:splat 301
 /new/* /legacy/new/:splat 301
@@ -14,5 +15,3 @@
 /config/* /legacy/config/:splat 301
 /css/* /legacy/css/:splat 301
 /images/* /legacy/images/:splat 301
-/favicon.ico /legacy/favicon.ico 301
-/sitemap.xml /legacy/sitemap.xml 301
