@@ -1,4 +1,5 @@
 import { cp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { writeEditorialSite } from './editorial.mjs';
 
 const source = new URL('../public/', import.meta.url);
 const output = new URL('../dist/', import.meta.url);
@@ -7,6 +8,7 @@ const verificationFiles = new Set(['baidu_verify_Td7bVPrp1b.html']);
 
 await rm(output, { recursive: true, force: true });
 await cp(source, output, { recursive: true });
+await writeEditorialSite(output);
 
 for (const name of await readdir(output, { recursive: true })) {
   if (!name.endsWith('.html') || verificationFiles.has(name)) continue;

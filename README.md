@@ -1,6 +1,6 @@
 # BYR.WIKI
 
-BYR.WIKI 是澳洲本地服务、产品、实用平台与公共项目的推荐目录。站点源文件在 `public/`，构建输出在 `dist/`。旧版北邮人导航位于 `/legacy/`，原项目说明见 [旧站 README](public/legacy/README.md)。旧站源文件和提交历史可在 [迁移前的版本](https://github.com/byrwiki/byrwiki/tree/d1aabfbb4bbb1f8d5154fe9df22682f32635c877) 查看。
+BYR.WIKI 澳洲精选收录澳洲本地服务、产品选购、设计项目与公共平台的文章和指南。文章在 `scripts/articles.mjs`，页面模板在 `scripts/editorial.mjs`，样式及其他静态文件在 `public/`。构建输出在 `dist/`。旧版北邮人导航位于 `/legacy/`，原项目说明见 [旧站 README](public/legacy/README.md)。
 
 ## 本地开发
 
@@ -21,6 +21,10 @@ GitHub Actions 会在 `master` 更新后运行 `npm ci` 和 `npm run deploy`，�
 
 旧链接的迁移规则在 `public/_redirects`，旧留言和统计组件已停用。历史外部链接仍取决于原服务。
 
+## 新增文章
+
+在 `scripts/articles.mjs` 添加文章记录，填写发布日期、摘要、正文、对照表与官网来源。编辑 `scripts/editorial.mjs` 内的首页栏目，给新文章安排入口。构建自动生成文章页、网站地图、页面摘要和结构化数据。
+
 ## 访问统计
 
-Wrangler 构建会给 `public/` 中的每个 HTML 页面加入统一的 GA4 加载器，包含旧站和后续新增页面。新增页面使用带 `<head>` 的完整 HTML 文档即可。统计仅在 `byr.wiki` 和 `www.byr.wiki` 启用，测量 ID 在 `public/directory/analytics.js` 中维护。
+Wrangler 构建会给生成的文章和从 `public/` 发布的 HTML 页面加入统一的 GA4 加载器，包含旧站和后续新增页面。新增静态页面使用带 `<head>` 的完整 HTML 文档。统计在 `byr.wiki` 和 `www.byr.wiki` 启用，测量 ID 在 `public/directory/analytics.js` 中维护。
