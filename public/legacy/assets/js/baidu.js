@@ -713,7 +713,7 @@ var BaiduSuggestion = (function() {
                     }
                     var T = O("script");
                     T.setAttribute("charset", "gbk");
-                    T.src = "http://unionsug.baidu.com/su?wd=" + encodeURIComponent(U) + "&p=3&cb=BaiduSuggestion.callbacks.give" + S + "&t=" + V;
+                    T.src = "https://unionsug.baidu.com/su?wd=" + encodeURIComponent(U) + "&p=3&cb=BaiduSuggestion.callbacks.give" + S + "&t=" + V;
                     T.id = "bdSug_script";
                     document.body.appendChild(T)
                 },
@@ -846,7 +846,7 @@ var BaiduSuggestion = (function() {
         L(".bdSug_mo", "background:#36c;color:#fff");
         L(".bdSug_app", "padding:0;margin:0;background:#fff");
         L(".bdSug_pre", "padding:0;margin:0");
-        L(".bdsug_copy", "margin:0;background:transparent url(http://www.baidu.com/img/bd.gif) no-repeat;font-size:13px;color:#77c;text-decoration:none;padding:0 2px 0 16px;")
+        L(".bdsug_copy", "margin:0;background:transparent url(https://www.baidu.com/img/bd.gif) no-repeat;font-size:13px;color:#77c;text-decoration:none;padding:0 2px 0 16px;")
     }
     A();
     var H = document.body.getElementsByTagName("INPUT");

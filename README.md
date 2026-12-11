@@ -1,36 +1,22 @@
-# 关于 BYR.Wiki
+# BYR.WIKI
 
-网站正式上线日期为 2016 年 09 月 23 日 00:03 分，当前版本导航页作者：@夏小正 技术协助： iROCKBUNNY @Funlee 。新版导航作者：iROCKBUNNY。
+BYR.WIKI 正在重构为项目推荐网站。站点的静态发布目录为 `public/`。旧版北邮人导航位于 `/legacy/`，原项目说明见 [旧站 README](public/legacy/README.md)。旧站源文件和提交历史可在 [迁移前的版本](https://github.com/byrwiki/byrwiki/tree/d1aabfbb4bbb1f8d5154fe9df22682f32635c877) 查看。
 
-如果对这个网站感兴趣，可以 Fork 之后自行本地化处理，替换相应的网址即可，同时希望在相关页面中进行说明来源。也欢迎各位把修改后的网站地址分享给我，我也可以帮忙宣传一下的。
+## 本地开发
 
+需要 Node.js 22 或更高版本。
 
-# 网站数据
+```sh
+npm ci
+npm run dev
+```
 
-* 上线第 16 天，网站页面浏览量 PV 累计突破 100000+ ！单日最高访问的独立数 IP 突破 13000+ ！单日最高页面浏览量 PV 突破 28000+ ！平均每个用户访问时长超过 1 分 50 秒 ！平均页面停留时间超过 3 分 40 秒 ！
+浏览器打开 `http://localhost:8787/` 和 `http://localhost:8787/legacy/`。
 
-* 上线第 24 天，网站页面浏览量 PV 累计突破 170000+ ，日均访问用户超过 4000+ 人，平均每个用户访问时长由 1 分 50 秒提升到 2 分 04 秒，平均页面停留时间由 3 分 40 秒提升到 4 分 25 秒！
+## Cloudflare 发布
 
+在 Cloudflare Workers & Pages 中，将 Worker `byrwiki` 与 GitHub 的 `byrwiki/byrwiki` 仓库连接。生产分支使用 `master`，项目根目录为仓库根目录，Build command 留空，Deploy command 使用 `npm run deploy`。Workers Builds 安装依赖，Wrangler 根据 `wrangler.jsonc` 上传 `public/` 中的文件。Git 集成以外也可用 `npm run deploy` 手动发布，需要先登录有权限的 Cloudflare 账号。
 
-* 上线刚好一个月 (2016 年 10 月 23 日)，网站页面浏览量 PV 累计突破 20W+ ，平均每个用户访问时长由 2 分 04 秒提升到 2 分 10 秒，平均页面停留时间由 4 分 25 秒提升到 4 分 43 秒！同时，在 Github 上的开源项目，也已被 Star 43 次，被 Fork 27 次。
+先通过 Cloudflare 分配的 `workers.dev` 地址检查首页、`/legacy/` 和旧链接。在阿里云导出并核对完整 DNS 记录，确保 Cloudflare 中的邮箱及子域记录齐全，再把权威 nameserver 改为 Cloudflare 分配的两条记录。等区域生效后，在 Worker 的 **Settings → Domains & Routes** 添加 `byr.wiki` 和 `www.byr.wiki`。绑定时需处理与这两个主机名冲突的旧网站记录。生产域名验收后，再停用 GitHub Pages 的旧发布。
 
-* 从 2016 年 9 月 23 日到 2016 年 11 月 24 日晚 24:00 前，网站的部分数据为：网站累计的 PV （页面浏览量）：近 370000+；日均 PV：6200+；
-日均独立的 UV （访问用户）：3000+；
-平均每个页面访问时长超过：5 分 30 秒；
-平均每个用户的访问时超过：2 分 20 秒；
-回头访客占全部访问用户的： 67%；
-
-
-## 推荐阅读：
-
-[日均 PV 6000+ 北邮人导航网站上线两个月的 10 点思考](https://zhuanlan.zhihu.com/p/23957175)
-
-#它们在用
-
-
-#其它
-
-这是一个开源项目，想要了解更多请访问 WiKi:
-
-https://github.com/byrwiki/byrwiki.github.io/wiki
-
+旧链接的迁移规则在 `public/_redirects`，旧留言和统计组件已停用。历史外部链接仍取决于原服务。

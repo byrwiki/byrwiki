@@ -8,7 +8,7 @@
 
   <title>Byr.wiki·北邮人导航</title>
 
-<link rel="shortcut icon" href="http://yun.zhangxingqiu.cn/favicon.ico">
+<link rel="shortcut icon" href="../favicon.ico">
 
 <meta name="Keywords" content="北京邮电大学,导航,北邮人,Byr,Byr.wiki"/>
 <meta name="Description" content="北邮人常用的导航页，随时随地 Byr.wiki。一个框，全能搜！如打开缓慢，请访问简洁版 http://so.byr.wiki/"/>
@@ -20,10 +20,10 @@
 	描述：为了提升访问速度，改为访问放在阿里云服务器里的样式文件，实际上源代码和本地一样。如果想要更换为本地的路径，可使用搜索替换功能，把 http://yun.zhangxingqiu.cn/ 替换为 ./ 即可。
 -->
 
-<link href="http://mp.zhangxingqiu.cn/mp/css/bootstrap.min.css" rel="stylesheet" />
-<link rel="stylesheet" href="http://mp.zhangxingqiu.cn/mp/css/frontstyle.css">
-<script src="http://yun.zhangxingqiu.cn/assets/js/jquery-3.1.0.min.js"></script>
-<script src="http://yun.zhangxingqiu.cn/assets/js/jquery-migrate-3.0.0.min.js"></script>
+<link href="../css/bootstrap.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="../css/frontstyle.css">
+<script src="../assets/js/jquery-3.1.0.min.js"></script>
+<script src="../assets/js/jquery-migrate-3.0.0.min.js"></script>
 
 
 <!--本地的样式文件
@@ -36,7 +36,7 @@
 -->
 <style type="text/css">
 body  {
-background-image:url(http://so.zhangxingqiu.cn/so/images/20170802.jpg);	
+background-image:url(../images/byrbg.jpg);
 
 /*作者：i@zhangxingqiu.cn
 时间：2016-10-05
@@ -72,7 +72,7 @@ width: 100%;
  <p></p>
   <div class="input-group input-group-lg">
   <span class="input-group-addon">全能搜</span>
-  <form action="http://www.baidu.com/s" method="get" target="_blank" >
+  <form action="https://www.baidu.com/s" method="get" target="_blank" >
   	
   <input type="text" class="form-control" name="search" id="search" placeholder="先输入关键词，再选择下面的检索平台，即刻检索。默认回车为百度搜索" baiduSug="2" value=" " >
 </div>  
@@ -102,7 +102,7 @@ width: 100%;
 
   <p>
      
-     <embed src="http://music.163.com/style/swf/widget.swf?sid=3778678&type=0&auto=1&width=310&height=90" width="330" height="110"  allowNetworking="all"></embed>
+     <a href="https://music.163.com/#/playlist?id=3778678">原网易云音乐歌单</a>
      
 </p>
    <p>&nbsp;  </p>
@@ -114,14 +114,7 @@ width: 100%;
  <!--谷歌统计代码 -->
  
   
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-  ga('create', 'UA-72788532-6', 'auto');
-  ga('send', 'pageview');
-</script>
+
 
 </body>
 
@@ -132,7 +125,7 @@ width: 100%;
 -->
 
 
-  <script charset="gbk" src="assets/js/baidu.js"></script>
+  <script src="../assets/js/baidu.js"></script>
   
    
   <script>
@@ -159,7 +152,7 @@ width: 100%;
     }
     //Google
     sGoogle.onclick=function(){
-      sAddress.action="http://www.google.com/search";
+      sAddress.action="https://www.google.com/search";
       sInfor.name="q";
     };
     
@@ -286,7 +279,7 @@ $('#ziyuan').click(function() {
 
 
   </script>
-  <link type="text/css" rel="stylesheet" href="http://yun.zhangxingqiu.cn/byrwiki/myRewards.css">
+  <link type="text/css" rel="stylesheet" href="../css/myRewards.css">
     <script>
         window.tctipConfig = {
         	//最上面的文字
@@ -305,16 +298,16 @@ $('#ziyuan').click(function() {
  
             
             list:{
-                notice: {icon: "http://yun.zhangxingqiu.cn/byrwiki/tip.png", name:"网站公告", className:"myR-on", text:'北邮人导航自2016年9月23日上线至2017年9月23日，累计页面浏览已超 200W，累计访问用户超 100W，感谢一路有你！'},
+                notice: {icon: "../images/icon/tip.png", name:"网站公告", className:"myR-on", text:'北邮人导航自2016年9月23日上线至2017年9月23日，累计页面浏览已超 200W，累计访问用户超 100W，感谢一路有你！'},
                               
-               alipay: {icon: "http://yun.zhangxingqiu.cn/byrwiki/alipay.png", name:"打赏我们", desc: "震惊！北邮人导航站长生活潦倒，只能靠求赏为生", qrimg: "http://yun.zhangxingqiu.cn/byrwiki/alipay.jpg"},
-                weixin: {icon: "http://yun.zhangxingqiu.cn/byrwiki/weixin.png", name:"微信公号", desc: "关注作者个人微信公众号【小正说事】", qrimg: "http://yun.zhangxingqiu.cn/byrwiki/gonghao.jpg"}	
+               alipay: {icon: "../images/icon/alipay.png", name:"打赏我们", desc: "震惊！北邮人导航站长生活潦倒，只能靠求赏为生", qrimg: "../images/qr/alipayqr.png"},
+                weixin: {icon: "../images/icon/weixin.png", name:"微信公号", desc: "关注作者个人微信公众号【小正说事】", qrimg: "../images/qr/gonghao.jpg"}
                              
                                 
             }
         };
     </script>
-    <script src="http://yun.zhangxingqiu.cn/byrwiki/tctip.min.js"></script>
+    <script src="../assets/js/tctip.min.js"></script>
   
   
   
