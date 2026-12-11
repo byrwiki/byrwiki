@@ -2,7 +2,7 @@ name: Deploy BYR.WIKI
 
 on:
   push:
-    branches: [master, cloudflare-migration]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -14,11 +14,11 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/master' || github.ref == 'refs/heads/cloudflare-migration'
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Check out site
+      - name: Check out the production commit
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           persist-credentials: false
