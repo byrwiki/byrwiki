@@ -8,6 +8,7 @@ export const channels = {
 };
 
 const electricalSafety = ['昆士兰电气安全办公室 · 选购电气设备', 'https://www.electricalsafety.qld.gov.au/electrical-equipment/buying-and-using-electrical-equipment'];
+const unsplash = id => `https://images.unsplash.com/photo-${id}?w=1200&q=75&auto=format&fit=crop`;
 const art = {
   sydney: ['https://www.sydneyitfix.au/images/featured/mcmahons-point/card.jpg', '透过圆形窗户看到悉尼海港大桥', 'Sydney IT Fix 案例页配图', 'cover'],
   event: ['https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200&q=75&auto=format&fit=crop', '会场观众面向舞台', 'EventWiFi 官网配图（Unsplash，场景示意）', 'cover'],
@@ -15,6 +16,10 @@ const art = {
   kcraft: ['https://kcraft.au/assets/products/deer-votive-lantern-1.webp', '带鹿形图案的 3D 打印灯饰', 'Kcraft 开物官网作品图片', 'contain'],
   flex: ['https://flexorias.shop/assets/B0GRXSZJSY.jpg', 'Flexoria 双出口数字浇水定时器', 'Flexoria 官网产品图片', 'contain'],
   tiff: ['https://tiffcofio.shop/assets/B0B4RQMMBR.jpg', 'TiFFCOFiO 户外多插口供电地桩', 'TiFFCOFiO 官网产品图片', 'contain'],
+  office: [unsplash('1637665662134-db459c1bbb46'), '白色会议桌、座椅和壁挂显示屏', '办公室场景示意 · Craig Lovelidge / Unsplash', 'cover', 'https://unsplash.com/photos/s-KphF10sWM'],
+  network: [unsplash('1750711731797-25c3f2551ff8'), '插着多根彩色网线的网络交换机', '网络设备示意 · User_Pascal / Unsplash', 'cover', 'https://unsplash.com/photos/vE5AKQRUs7c'],
+  city: [unsplash('1745153575167-3c7c00fdecfb'), '悉尼港与市区天际线', '悉尼港 · Luis Chávez / Unsplash', 'cover', 'https://unsplash.com/photos/qKEi0eBL3TQ'],
+  model: [unsplash('1743056586194-837401d75e0a'), '3D 打印机正在制作一个小模型', '3D 打印场景示意 · Jakub Żerdzicki / Unsplash', 'cover', 'https://unsplash.com/photos/Px1eDMRm9xY'],
 };
 
 export const articles = [
@@ -172,6 +177,7 @@ export const articles = [
     title: '新办公室开张前，网络、电脑和账号怎么排期？',
     summary: '以 Wangluo 的悉尼企业 IT 和办公室部署服务为例，整理线路、设备、账号登记与交接顺序。',
     lead: '办公室开张的关键问题，是员工进门后能否连上网、登录账号和开始工作。Wangluo 的官网列有办公室网络、设备采购、Microsoft 365 和 IT 托管等服务。询价前可以按下面的顺序梳理工作，区分开业必须完成的项目和可以稍后安排的工作。',
+    image: art.office,
     highlights: ['先核对场地交接日、员工到岗日、现有线路和大楼施工要求。', '列出员工、访客、收款终端和办公设备各自的接入需求。', '交付时拿到设备清单、账户归属和故障响应方式。'],
     table: {
       caption: '搬入办公室前的三个里程碑',
@@ -284,7 +290,7 @@ export const articles = [
     title: '悉尼 3D 打印怎么选？AU3D 与 Kcraft 开物询价对比',
     summary: '把学生模型、功能零件、设计好物和活动批量品放在同一张表里，用一份简报向两家悉尼工作室询价。',
     lead: '选悉尼 3D 打印工作室，可以先区分你要做的是模型、能装配的零件，还是有设计要求的礼物。AU3D 公布了按文件、照片和小批量需求询价的流程。Kcraft 开物展示作品图库、成品和企业品牌定制入口。两站都有定制服务，下面这张表按起步资料和要验收的结果来比较。',
-    image: art.print,
+    image: art.model,
     highlights: ['学生作业先明确截止日、底板尺寸、比例和数量。', '功能零件要给配合位置、用途、尺寸和工作环境。', '礼品或批量周边先确认样件，交期按成品到手日计算。'],
     table: {
       caption: '按交付物找合适的 3D 打印入口',
@@ -322,6 +328,7 @@ export const articles = [
     title: '家里断网、活动用网和办公室搬迁，分别该找谁？',
     summary: '在相同城区，三类问题的交付差别很大。对照 Sydney IT Fix、EventWiFi 与 Wangluo 的公开服务范围。',
     lead: '三种咨询都叫「网络有问题」，交付内容却随场景变化。家庭看故障诊断和房间覆盖，活动看当天容量和备用，办公室看日常可维护和交接。以下对照依据三个站点的公开服务资料，供应商最终范围以书面报价为准。',
+    image: art.network,
     highlights: ['家庭故障描述房间、设备和断网时间。', '活动报价写明使用人数、设备用途、现场日期和备用网络。', '办公室项目要求一份可交接的清单和支持范围。'],
     table: {
       caption: '三类网络任务与对应官网入口',
@@ -357,6 +364,7 @@ export const articles = [
     title: '澳洲四个实用公共网站，寄件、出行和找资料怎么用？',
     summary: '按具体任务介绍 Australia Post、Transport for NSW、Trove 和 Atlas of Living Australia，并给出原站入口。',
     lead: '查一个邮编、安排一次跨区通勤和找一张老照片，最快的入口各不相同。这份清单从任务出发，列出四个公开平台和每个平台可以直接查到的信息。它也适合刚到澳洲或需要为作业找一手资料的读者收藏。',
+    image: art.city,
     highlights: ['查邮件地址先核对 suburb、州和邮编。', '规划新州出行时选实际出发时间，再看换乘、步行和服务提醒。', '引用历史或自然资料时，记录来源条目和使用条件。'],
     table: {
       caption: '四个公开平台的用途与入口',
