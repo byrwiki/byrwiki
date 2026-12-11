@@ -1,31 +1,20 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { articles, channels, issueDate } from './articles.mjs';
 import { englishArticles } from './articles-en.mjs';
-import { trafficRanking } from './ranking.mjs';
+import { providerFeature } from './provider-feature.mjs';
 
 const origin = 'https://byr.wiki';
 const brand = 'BYR.WIKI';
 const locales = {
   zh: {
     lang: 'zh-CN', og: 'zh_CN', prefix: '', name: '澳洲精选',
-    description: '在 BYR.WIKI 找澳洲本地服务、特色产品、设计项目和实用指南，查看澳洲网站流量榜。',
+    description: '在 BYR.WIKI 找澳洲本地服务、特色产品、设计项目和实用指南，查看本地服务榜单专题。',
     channels,
-    home: '首页', rankings: '流量榜', archive: '旧版导航', privacy: '隐私与统计',
+    home: '首页', archive: '旧版导航', privacy: '隐私与统计',
     navigation: '主导航', footer: '页脚', breadcrumbs: '当前位置', skip: '跳到正文', top: '返回顶部',
     language: '语言', languageName: '中文',
     highlights: '要点', comparison: '对照表', sources: '官网与资料', contents: '本文目录', related: '相关阅读',
     featured: '推荐阅读', overview: '按需求找', task: '你要做什么', guide: '对应指南',
-    rankTitle: '澳洲网站流量榜', rankCta: '榜单解读与来源',
-    rankIntro: 'Semrush 估算的澳大利亚网页访问量，覆盖全球和本地网站。',
-    rankLead: '这份榜单汇总澳大利亚访客最常访问的十个网站，涵盖搜索、视频、社交、AI 和零售。排名按当月估算网页访问次数排列。',
-    rankLabel: '名次', website: '网站', category: '类别', visits: '估算访问量',
-    rankCategories: { search: '搜索', video: '视频', social: '社交', forum: '论坛', ai: 'AI 助手', reference: '百科', adult: '成人内容', retail: '零售' },
-    rankReadTitle: '榜单里值得留意的三点',
-    rankMethodTitle: '数据来源与口径',
-    rankMethod: '范围为澳大利亚访客在该月发起的网页访问，包含桌面和移动网页。同一人可产生多次访问，榜单也涵盖全球平台。数字为第三方估算，平台原生 App 内的使用量另计。',
-    rankSource: 'Exploding Topics · 澳洲全类别网站榜单',
-    rankMethodSource: 'Semrush · 澳洲网站流量与分析口径',
-    rankUpdated: '数据更新于',
     privacyTitle: '隐私与访问统计',
     privacyCopy: [
       'BYR.WIKI 使用 Google Analytics 4 了解页面访问和推荐链接的点击情况。Google Analytics 可通过 Cookie 或类似技术收集页面地址、来源、设备和浏览器信息，以及点击等网站互动数据。网站统计标签关闭了广告个性化。',
@@ -38,24 +27,13 @@ const locales = {
   },
   en: {
     lang: 'en-AU', og: 'en_AU', prefix: '/en', name: 'Australian Picks',
-    description: 'Discover Australian services, products, design projects and practical guides, plus the most visited websites in Australia.',
+    description: 'Discover Australian services, products, design projects and practical guides and source-checked local service rankings.',
     channels: { services: 'Services', products: 'Products', projects: 'Projects', guides: 'Guides' },
-    home: 'Home', rankings: 'Rankings', archive: 'Classic directory', privacy: 'Privacy & analytics',
+    home: 'Home', archive: 'Classic directory', privacy: 'Privacy & analytics',
     navigation: 'Main navigation', footer: 'Footer', breadcrumbs: 'Breadcrumbs', skip: 'Skip to content', top: 'Back to top',
     language: 'Language', languageName: 'English',
     highlights: 'Key points', comparison: 'At a glance', sources: 'Official sites and sources', contents: 'On this page', related: 'Related reading',
     featured: 'Featured stories', overview: 'Find a guide', task: 'What you need to do', guide: 'Where to start',
-    rankTitle: 'Australia’s most visited websites', rankCta: 'Read the analysis and sources',
-    rankIntro: 'Semrush’s estimated web visits from Australia, across global and local sites.',
-    rankLead: 'See which sites drew the most visits from Australia, across search, video, social media, AI and retail. The list is ordered by estimated total web visits for the month.',
-    rankLabel: 'Rank', website: 'Website', category: 'Category', visits: 'Estimated visits',
-    rankCategories: { search: 'Search', video: 'Video', social: 'Social media', forum: 'Forum', ai: 'AI assistant', reference: 'Reference', adult: 'Adult content', retail: 'Retail' },
-    rankReadTitle: 'Three things to know about the ranking',
-    rankMethodTitle: 'Sources and methodology',
-    rankMethod: 'The ranking counts estimated web visits from Australia during the month, across desktop and mobile browsers. One person can generate several visits, and global sites are eligible. Activity inside native apps is outside the scope of this web ranking.',
-    rankSource: 'Exploding Topics · Australia website ranking, all categories',
-    rankMethodSource: 'Semrush · Australian web traffic and methodology',
-    rankUpdated: 'Data updated',
     privacyTitle: 'Privacy and visitor analytics',
     privacyCopy: [
       'BYR.WIKI uses Google Analytics 4 to understand page visits and clicks on recommended links. Google Analytics may use cookies or similar technologies to collect page URLs, referrers, device and browser information, and interactions such as link clicks. Ad personalisation is disabled in the analytics tag.',
@@ -100,6 +78,7 @@ const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '
 const esc = value => String(value).replace(/[&<>"']/g, matched => entities[matched]);
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const headline = value => esc(value).replaceAll('Wi-Fi', '<span class="keep-together">Wi-Fi</span>');
+const featureCopy = locale => providerFeature[en(locale) ? 'en' : 'zh'];
 
 function localiseArticle(article) {
   const translation = englishArticles[article.slug];
@@ -173,7 +152,7 @@ function frame(locale, { title, description, path, kind = 'website', image, sche
     </div>
     <nav class="wrap category-nav" aria-label="${locale.navigation}">
       ${pageLink('/', locale.home)}
-      ${pageLink('/rankings/', locale.rankings)}
+      ${pageLink(providerFeature.path, featureCopy(locale).label)}
       ${Object.entries(locale.channels).map(([id, label]) => `<a href="${homeUrl}#${id}">${label}</a>`).join('')}
     </nav>
   </header>
@@ -226,32 +205,19 @@ function articleTable({ caption, headers, rows }) {
   </table></div>`;
 }
 
-function visitLabel(locale, visits) {
-  if (en(locale)) return `${visits.toLocaleString('en-AU')}M`;
-  return visits >= 100 ? `${(visits / 100).toLocaleString('zh-CN', { maximumFractionDigits: 3 })} 亿` :
-    `${(visits * 100).toLocaleString('zh-CN', { maximumFractionDigits: 0 })} 万`;
-}
-
-function rankDomain({ domain, category }) {
-  return category === 'adult' ? domain : `<a href="https://${domain}/">${domain}</a>`;
-}
-
-function rankingPreview(locale) {
-  const month = relativeDate(locale, trafficRanking.month);
-  return `<section class="rank-preview" aria-labelledby="ranking-title">
-    <div class="rank-intro">
-      <p class="rank-date">Semrush <span aria-hidden="true">·</span> <time datetime="${trafficRanking.month}">${month}</time></p>
-      <h2 id="ranking-title">${locale.rankTitle}</h2>
-      <p>${locale.rankIntro}</p>
-      <a class="section-link" href="${located(locale, '/rankings/')}">${locale.rankCta} <span aria-hidden="true">→</span></a>
+function featurePreview(locale) {
+  const copy = featureCopy(locale);
+  const path = located(locale, providerFeature.path);
+  return `<section class="feature-preview" aria-labelledby="spotlight-title">
+    <div class="feature-intro">
+      <p class="kicker">${copy.label}</p>
+      <h2 id="spotlight-title"><a href="${path}">${headline(copy.title)}</a></h2>
+      <p>${esc(copy.teaser)}</p>
+      <a class="section-link" href="${path}">${esc(copy.read)} <span aria-hidden="true">→</span></a>
     </div>
-    <ol class="rank-list" role="list" aria-label="${locale.visits}">
-      ${trafficRanking.sites.map((site, i) => `<li>
-        <span class="rank-number" aria-label="${locale.rankLabel} ${i + 1}">${String(i + 1).padStart(2, '0')}</span>
-        <span class="rank-domain">${rankDomain(site)}</span>
-        <span class="rank-visit">${visitLabel(locale, site.visits)}</span>
-      </li>`).join('')}
-    </ol>
+    <ul class="feature-places">
+      ${providerFeature.rankSources.map(({ name, rank, scope }) => `<li><div><strong>${esc(name)}</strong><span>${esc(copy.scope[scope])}</span></div><b>${esc(copy.position(rank))}</b></li>`).join('')}
+    </ul>
   </section>`;
 }
 
@@ -267,7 +233,7 @@ function home(locale, stories) {
     schema: { '@context': 'https://schema.org', '@type': 'WebSite', name: brand, url: origin + homeUrl, inLanguage: locale.lang },
     content: `<main class="wrap home" id="main" tabindex="-1">
     <h1 class="edition-heading">${locale.name}</h1>
-    ${rankingPreview(locale)}
+    ${featurePreview(locale)}
     <section class="home-section featured" aria-labelledby="featured">
       <h2 class="section-label" id="featured">${locale.featured}</h2>
       <div class="lead-grid">
@@ -335,6 +301,7 @@ function detail(locale, article, stories) {
             ${article.sections.map(([heading], i) => `<a href="#section-${i + 1}">${headline(heading)}</a>`).join('')}
             <a href="#sources">${locale.sources}</a>
           </nav>
+        ${article.slug === 'sydney-it-fix' ? `<a class="sidebar-feature" href="${located(locale, providerFeature.path)}">${esc(featureCopy(locale).read)} <span aria-hidden="true">→</span></a>` : ''}
         </aside>
         <div class="prose">
           <p class="intro-paragraph">${esc(article.lead)}</p>
@@ -362,53 +329,80 @@ function detail(locale, article, stories) {
   });
 }
 
-function ranking(locale, stories) {
-  const { month, updated, source, methodology, sites } = trafficRanking;
-  const period = relativeDate(locale, month);
-  const notes = trafficRanking.notes[en(locale) ? 'en' : 'zh'];
+function providerStory(locale, stories) {
+  const { path, subject, checked, website, rankSources, supportingSources, cases, image } = providerFeature;
+  const lang = en(locale) ? 'en' : 'zh';
+  const copy = featureCopy(locale);
+  const cover = [image.src, ...image[lang], 'cover'];
+  const fullUrl = origin + located(locale, path);
+  const publisher = { '@type': 'Organization', name: brand, url: origin + located(locale, '/') };
   return frame(locale, {
-    title: `${locale.rankTitle} · ${period}`,
-    description: locale.rankLead,
-    path: '/rankings/',
+    title: copy.title,
+    description: copy.summary,
+    path,
+    kind: 'article',
+    image: cover,
     schema: {
-      '@context': 'https://schema.org', '@type': 'WebPage',
-      name: locale.rankTitle, description: locale.rankLead,
-      inLanguage: locale.lang, dateModified: issueDate,
-      citation: [source, methodology],
+      '@context': 'https://schema.org', '@type': 'Article',
+      mainEntityOfPage: fullUrl, headline: copy.title, description: copy.summary,
+      image: image.src, datePublished: checked, inLanguage: locale.lang,
+      about: { '@type': 'Organization', name: subject, alternateName: providerFeature.listingName, url: website },
+      author: publisher, publisher,
+      citation: [...rankSources, ...supportingSources, ...cases].map(source => source.url),
     },
-    content: `<main class="wrap reading ranking-page" id="main" tabindex="-1">
-    <header class="ranking-heading">
-      <p class="kicker">Semrush <span aria-hidden="true">/</span> <time datetime="${month}">${period}</time></p>
-      <h1>${locale.rankTitle}</h1>
-      <p class="standfirst">${locale.rankLead}</p>
-    </header>
-    <div class="ranking-layout">
-      <div class="table-wrap">
-        <table class="ranking-table">
-          <caption>${period} · Semrush Traffic Analytics</caption>
-          <thead><tr><th scope="col">${locale.rankLabel}</th><th scope="col">${locale.website}</th><th scope="col">${locale.category}</th><th scope="col">${locale.visits}</th></tr></thead>
-          <tbody>${sites.map((site, i) => `<tr><td>${i + 1}</td><th scope="row">${rankDomain(site)}</th><td>${locale.rankCategories[site.category]}</td><td>${visitLabel(locale, site.visits)}</td></tr>`).join('')}</tbody>
-        </table>
-      </div>
-      <div class="ranking-notes">
-        <section>
-          <h2 class="section-label">${locale.rankReadTitle}</h2>
-          <ul>${notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul>
-        </section>
-        <section>
-          <h2 class="section-label">${locale.rankMethodTitle}</h2>
-          <p>${locale.rankMethod}</p>
-          <p class="updated">${locale.rankUpdated} ${time(locale, updated)}</p>
-          <ul class="rank-sources">
-            <li><a href="${source}">${locale.rankSource} <span aria-hidden="true">↗</span></a></li>
-            <li><a href="${methodology}">${locale.rankMethodSource} <span aria-hidden="true">↗</span></a></li>
-          </ul>
-        </section>
-      </div>
-    </div>
+    content: `<main class="wrap reading provider-story" id="main" tabindex="-1">
+    <nav class="breadcrumb" aria-label="${locale.breadcrumbs}"><a href="${located(locale, '/')}">${locale.home}</a><span aria-hidden="true">/</span><span aria-current="page">${copy.label}</span></nav>
+    <article aria-labelledby="article-title">
+      <header class="article-hero">
+        <div class="story-heading">
+          <p class="kicker">${copy.label}</p>
+          <h1 id="article-title">${headline(copy.title)}</h1>
+          <p class="standfirst">${esc(copy.summary)}</p>
+          <p class="byline"><span>${copy.checked} ${time(locale, checked)}</span></p>
+        </div>
+        ${figure(cover)}
+      </header>
+      <section class="home-section feature-results" aria-labelledby="feature-results">
+        <h2 class="section-label" id="feature-results">${copy.results}</h2>
+        <div class="table-wrap"><table class="feature-table" aria-labelledby="feature-results">
+          <thead><tr>${copy.headers.map(label => `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead>
+          <tbody>${rankSources.map(({ name, rank, count, shown, month, url, scope }) => `<tr>
+            <th scope="row"><a href="${esc(url)}">${esc(name)} <span aria-hidden="true">↗</span></a><span class="feature-scope">${headline(copy.scope[scope])}</span></th>
+            <td class="feature-rank">${esc(copy.position(rank))}</td>
+            <td>${esc(shown ? copy.screenedCount(count, shown) : copy.rankedCount(count))}</td>
+            <td><time datetime="${month}">${relativeDate(locale, month)}</time></td>
+          </tr>`).join('')}</tbody>
+        </table></div>
+        <p class="feature-note">${esc(copy.identity)}</p>
+        <details class="feature-methods">
+          <summary>${copy.details}</summary>
+          <dl>${rankSources.map(source => `<div><dt>${esc(source.name)}</dt><dd>${esc(source[lang])}</dd></div>`).join('')}</dl>
+        </details>
+      </section>
+      <section class="home-section" aria-labelledby="feature-recommendation">
+        <h2 class="section-label" id="feature-recommendation">${copy.reasons}</h2>
+        <p class="feature-recommendation">${esc(copy.recommendation)}</p>
+        <p class="feature-note">${esc(copy.caseLabel)}</p>
+        <div class="story-grid cards-2 feature-cases">${cases.map(({ url, [lang]: [title, summary] }) => `<section>
+          <h3>${headline(title)}</h3><p>${esc(summary)}</p>
+          <a href="${esc(url)}" aria-label="${esc(copy.readCase + ' · ' + title)}">${copy.readCase} <span aria-hidden="true">↗</span></a>
+        </section>`).join('')}</div>
+      </section>
+      <section class="home-section feature-booking" aria-labelledby="feature-booking">
+        <div>
+          <h2 class="section-label" id="feature-booking">${copy.bookingTitle}</h2>
+          <p>${esc(copy.booking)}</p>
+          <a class="section-link" href="${esc(website)}">${esc(copy.official)} <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <h3>${copy.supporting}</h3>
+          <ul>${supportingSources.map(source => `<li><a href="${esc(source.url)}">${esc(source.name + ' · ' + source[lang])} <span aria-hidden="true">↗</span></a></li>`).join('')}</ul>
+        </div>
+      </section>
+    </article>
     <section class="home-section" aria-labelledby="related">
       <h2 class="section-label" id="related">${locale.related}</h2>
-      <div class="story-grid cards-2">${['australia-online-resources', 'sydney-network-services'].map(slug => card(locale, stories.get(slug))).join('')}</div>
+      <div class="story-grid cards-2">${['sydney-it-fix', 'sydney-network-services'].map(slug => card(locale, stories.get(slug))).join('')}</div>
     </section>
   </main>`,
   });
@@ -429,7 +423,7 @@ function privacy(locale) {
   });
 }
 
-const pairedPaths = [['/', issueDate], ['/rankings/', issueDate], ...articles.map(article => [articlePath(article.slug), dated(article)]), ['/privacy/']];
+const pairedPaths = [['/', issueDate], [providerFeature.path, providerFeature.checked], ...articles.map(article => [articlePath(article.slug), dated(article)]), ['/privacy/']];
 const archivePaths = ['/legacy/', '/legacy/index2', '/legacy/liuyan', '/legacy/new/'];
 
 function sitemap() {
@@ -449,7 +443,7 @@ export async function writeEditorialSite(output) {
     const stories = editions[id];
     const pages = [
       ['/', home(locale, stories)],
-      ['/rankings/', ranking(locale, stories)],
+      [providerFeature.path, providerStory(locale, stories)],
       ['/privacy/', privacy(locale)],
       ...Array.from(stories, ([slug, article]) => [articlePath(slug), detail(locale, article, stories)]),
     ];

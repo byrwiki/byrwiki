@@ -15,3 +15,7 @@
 /config/* /legacy/config/:splat 301
 /css/* /legacy/css/:splat 301
 /images/* /legacy/images/:splat 301
+/rankings /rankings/sydney-it-fix/ 301
+/rankings/ /rankings/sydney-it-fix/ 301
+/en/rankings /en/rankings/sydney-it-fix/ 301
+/en/rankings/ /en/rankings/sydney-it-fix/ 301
