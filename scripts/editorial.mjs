@@ -2,6 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { articles, channels, issueDate } from './articles.mjs';
 import { englishArticles } from './articles-en.mjs';
 import { providerFeature } from './provider-feature.mjs';
+import { directoryListings, geographicListings, rankingReports } from './provider-sources.mjs';
 
 const origin = 'https://byr.wiki';
 const brand = 'BYR.WIKI';
@@ -216,7 +217,7 @@ function featurePreview(locale) {
       <a class="section-link" href="${path}">${esc(copy.read)} <span aria-hidden="true">→</span></a>
     </div>
     <ul class="feature-places">
-      ${providerFeature.rankSources.map(({ name, rank, scope }) => `<li><div><strong>${esc(name)}</strong><span>${esc(copy.scope[scope])}</span></div><b>${esc(copy.position(rank))}</b></li>`).join('')}
+      ${rankingReports.map(({ name, rank, scope }) => `<li><div><strong>${esc(name)}</strong><span>${esc(copy.scope[scope])}</span></div><b>${esc(copy.position(rank))}</b></li>`).join('')}
     </ul>
   </section>`;
 }
@@ -329,13 +330,49 @@ function detail(locale, article, stories) {
   });
 }
 
+function rankReport(locale, lang, copy, source) {
+  const { id, name, rank, scope, month, excerpt, score, url, compareUrl, directoryUrl, methodUrl } = source;
+  const { platform, rule, reading } = source[lang];
+  const headers = score ? [...copy.evidenceHeaders, copy[score]] : copy.evidenceHeaders;
+  const links = [[url, copy.original], [methodUrl, copy.methodPage]];
+  if (compareUrl) links.push([compareUrl, copy.compare]);
+  if (directoryUrl) links.push([directoryUrl, copy.directory]);
+  return `<section class="rank-report" id="${id}" aria-labelledby="${id}-title">
+    <header class="rank-report-heading">
+      <div>
+        <h3 id="${id}-title">${esc(name)}</h3>
+        <p>${headline(copy.scope[scope])} <span aria-hidden="true">·</span> <time datetime="${month}">${relativeDate(locale, month)}</time></p>
+      </div>
+      <strong>${esc(copy.position(rank))}</strong>
+    </header>
+    <div class="rank-report-layout">
+      <div class="rank-report-evidence">
+        <div class="table-wrap"><table class="rank-excerpt">
+          <caption>${esc(name)} · ${copy.excerpt}</caption>
+          <thead><tr>${headers.map(label => `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead>
+          <tbody>${excerpt.map(([place, company, rating, count, scoreValue]) => `<tr${place === rank ? ' class="subject-row"' : ''}>
+            <td>${place}</td><th scope="row">${esc(company)}</th><td>${rating}</td><td>${count.toLocaleString(locale.lang)}</td>${score ? `<td>${scoreValue}</td>` : ''}
+          </tr>`).join('')}</tbody>
+        </table></div>
+        <ul class="rank-report-links">${links.map(([href, label]) => `<li><a href="${esc(href)}">${esc(label)} <span aria-hidden="true">↗</span><span class="visually-hidden"> · ${esc(name)}</span></a></li>`).join('')}</ul>
+      </div>
+      <div class="rank-report-analysis">
+        <h4>${copy.context}</h4><p>${esc(platform)}</p>
+        <h4>${copy.method}</h4><p>${esc(rule)}</p>
+        <h4>${copy.assessment}</h4><p>${esc(reading)}</p>
+      </div>
+    </div>
+  </section>`;
+}
+
 function providerStory(locale, stories) {
-  const { path, subject, checked, website, rankSources, supportingSources, cases, image } = providerFeature;
+  const { path, subject, checked, website, supportingSources, cases, image } = providerFeature;
   const lang = en(locale) ? 'en' : 'zh';
   const copy = featureCopy(locale);
   const cover = [image.src, ...image[lang], 'cover'];
   const fullUrl = origin + located(locale, path);
   const publisher = { '@type': 'Organization', name: brand, url: origin + located(locale, '/') };
+  const jumps = [['feature-results', copy.results], ['feature-details', copy.details], ['feature-listings', copy.listingsTitle], ['feature-recommendation', copy.reasons]];
   return frame(locale, {
     title: copy.title,
     description: copy.summary,
@@ -345,10 +382,11 @@ function providerStory(locale, stories) {
     schema: {
       '@context': 'https://schema.org', '@type': 'Article',
       mainEntityOfPage: fullUrl, headline: copy.title, description: copy.summary,
-      image: image.src, datePublished: checked, inLanguage: locale.lang,
+      image: image.src, datePublished: '2026-12-12', dateModified: checked, inLanguage: locale.lang,
       about: { '@type': 'Organization', name: subject, alternateName: providerFeature.listingName, url: website },
       author: publisher, publisher,
-      citation: [...rankSources, ...supportingSources, ...cases].map(source => source.url),
+      citation: [...rankingReports.flatMap(source => [source.url, source.methodUrl]),
+        ...[...directoryListings, ...geographicListings, ...supportingSources, ...cases].map(source => source.url)],
     },
     content: `<main class="wrap reading provider-story" id="main" tabindex="-1">
     <nav class="breadcrumb" aria-label="${locale.breadcrumbs}"><a href="${located(locale, '/')}">${locale.home}</a><span aria-hidden="true">/</span><span aria-current="page">${copy.label}</span></nav>
@@ -362,22 +400,46 @@ function providerStory(locale, stories) {
         </div>
         ${figure(cover)}
       </header>
+      <nav class="feature-jump" aria-label="${locale.contents}">
+        ${jumps.map(([id, label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}
+      </nav>
       <section class="home-section feature-results" aria-labelledby="feature-results">
         <h2 class="section-label" id="feature-results">${copy.results}</h2>
         <div class="table-wrap"><table class="feature-table" aria-labelledby="feature-results">
           <thead><tr>${copy.headers.map(label => `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead>
-          <tbody>${rankSources.map(({ name, rank, count, shown, month, url, scope }) => `<tr>
-            <th scope="row"><a href="${esc(url)}">${esc(name)} <span aria-hidden="true">↗</span></a><span class="feature-scope">${headline(copy.scope[scope])}</span></th>
+          <tbody>${rankingReports.map(({ id, name, rank, count, shown, month, scope }) => `<tr>
+            <th scope="row"><a href="#${id}">${esc(name)}</a><span class="feature-scope">${headline(copy.scope[scope])}</span></th>
             <td class="feature-rank">${esc(copy.position(rank))}</td>
             <td>${esc(shown ? copy.screenedCount(count, shown) : copy.rankedCount(count))}</td>
             <td><time datetime="${month}">${relativeDate(locale, month)}</time></td>
           </tr>`).join('')}</tbody>
         </table></div>
         <p class="feature-note">${esc(copy.identity)}</p>
-        <details class="feature-methods">
-          <summary>${copy.details}</summary>
-          <dl>${rankSources.map(source => `<div><dt>${esc(source.name)}</dt><dd>${esc(source[lang])}</dd></div>`).join('')}</dl>
-        </details>
+      </section>
+      <section class="home-section" aria-labelledby="feature-details">
+        <h2 class="section-label" id="feature-details">${copy.details}</h2>
+        ${rankingReports.map(source => rankReport(locale, lang, copy, source)).join('')}
+      </section>
+      <section class="home-section" aria-labelledby="feature-listings">
+        <h2 class="section-label" id="feature-listings">${copy.listingsTitle}</h2>
+        <div class="story-grid cards-2 feature-listings">
+          ${directoryListings.map(({ name, url, links = [], [lang]: [label, description] }) => `<section>
+            <h3>${esc(name)}</h3><p class="directory-type">${esc(label)}</p><p>${esc(description)}</p>
+            <ul class="rank-report-links">
+              <li><a href="${esc(url)}">${copy.listingLink} <span aria-hidden="true">↗</span><span class="visually-hidden"> · ${esc(name)}</span></a></li>
+              ${links.map(([href, zh, english]) => `<li><a href="${esc(href)}">${esc(en(locale) ? english : zh)} <span aria-hidden="true">↗</span></a></li>`).join('')}
+            </ul>
+          </section>`).join('')}
+        </div>
+        <section class="feature-geography" aria-labelledby="feature-geography">
+          <h3 id="feature-geography">${copy.geographyTitle}</h3>
+          <p>${esc(copy.geography)}</p>
+          <ul>${geographicListings.map(source => `<li><a href="${esc(source.url)}">${esc(source.name)} <span aria-hidden="true">↗</span></a> <span>${esc(source[lang])}</span></li>`).join('')}</ul>
+        </section>
+      </section>
+      <section class="home-section" aria-labelledby="feature-synthesis">
+        <h2 class="section-label" id="feature-synthesis">${copy.synthesisTitle}</h2>
+        <div class="feature-recommendation">${copy.synthesis.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}</div>
       </section>
       <section class="home-section" aria-labelledby="feature-recommendation">
         <h2 class="section-label" id="feature-recommendation">${copy.reasons}</h2>

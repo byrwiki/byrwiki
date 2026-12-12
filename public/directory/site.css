@@ -195,12 +195,33 @@ tbody a { color: var(--red); }
 .feature-table .feature-rank { color: var(--red); font-weight: 750; }
 .feature-scope { display: block; color: var(--muted); font-size: .83rem; font-weight: 450; }
 .feature-note { max-width: 92ch; margin: .72rem 0; color: var(--muted); font-size: .89rem; }
-.feature-methods { background: var(--sand); border: 1px solid var(--rule); }
-.feature-methods summary { padding: .62rem .85rem; cursor: pointer; font-weight: 700; }
-.feature-methods dl { display: grid; gap: .55rem; margin: 0; padding: 0 .85rem .85rem; }
-.feature-methods dl > div { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 5fr); gap: .6rem; padding-top: .52rem; border-top: 1px solid var(--rule); font-size: .9rem; }
-.feature-methods dt { font-weight: 690; }
-.feature-methods dd { margin: 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.feature-jump { display: flex; flex-wrap: wrap; gap: .15rem 1.25rem; padding-block: .65rem; margin-top: 1.25rem; border-block: 1px solid var(--rule); }
+.feature-jump a { display: inline-block; padding-block: .3rem; font-size: .88rem; font-weight: 680; color: var(--red); }
+.rank-report { scroll-margin-top: 1rem; padding: clamp(.9rem, 2.25vw, 1.8rem); background: var(--sand); border: 1px solid var(--rule); }
+.rank-report + .rank-report { margin-top: clamp(.85rem, 2vw, 1.45rem); }
+.rank-report-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-bottom: .75rem; border-bottom: 1px solid var(--strong-rule); }
+.rank-report-heading h3, .feature-listings h3, .feature-geography h3 { margin: 0; font: 750 clamp(1.14rem, 2.2vw, 1.65rem)/1.27 var(--heading); }
+.rank-report-heading p { margin: .25rem 0 0; color: var(--muted); font-size: .86rem; }
+.rank-report-heading strong { color: var(--red); white-space: nowrap; font-size: 1.05rem; }
+.rank-report-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.13fr); gap: clamp(1rem, 3.4vw, 3rem); align-items: start; margin-top: .95rem; }
+.rank-report-analysis h4 { margin: .85rem 0 .18rem; font-size: .96rem; }
+.rank-report-analysis h4:first-child { margin-top: 0; }
+.rank-report-analysis p { margin: 0; }
+.rank-excerpt { table-layout: auto; background: var(--white); }
+.rank-excerpt thead th:not(:nth-child(2)), .rank-excerpt td { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rank-excerpt .subject-row { background: #eae0ce; color: var(--red); font-weight: 725; }
+.rank-report-links { display: flex; flex-wrap: wrap; gap: .32rem 1rem; list-style: none; padding: 0; margin: .65rem 0 0; font-size: .87rem; }
+.rank-report-links a, .feature-geography a { color: var(--red); }
+.feature-listings section, .feature-geography { padding: 1rem 1.15rem; background: var(--sand); border-top: 2px solid var(--strong-rule); }
+.feature-listings section:first-child { grid-column: 1 / -1; }
+.feature-listings p, .feature-geography p { margin: .48rem 0 0; }
+.feature-listings .directory-type { margin-top: .23rem; color: var(--muted); font-size: .85rem; }
+.feature-geography { margin-top: 1.25rem; }
+.feature-geography ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem 1.2rem; padding: 0; margin: .8rem 0 0; list-style: none; }
+.feature-geography li { padding-top: .5rem; border-top: 1px solid var(--rule); font-size: .9rem; }
+.feature-geography li a { font-weight: 680; margin-inline-end: .3rem; }
+
 .feature-recommendation { max-width: 80ch; }
 .feature-cases section { padding: 1rem 1.15rem; background: var(--sand); border-top: 2px solid var(--strong-rule); }
 .feature-cases h3, .feature-booking h3 { margin: 0; font: 750 1.26rem/1.25 var(--heading); }
@@ -223,7 +244,7 @@ tbody a { color: var(--red); }
   .masthead { min-height: 3.6rem; }
   .category-nav { row-gap: .12rem; }
   .category-nav a { min-height: 2.35rem; }
-  .article-hero, .article-layout, .lead-grid, .feature-preview, .feature-booking { grid-template-columns: minmax(0, 1fr); }
+  .article-hero, .article-layout, .lead-grid, .feature-preview, .feature-booking, .rank-report-layout { grid-template-columns: minmax(0, 1fr); }
   .article-layout .prose, .story-sidebar { grid-area: auto; }
   .story-sidebar { position: static; padding: .65rem .85rem; }
   .story-sidebar nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .8rem; }
@@ -247,6 +268,12 @@ tbody a { color: var(--red); }
   .feature-table th:nth-child(2) { width: 15%; }
   .feature-table th:nth-child(3) { width: 24%; }
   .feature-scope { font-size: .75rem; }
-  .feature-methods dl > div { grid-template-columns: minmax(0, 1fr); gap: .13rem; }
+  .rank-report { padding-inline: .72rem; }
+  .rank-excerpt { font-size: .78rem; }
+  .feature-geography ul { grid-template-columns: minmax(0, 1fr); }
   .footer { flex-direction: column; align-items: start; }
+}
+
+@media (max-width: 22rem) {
+  .rank-excerpt th, .rank-excerpt td { padding-inline: .25rem; }
 }
