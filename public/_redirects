@@ -1,3 +1,8 @@
+/index.htm / 301
+/index.html / 301
+/s https://byrwiki.github.io/s/ 301
+/s/ https://byrwiki.github.io/s/ 301
+/s/index.html https://byrwiki.github.io/s/ 301
 /index2 /legacy/index2 301
 /index2.html /legacy/index2 301
 /liuyan /legacy/liuyan 301

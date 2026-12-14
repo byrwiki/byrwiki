@@ -21,6 +21,8 @@ for (const name of await readdir(output, { recursive: true })) {
 
   let tagged = html.replace(head, `$&\n  ${analytics}`);
   if (name.startsWith('legacy/')) {
+    const canonicalPath = name.replace(/index\.html$/, '').replace(/\.html$/, '');
+    tagged = tagged.replace(head, `$&\n  <link rel="canonical" href="https://byr.wiki/${canonicalPath}">`);
     tagged = tagged.replace(
       /<\/body>/i,
       '<p style="margin:1rem;text-align:center"><a href="/privacy/">隐私与访问统计</a></p>\n$&',
