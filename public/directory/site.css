@@ -303,6 +303,25 @@ tbody a { color: var(--red); }
 .rental-uses dd { margin: .3rem 0 0; color: var(--muted); font-size: .9rem; }
 .rental-instructions > section:first-child { margin-top: 0; }
 
+.news-preview + .feature-preview { margin-top: clamp(1.65rem, 4vw, 3.1rem); }
+.news-section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem 1rem; }
+.news-preview-layout, .news-issue-layout { display: grid; gap: clamp(1rem, 3vw, 2.5rem); }
+.news-preview-layout:has(.news-cards), .news-issue-layout:has(.news-coverage) {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+.news-issue-layout { margin-top: 1.6rem; }
+.news-headlines { margin: 0; padding: 0; list-style: none; }
+.news-headlines li, .news-brief { padding: .7rem 0; border-top: 1px solid var(--rule); }
+.news-headlines .byline, .news-brief .byline { margin: 0 0 .2rem; }
+.news-headlines a { display: inline-block; font: 750 clamp(1.05rem, 1.7vw, 1.35rem)/1.35 var(--heading); }
+.news-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1.15rem; }
+.news-cards .tile-photo { aspect-ratio: 2.25; }
+.news-coverage { display: grid; gap: 1.4rem; }
+.news-brief { scroll-margin-top: 1rem; }
+.news-brief h3 { margin: .25rem 0 .4rem; font: 750 clamp(1.14rem, 2vw, 1.5rem)/1.25 var(--heading); }
+.news-brief > p:not(.byline) { margin: 0 0 .25rem; }
+.news-article-body { max-width: 78ch; margin: 0 auto; }
+
 .footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--rule); padding-block: 1.25rem 1.65rem; font-size: .85rem; }
 .footer-mark { font-size: 1.6rem; }
 .footer nav { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; }
@@ -330,6 +349,7 @@ tbody a { color: var(--red); }
   .rental-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rental-topic-cards .rental-card:nth-child(n) { grid-column: auto; }
   .rental-uses { grid-template-columns: minmax(0, 1fr); }
+  .news-preview-layout:has(.news-cards), .news-issue-layout:has(.news-coverage) { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 33rem) {

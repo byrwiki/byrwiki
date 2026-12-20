@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-21",
+  "briefs": [
+    {
+      "date": "2026-12-18",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/news/2026/summer-holiday-transport",
+      "zh": {
+        "title": "悉尼进入假期交通时刻表，节礼日开始部分铁路施工",
+        "summary": "夏季假期期间，悉尼部分公共交通班次有调整。12 月 26 日起，部分铁路区段陆续施工。涉及机场、跨海港或深夜返程的行程，可以在出门当天重查去程和回程。"
+      },
+      "en": {
+        "title": "Sydney shifts to holiday timetables ahead of Boxing Day trackwork",
+        "summary": "Some public transport services change over the summer break, and work on parts of the rail network starts on 26 December. Recheck both legs of airport, cross-harbour and late-night trips on the day."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Macquarie Technology Group · ASX",
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf",
+      "zh": {
+        "title": "Anthropic 签下悉尼 Macquarie Park 数据中心长期租约",
+        "summary": "Macquarie Technology Group 向澳交所披露，Anthropic 旗下公司将租用 IC3 SuperWest 整栋数据中心，初始租期 15 年。公告披露的是租约，设施全面投用还要看分阶段交付。"
+      },
+      "en": {
+        "title": "Anthropic signs a long-term lease for a Sydney data centre",
+        "summary": "Macquarie Technology Group told the ASX an Anthropic subsidiary will take all of its IC3 SuperWest building in Macquarie Park on an initial 15-year lease. The facility is being delivered in phases."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/australias-population-14-279-million-june",
+      "zh": {
+        "title": "澳洲人口截至 2026 年 6 月接近 2,800 万",
+        "summary": "澳大利亚统计局最新一批人口估计显示，截至 2026 年 6 月的一年，全国人口增长 1.4%。这是全国常住人口估计，查悉尼某个区的租房情况仍需看当地挂牌和通勤。"
+      },
+      "en": {
+        "title": "Australia's population approached 28 million in June",
+        "summary": "The Australian Bureau of Statistics estimates that the population grew 1.4% in the year to June 2026. For a rental search in a particular Sydney suburb, use local listings and commute times alongside the broader population figures."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "sydney-new-years-eve-2026-event-internet",
+      "brand": "eventwifi",
+      "sources": [
+        {
+          "name": "Transport for NSW · Sydney New Year's Eve 2026",
+          "url": "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026"
+        },
+        {
+          "name": "Transport for NSW · Summer holiday transport",
+          "url": "https://transportnsw.info/news/2026/summer-holiday-transport"
+        },
+        {
+          "name": "EventWiFi · Live streaming internet",
+          "url": "https://eventwifi.au/services/live-streaming-internet"
+        }
+      ],
+      "zh": {
+        "title": "悉尼跨年夜办活动，怎样提前安排直播和现场网络？",
+        "summary": "市区封路和交通改道会改变进场时间。提前把设备进场、扫码收款和直播分开排程，给备用连接留一次现场测试的机会。",
+        "sections": [
+          ["按封路时间倒推进场", "新州交通部门列出的跨年夜安排包括悉尼市中心部分道路从中午起封闭、北悉尼部分道路从下午 3 点起封闭，以及 Circular Quay 火车站从下午 3 点起不停靠。以场馆地址查当天的交通地图，分别给货车、搭建人员和设备供应商确认各自入口与到达时间。", "时间表要写进场、彩排、开门和撤场四个节点。给场地方留一个能处理临时改道的联系人，并在活动当天复核进出限制。"],
+          ["把三种网络需求写进场地图", "在一张图上标出入口、收款台和直播席。签到要确认使用设备和断网时如何核验，收款要问支付服务商支持哪些备用办法，直播要把编码设备、同传的路数和预计上行需求告诉网络团队。", "场地有访客 Wi-Fi 时，也请确认直播能否使用单独的有线接入、哪些环节共用同一个上游，以及场地是否允许自带备用设备。"],
+          ["彩排时验证备用连接", "按预计的直播设置做一次测试，同时让工作人员模拟扫码和收款。与场地方约定测试时间，再模拟主连接不可用，记录备用连接接手后推流多久恢复、现场由谁决定切换。", "给摄像或制作团队约定一份本地录制方案。部分支付设备和签到工具并不支持离线；事先确认哪些功能可以继续，哪些需要告知现场工作人员暂停。"],
+          ["什么时候值得找活动网络供应商", "当场地方说不清上行能力、临时摊位离主场较远，或者团队没人负责切换时，可以拿同一张场地图询价。EventWiFi 官网列出的直播网络服务包含现场规划、有线连接和备用连接方案，具体可用线路、进场安排、值守时段和费用应按场地确认。"]
+        ]
+      },
+      "en": {
+        "title": "How to plan event internet for New Year's Eve in Sydney",
+        "summary": "Road closures and changed transport affect load-in. Schedule equipment delivery, QR check-in, payments and streaming separately, and leave time to test the backup connection.",
+        "sections": [
+          ["Work backwards from road closures", "Transport for NSW lists road closures in the city from noon and in North Sydney from 3 pm, and trains skipping Circular Quay from 3 pm. Look up the venue on the event traffic map and confirm the entrance and arrival window for each vehicle, crew and supplier.", "Put load-in, rehearsal, doors and pack-down on the same schedule. Give the venue a contact who can handle a change of route, and recheck access restrictions on the day."],
+          ["Mark three network needs on the floor plan", "Mark the entrance, payment desks and streaming position. Ask how tickets can be checked during an outage, confirm fallback options with the payment provider, and tell the production and network crews which encoders and concurrent streams you are planning.", "If the venue has guest Wi-Fi, ask whether production can use a dedicated wired connection, which systems share an upstream connection, and whether you can bring your own backup equipment."],
+          ["Rehearse the backup alongside the show", "Test the intended stream settings while staff simulate check-in and payments. Agree on a rehearsal window with the venue, simulate a primary connection failure and record how long the stream takes to recover and who makes the call to switch.", "Arrange local recording with the production crew. Some payment terminals and check-in tools have limited offline features. Confirm what can continue and what front-of-house staff would need to pause."],
+          ["When to bring in an event network provider", "Get quotes against the same floor plan if the venue cannot specify upload capacity, temporary stalls are far from the main building, or nobody on the crew owns the switchover. EventWiFi lists live streaming planning, wired connections and backup options. Ask what connections, access windows, on-site hours and pricing apply to your venue."]
+        ]
+      }
+    }
+  ]
+}

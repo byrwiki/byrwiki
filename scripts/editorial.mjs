@@ -4,6 +4,7 @@ import { englishArticles } from './articles-en.mjs';
 import { providerFeature } from './provider-feature.mjs';
 import { directoryListings, geographicListings, rankingReports } from './provider-sources.mjs';
 import { rentalCopy, rentalGuides, rentalHubPath, rentalImageSizes, rentalOrigin, rentalPublished, rentalUpdated } from './rental-guides.mjs';
+import { issuePath, newsArticlePath, newsCopy, newsPath, readNewsIssues } from './news.mjs';
 
 const origin = 'https://byr.wiki';
 const brand = 'BYR.WIKI';
@@ -156,6 +157,7 @@ function frame(locale, { title, description, path, kind = 'website', image, sche
     </div>
     <nav class="wrap category-nav" aria-label="${locale.navigation}">
       ${pageLink('/', locale.home)}
+      ${pageLink(newsPath, newsCopy[languageKey(locale)].title)}
       ${pageLink(providerFeature.path, featureCopy(locale).label)}
       ${pageLink(rentalHubPath, rentalCopy[languageKey(locale)].nav)}
       ${Object.entries(locale.channels).map(([id, label]) => `<a href="${homeUrl}#${id}">${label}</a>`).join('')}
@@ -226,7 +228,7 @@ function featurePreview(locale) {
   </section>`;
 }
 
-function home(locale, stories) {
+function home(locale, stories, latestIssue) {
   const lead = stories.get('sydney-it-fix');
   const featured = ['sydney-3d-printing-guide', 'tiffcofio', 'australia-online-resources'];
   const homeUrl = located(locale, '/');
@@ -239,6 +241,7 @@ function home(locale, stories) {
     content: `<main class="wrap home" id="main" tabindex="-1">
     <h1 class="edition-heading">${locale.name}</h1>
     ${rentalPreview(locale)}
+    ${latestIssue ? newsPreview(locale, latestIssue) : ''}
     ${featurePreview(locale)}
     <section class="home-section featured" aria-labelledby="featured">
       <h2 class="section-label" id="featured">${locale.featured}</h2>
@@ -646,13 +649,171 @@ function privacy(locale) {
   });
 }
 
-const pairedPaths = [['/', rentalUpdated], [providerFeature.path, providerFeature.checked],
+function newsBrand(locale, slug) {
+  if (slug === 'zhaofang') {
+    return {
+      name: 'Zhaofang.au',
+      path: rentalHubPath,
+      website: rentalOrigin + (en(locale) ? '/en/' : '/'),
+      image: [
+        origin + rentalImagePath(locale, 'home-types', 1),
+        rentalCopy[languageKey(locale)].hubCover,
+        rentalCopy[languageKey(locale)].imageCredit,
+        'contain',
+      ],
+    };
+  }
+  const article = editions[languageKey(locale)].get(slug);
+  return { name: article.subject, path: articlePath(slug), website: article.sources[0][1], image: article.image };
+}
+
+function newsCard(locale, article) {
+  const copy = article[languageKey(locale)];
+  const { name, image } = newsBrand(locale, article.brand);
+  return `<article class="story-card">
+    <a href="${located(locale, newsArticlePath(article.slug))}">
+      ${photo(image, 'tile-photo')}
+      <div class="tile-content">
+        <p class="kicker">${esc(name)}</p>
+        <h3>${headline(copy.title)}</h3>
+        <p class="tile-summary">${esc(copy.summary)}</p>
+      </div>
+    </a>
+  </article>`;
+}
+
+function newsPreview(locale, issue, archive = false) {
+  const lang = languageKey(locale);
+  const copy = newsCopy[lang];
+  const path = located(locale, issuePath(issue.date));
+  const briefs = archive ? issue.briefs : issue.briefs.slice(0, 3);
+  return `<section class="home-section news-preview" aria-labelledby="latest-news">
+    <header class="news-section-heading">
+      <h2 class="section-label" id="latest-news">${archive ? dateLabel(locale, issue.date) : copy.title}</h2>
+      <a class="section-link" href="${archive ? path : located(locale, newsPath)}">${archive ? copy.readIssue : copy.view} <span aria-hidden="true">→</span></a>
+    </header>
+    <div class="news-preview-layout">
+      <ul class="news-headlines">${briefs.map((brief, index) => `<li>
+        <p class="byline"><span>${esc(brief.source)}</span>${time(locale, brief.date)}</p>
+        <a href="${path}#brief-${index + 1}">${headline(brief[lang].title)}</a>
+      </li>`).join('')}</ul>
+      ${issue.articles.length ? `<div class="news-cards">${issue.articles.map(article => newsCard(locale, article)).join('')}</div>` : ''}
+    </div>
+  </section>`;
+}
+
+function newsIndex(locale, issues) {
+  const copy = newsCopy[languageKey(locale)];
+  const [latest, ...earlier] = issues;
+  return frame(locale, {
+    title: copy.title, description: copy.summary, path: newsPath,
+    schema: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: copy.title, inLanguage: locale.lang },
+    content: `<main class="wrap reading news-index" id="main" tabindex="-1">
+      <header class="story-heading"><h1>${copy.title}</h1><p class="standfirst">${copy.summary}</p></header>
+      ${latest ? newsPreview(locale, latest, true) : ''}
+      ${earlier.length ? `<section class="home-section" aria-labelledby="news-archive">
+        <h2 class="section-label" id="news-archive">${copy.archives}</h2>
+        <ul class="news-headlines">${earlier.map(issue => `<li><a href="${located(locale, issuePath(issue.date))}">${time(locale, issue.date)}</a></li>`).join('')}</ul>
+      </section>` : ''}
+    </main>`,
+  });
+}
+
+function newsIssue(locale, issue) {
+  const lang = languageKey(locale);
+  const copy = newsCopy[lang];
+  const title = `${copy.title} · ${dateLabel(locale, issue.date)}`;
+  const path = issuePath(issue.date);
+  return frame(locale, {
+    title, path, description: issue.briefs.map(brief => brief[lang].title).slice(0, 3).join(' · '),
+    schema: {
+      '@context': 'https://schema.org', '@type': 'CollectionPage', name: title,
+      datePublished: issue.date, inLanguage: locale.lang, citation: issue.briefs.map(brief => brief.url),
+    },
+    content: `<main class="wrap reading" id="main" tabindex="-1">
+      <nav class="breadcrumb" aria-label="${locale.breadcrumbs}"><a href="${located(locale, newsPath)}">${copy.title}</a></nav>
+      <header class="story-heading"><h1>${esc(title)}</h1></header>
+      <div class="news-issue-layout">
+        <section aria-labelledby="briefing-headlines">
+          <h2 class="section-label" id="briefing-headlines">${copy.briefs}</h2>
+          ${issue.briefs.map((brief, index) => `<article id="brief-${index + 1}" class="news-brief">
+            <p class="byline"><span>${esc(brief.source)}</span>${time(locale, brief.date)}</p>
+            <h3>${headline(brief[lang].title)}</h3>
+            <p>${esc(brief[lang].summary)}</p>
+            <a class="section-link" href="${esc(brief.url)}">${copy.source} <span class="visually-hidden">· ${esc(brief.source)}</span> <span aria-hidden="true">↗</span></a>
+          </article>`).join('')}
+        </section>
+        ${issue.articles.length ? `<section aria-labelledby="news-coverage">
+          <h2 class="section-label" id="news-coverage">${copy.coverage}</h2>
+          <div class="news-coverage">${issue.articles.map(article => newsCard(locale, article)).join('')}</div>
+        </section>` : ''}
+      </div>
+    </main>`,
+  });
+}
+
+function newsArticle(locale, date, article) {
+  const lang = languageKey(locale);
+  const copy = newsCopy[lang];
+  const { title, summary, sections } = article[lang];
+  const { name, path: guidePath, website, image } = newsBrand(locale, article.brand);
+  const path = newsArticlePath(article.slug);
+  const target = new URL(website);
+  target.searchParams.set('utm_source', 'byr.wiki');
+  target.searchParams.set('utm_medium', 'referral');
+  target.searchParams.set('utm_campaign', 'daily-briefing');
+  target.searchParams.set('utm_content', `${lang}-${article.slug}`);
+  const publisher = { '@type': 'Organization', name: brand, url: origin };
+  return frame(locale, {
+    title, description: summary, path, kind: 'article', image,
+    schema: {
+      '@context': 'https://schema.org', '@type': 'NewsArticle',
+      mainEntityOfPage: origin + located(locale, path), headline: title, description: summary,
+      image: image[0], datePublished: date, inLanguage: locale.lang,
+      author: publisher, publisher, citation: article.sources.map(source => source.url),
+    },
+    content: `<main class="wrap reading" id="main" tabindex="-1">
+      <nav class="breadcrumb" aria-label="${locale.breadcrumbs}"><a href="${located(locale, newsPath)}">${copy.title}</a><span aria-hidden="true">/</span><a href="${located(locale, issuePath(date))}">${dateLabel(locale, date)}</a></nav>
+      <article>
+        <header class="article-hero">
+          <div class="story-heading">
+            <p class="kicker">${esc(name)}</p>
+            <h1>${headline(title)}</h1>
+            <p class="standfirst">${esc(summary)}</p>
+            <p class="byline"><span>${brand}</span>${time(locale, date)}</p>
+          </div>
+          ${figure(image)}
+        </header>
+        <div class="news-article-body prose">
+          ${sections.map(([heading, ...paragraphs]) => `<section><h2>${headline(heading)}</h2>${paragraphs.map(text => `<p>${esc(text)}</p>`).join('')}</section>`).join('')}
+          <div class="rental-actions">
+            <a class="rental-action" href="${esc(target.href)}" rel="sponsored">${esc(copy.visit(name))} <span aria-hidden="true">↗</span></a>
+            <a class="section-link" href="${located(locale, guidePath)}">${esc(copy.compare(name))} <span aria-hidden="true">→</span></a>
+          </div>
+          <section class="sources">
+            <h2>${locale.sources}</h2>
+            <ul>${article.sources.map(source => `<li><a href="${esc(source.url)}">${esc(source.name)} <span aria-hidden="true">↗</span></a></li>`).join('')}</ul>
+          </section>
+        </div>
+      </article>
+    </main>`,
+  });
+}
+
+const pairedPaths = [[providerFeature.path, providerFeature.checked],
   [rentalHubPath, rentalUpdated], ...rentalGuides.map(guide => [rentalGuidePath(guide.slug), rentalUpdated]),
   ...articles.map(article => [articlePath(article.slug), dated(article)]), ['/privacy/']];
 const archivePaths = ['/legacy/', '/legacy/index2', '/legacy/liuyan', '/legacy/new/'];
 
-function sitemap() {
-  const pairs = pairedPaths.flatMap(([path, date]) => Object.values(locales).map(locale => `  <url>
+function sitemap(issues) {
+  const latest = issues[0]?.date;
+  const homeUpdated = latest && latest > rentalUpdated ? latest : rentalUpdated;
+  const newsPaths = issues.flatMap(issue => [
+    [issuePath(issue.date), issue.date],
+    ...issue.articles.map(article => [newsArticlePath(article.slug), issue.date]),
+  ]);
+  const paths = [['/', homeUpdated], [newsPath, latest], ...newsPaths, ...pairedPaths];
+  const pairs = paths.flatMap(([path, date]) => Object.values(locales).map(locale => `  <url>
   <loc>${origin}${located(locale, path)}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}
   ${alternates(path, true)}
   </url>`));
@@ -664,10 +825,16 @@ ${[...pairs, ...archivePaths.map(path => `  <url><loc>${origin}${path}</loc></ur
 }
 
 export async function writeEditorialSite(output) {
+  const issues = await readNewsIssues();
   for (const [id, locale] of Object.entries(locales)) {
     const stories = editions[id];
     const pages = [
-      ['/', home(locale, stories)],
+      ['/', home(locale, stories, issues[0])],
+      [newsPath, newsIndex(locale, issues)],
+      ...issues.flatMap(issue => [
+        [issuePath(issue.date), newsIssue(locale, issue)],
+        ...issue.articles.map(article => [newsArticlePath(article.slug), newsArticle(locale, issue.date, article)]),
+      ]),
       [providerFeature.path, providerStory(locale, stories)],
       [rentalHubPath, rentalHub(locale)],
       ...rentalGuides.map(guide => [rentalGuidePath(guide.slug), rentalDetail(locale, guide)]),
@@ -680,5 +847,5 @@ export async function writeEditorialSite(output) {
       await writeFile(new URL('index.html', directory), html, 'utf8');
     }
   }
-  await writeFile(new URL('sitemap.xml', output), sitemap(), 'utf8');
+  await writeFile(new URL('sitemap.xml', output), sitemap(issues), 'utf8');
 }
