@@ -3,6 +3,7 @@ import { articles, channels, issueDate } from './articles.mjs';
 import { englishArticles } from './articles-en.mjs';
 import { providerFeature } from './provider-feature.mjs';
 import { directoryListings, geographicListings, rankingReports } from './provider-sources.mjs';
+import { rentalCopy, rentalGuides, rentalHubPath, rentalImageSizes, rentalOrigin, rentalPublished } from './rental-guides.mjs';
 
 const origin = 'https://byr.wiki';
 const brand = 'BYR.WIKI';
@@ -80,6 +81,8 @@ const esc = value => String(value).replace(/[&<>"']/g, matched => entities[match
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const headline = value => esc(value).replaceAll('Wi-Fi', '<span class="keep-together">Wi-Fi</span>');
 const featureCopy = locale => providerFeature[en(locale) ? 'en' : 'zh'];
+const languageKey = locale => en(locale) ? 'en' : 'zh';
+const rentalGuidePath = slug => rentalHubPath + slug + '/';
 
 function localiseArticle(article) {
   const translation = englishArticles[article.slug];
@@ -154,6 +157,7 @@ function frame(locale, { title, description, path, kind = 'website', image, sche
     <nav class="wrap category-nav" aria-label="${locale.navigation}">
       ${pageLink('/', locale.home)}
       ${pageLink(providerFeature.path, featureCopy(locale).label)}
+      ${pageLink(rentalHubPath, rentalCopy[languageKey(locale)].nav)}
       ${Object.entries(locale.channels).map(([id, label]) => `<a href="${homeUrl}#${id}">${label}</a>`).join('')}
     </nav>
   </header>
@@ -235,6 +239,7 @@ function home(locale, stories) {
     content: `<main class="wrap home" id="main" tabindex="-1">
     <h1 class="edition-heading">${locale.name}</h1>
     ${featurePreview(locale)}
+    ${rentalPreview(locale)}
     <section class="home-section featured" aria-labelledby="featured">
       <h2 class="section-label" id="featured">${locale.featured}</h2>
       <div class="lead-grid">
@@ -470,6 +475,152 @@ function providerStory(locale, stories) {
   });
 }
 
+function rentalPreview(locale) {
+  const lang = languageKey(locale);
+  const copy = rentalCopy[lang];
+  return `<section class="rental-preview" aria-labelledby="renting-preview">
+    <div>
+      <p class="kicker">${copy.promotion}</p>
+      <h2 id="renting-preview"><a href="${located(locale, rentalHubPath)}">${esc(copy.title)}</a></h2>
+    </div>
+    <ul>${rentalGuides.slice(0, 3).map(guide => `<li><a href="${located(locale, rentalGuidePath(guide.slug))}">${esc(guide[lang].action.replace(/^(打开|Open |Explore )/, ''))}</a></li>`).join('')}</ul>
+    <a class="section-link" href="${located(locale, rentalHubPath)}">${copy.start} <span aria-hidden="true">→</span></a>
+  </section>`;
+}
+
+function rentalImage(locale, slug, number, alt, priority = false) {
+  const key = `${languageKey(locale)}-${slug}-${number}`;
+  const [width, height] = rentalImageSizes[key];
+  return `<img src="/directory/zhaofang/${key}.webp" alt="${esc(alt)}" width="${width}" height="${height}" decoding="async" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
+}
+
+function rentalLink(locale, path, label, campaign) {
+  const href = new URL(locale.prefix + path, rentalOrigin);
+  if (campaign) {
+    href.search = new URLSearchParams({
+      utm_source: 'byr.wiki',
+      utm_medium: 'referral',
+      utm_campaign: 'zhaofang-guides',
+      utm_content: `${languageKey(locale)}-${campaign}`,
+    }).toString();
+  }
+  return `<a class="${campaign ? 'rental-action' : 'section-link'}" href="${esc(href.href)}" rel="sponsored">${esc(label)} <span aria-hidden="true">↗</span></a>`;
+}
+
+function rentalCards(locale, guides, thumbnails = false) {
+  const lang = languageKey(locale);
+  return `<div class="rental-cards ${thumbnails ? 'with-thumbnails' : ''}">${guides.map(guide => {
+    const copy = guide[lang];
+    const picture = copy.steps.find(([, , image]) => image)[2];
+    return `<article class="rental-card">
+      <a href="${located(locale, rentalGuidePath(guide.slug))}">
+        ${thumbnails ? `<div class="rental-thumbnail">${rentalImage(locale, guide.slug, picture[0], '')}</div>` : ''}
+        <h3>${esc(copy.title)}</h3>
+        <p>${esc(copy.summary)}</p>
+      </a>
+    </article>`;
+  }).join('')}</div>`;
+}
+
+function rentalHub(locale) {
+  const lang = languageKey(locale);
+  const copy = rentalCopy[lang];
+  const url = origin + located(locale, rentalHubPath);
+  const image = `${origin}/directory/zhaofang/${lang}-home-types-1.webp`;
+  return frame(locale, {
+    title: copy.title,
+    description: copy.summary,
+    path: rentalHubPath,
+    image: [image, copy.hubCover],
+    schema: {
+      '@context': 'https://schema.org', '@type': 'CollectionPage',
+      name: copy.title, description: copy.summary, url, inLanguage: locale.lang,
+      hasPart: rentalGuides.map(guide => ({
+        '@type': 'Article', name: guide[lang].title,
+        url: origin + located(locale, rentalGuidePath(guide.slug)),
+      })),
+    },
+    content: `<main class="wrap reading rental-hub" id="main" tabindex="-1">
+      <header class="article-hero">
+        <div class="story-heading">
+          <p class="kicker">${copy.promotion}</p>
+          <h1>${esc(copy.title)}</h1>
+          <p class="standfirst">${esc(copy.summary)}</p>
+          <p class="rental-disclosure">${esc(copy.disclosure)}</p>
+          <div class="rental-actions"><a class="rental-action" href="#rental-topics">${copy.start} <span aria-hidden="true">↓</span></a>
+          ${rentalLink(locale, '/', copy.openSite, 'overview')}</div>
+        </div>
+        <figure class="rental-picture rental-cover">
+          ${rentalImage(locale, 'home-types', 1, copy.hubCover, true)}
+          <figcaption>${esc(copy.hubCover)}</figcaption>
+        </figure>
+      </header>
+      <section class="home-section" aria-labelledby="rental-topics">
+        <h2 class="section-label" id="rental-topics">${copy.heading}</h2>
+        ${rentalCards(locale, rentalGuides.slice(0, 3), true)}
+        ${rentalCards(locale, rentalGuides.slice(3))}
+      </section>
+    </main>`,
+  });
+}
+
+function rentalDetail(locale, guide) {
+  const lang = languageKey(locale);
+  const copy = rentalCopy[lang];
+  const { title, summary, action, steps, note } = guide[lang];
+  const path = rentalGuidePath(guide.slug);
+  const url = origin + located(locale, path);
+  const guideUrl = `${rentalOrigin}${locale.prefix}/how-to/${guide.slug}`;
+  const image = `${origin}/directory/zhaofang/${lang}-${guide.slug}-1.webp`;
+  return frame(locale, {
+    title, description: summary, path, kind: 'article', image: [image, steps.find(([, , picture]) => picture)[2][1]],
+    schema: {
+      '@context': 'https://schema.org', '@type': 'Article',
+      mainEntityOfPage: url, headline: title, description: summary, image,
+      datePublished: rentalPublished, inLanguage: locale.lang, citation: guideUrl,
+      author: { '@type': 'Organization', name: brand, url: origin },
+    },
+    content: `<main class="wrap reading rental-story" id="main" tabindex="-1">
+      <nav class="breadcrumb" aria-label="${locale.breadcrumbs}"><a href="${located(locale, '/') }">${locale.home}</a><span aria-hidden="true">/</span><a href="${located(locale, rentalHubPath)}">${copy.nav}</a></nav>
+      <article aria-labelledby="rental-title">
+        <header class="story-heading rental-story-heading">
+          <p class="kicker">${copy.promotion}</p>
+          <h1 id="rental-title">${esc(title)}</h1>
+          <p class="standfirst">${esc(summary)}</p>
+          <p class="rental-disclosure">${esc(copy.disclosure)}</p>
+          ${rentalLink(locale, guide.tool, action, guide.slug)}
+        </header>
+        <div class="article-layout rental-story-layout">
+          <aside class="story-sidebar" aria-labelledby="rental-contents">
+            <h2 class="section-label" id="rental-contents">${locale.contents}</h2>
+            <nav aria-labelledby="rental-contents">${steps.map(([heading], i) => `<a href="#rental-step-${i + 1}">${esc(heading)}</a>`).join('')}<a href="#rental-watch">${copy.watch}</a></nav>
+          </aside>
+          <div class="prose rental-instructions">
+            ${steps.map(([heading, paragraph, picture], i) => `<section aria-labelledby="rental-step-${i + 1}">
+              <h2 id="rental-step-${i + 1}">${i + 1}. ${esc(heading)}</h2>
+              <p>${esc(paragraph)}</p>
+              ${picture ? `<figure class="rental-picture">${rentalImage(locale, guide.slug, picture[0], picture[1])}<figcaption>${copy.imageExample} · ${esc(picture[1])}</figcaption></figure>` : ''}
+            </section>`).join('')}
+            <section class="takeaways" aria-labelledby="rental-watch">
+              <h2 id="rental-watch">${copy.watch}</h2><p>${esc(note)}</p>
+              <p class="rental-disclosure">${copy.imageNote}</p>
+            </section>
+            <div class="rental-actions">
+              ${rentalLink(locale, guide.tool, action, guide.slug)}
+              ${rentalLink(locale, '/how-to/' + guide.slug, copy.original)}
+              ${guide.pricing ? rentalLink(locale, '/pricing', copy.pricing) : ''}
+            </div>
+          </div>
+        </div>
+      </article>
+      <section class="home-section" aria-labelledby="rental-related">
+        <h2 class="section-label" id="rental-related">${copy.readMore}</h2>
+        ${rentalCards(locale, rentalGuides.filter(other => other !== guide))}
+      </section>
+    </main>`,
+  });
+}
+
 function privacy(locale) {
   return frame(locale, {
     title: locale.privacyTitle,
@@ -485,7 +636,9 @@ function privacy(locale) {
   });
 }
 
-const pairedPaths = [['/', issueDate], [providerFeature.path, providerFeature.checked], ...articles.map(article => [articlePath(article.slug), dated(article)]), ['/privacy/']];
+const pairedPaths = [['/', rentalPublished], [providerFeature.path, providerFeature.checked],
+  [rentalHubPath, rentalPublished], ...rentalGuides.map(guide => [rentalGuidePath(guide.slug), rentalPublished]),
+  ...articles.map(article => [articlePath(article.slug), dated(article)]), ['/privacy/']];
 const archivePaths = ['/legacy/', '/legacy/index2', '/legacy/liuyan', '/legacy/new/'];
 
 function sitemap() {
@@ -506,6 +659,8 @@ export async function writeEditorialSite(output) {
     const pages = [
       ['/', home(locale, stories)],
       [providerFeature.path, providerStory(locale, stories)],
+      [rentalHubPath, rentalHub(locale)],
+      ...rentalGuides.map(guide => [rentalGuidePath(guide.slug), rentalDetail(locale, guide)]),
       ['/privacy/', privacy(locale)],
       ...Array.from(stories, ([slug, article]) => [articlePath(slug), detail(locale, article, stories)]),
     ];
