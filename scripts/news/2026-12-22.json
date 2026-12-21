@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-22",
+  "briefs": [
+    {
+      "date": "2026-12-22",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604",
+      "zh": {
+        "title": "澳洲国家内阁讨论近期网络攻击，企业需准备服务中断预案",
+        "summary": "ABC 报道称，过去一个月有 50 多家大型企业遭遇网络攻击，国家内阁当天听取澳大利亚信号局简报并讨论跨政府协调。商户和个人应从机构官网核对服务状态，保留备用付款、身份验证和联络方式，不要根据社交媒体传言操作。"
+      },
+      "en": {
+        "title": "National cabinet discusses recent cyber attacks as businesses prepare for disruption",
+        "summary": "ABC reports that more than 50 major businesses were hit by cyber attacks in the past month. National cabinet is receiving a briefing from the Australian Signals Directorate and discussing coordination. Check official service-status pages and keep alternative payment, authentication and contact options rather than acting on social-media rumours."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Australian Research Council",
+      "url": "https://www.arc.gov.au/news-and-publications/media/supporting-australias-next-generation-researchers",
+      "zh": {
+        "title": "澳洲投入 2.371 亿澳元支持 451 项青年研究人员计划",
+        "summary": "澳大利亚研究委员会宣布，联邦政府通过 Discovery Early Career Researcher Award 计划投入 2.371 亿澳元，支持 451 项资助。准备申请研究岗位或博士后机会的人，应继续到获资助高校和项目的官方页面确认招聘时间与资格，而不是把拨款公告直接当作职位开放。"
+      },
+      "en": {
+        "title": "Australia allocates $237.1 million to 451 early-career research awards",
+        "summary": "The Australian Research Council says $237.1 million in Australian Government funding will support 451 Discovery Early Career Researcher Awards. Prospective research staff should check the funded universities and project pages for actual recruitment dates and eligibility; a grant announcement is not itself a job opening."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Australian Department of Home Affairs",
+      "url": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx",
+      "zh": {
+        "title": "澳洲新技术移民打分表将于 2027 年 7 月 1 日启用",
+        "summary": "新打分表适用于 189、190 和 491 签证，调整学历、英语、年龄、伴侣与专业年等项目。未获邀请的 EOI 可从 2027 年 4 月 2 日起更新；已按旧规则获邀者仍须在邀请后的 60 天内且不晚于 6 月 30 日递交，具体资格应以 Home Affairs 最新说明为准。"
+      },
+      "en": {
+        "title": "Australia's new skilled-migration points test starts on 1 July 2027",
+        "summary": "The revised test applies to subclasses 189, 190 and 491 and changes how qualifications, English, age, partners and Professional Year study are treated. Uninvited EOI holders can update from 2 April 2027; people invited under the current test must still lodge within 60 days and by 30 June. Check Home Affairs for updated eligibility details."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Australian Department of Industry, Science and Resources",
+      "url": "https://www.industry.gov.au/news/australias-resources-and-energy-export-earnings-set-remain-healthy",
+      "zh": {
+        "title": "澳洲预计 2026–27 年资源与能源出口收入达 4,300 亿澳元",
+        "summary": "政府 12 月资源与能源季度报告预计，出口收入将从 2025–26 年的 4,030 亿澳元升至 2026–27 年的 4,300 亿澳元，之后回落。报告也把电网扩建和 AI 数据中心列为铜需求驱动因素之一；这是行业预测，不代表相关商品价格或企业投资必然按同一路径变化。"
+      },
+      "en": {
+        "title": "Australia forecasts $430 billion in resources and energy exports for 2026–27",
+        "summary": "The December Resources and Energy Quarterly forecasts export earnings rising from $403 billion in 2025–26 to $430 billion in 2026–27 before easing. It also identifies electricity-grid and AI data-centre investment as one driver of copper demand. The figures are an industry outlook, not a guarantee of commodity prices or company investment."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "ABC News · WA Police",
+      "url": "https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208",
+      "zh": {
+        "title": "西澳警方在 Scarborough 启动为期 12 个月的 AI 视频分析试点",
+        "summary": "系统会从 CCTV 画面中寻找武器、打斗、异常聚集或人员倒地等情况，再交由人工操作员判断。警方称无关犯罪的图像会删除，开发商不接触数据；试点仍需检验误报、不同群体错误率和数据保留是否符合承诺。"
+      },
+      "en": {
+        "title": "WA Police begins a 12-month AI video-analytics trial at Scarborough",
+        "summary": "The system scans CCTV for possible weapons, fights, unusual gatherings or people falling, then alerts a human operator. Police say images unrelated to crime will be deleted and the developer will not access the data. The trial still needs evidence on false alerts, error rates across groups and whether retention practices match the stated safeguards."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "australia-skilled-migration-points-2027-student-housing-plan",
+      "brand": "zhaofang",
+      "sources": [
+        {
+          "name": "Department of Home Affairs · New skilled visa points test",
+          "url": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx"
+        },
+        {
+          "name": "Minister for Home Affairs · Skilled migration points reform",
+          "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/new-skilled-migration-points-test-to-strengthen-australias-future-workforce.aspx"
+        },
+        {
+          "name": "Zhaofang.au · Campus and suburb rental search",
+          "url": "https://zhaofang.au/"
+        }
+      ],
+      "zh": {
+        "title": "澳洲技术移民打分表将更新：留学生和毕业生现在该核对什么？",
+        "summary": "新打分表于 2027 年 7 月 1 日启用，影响 189、190 和 491 签证。先分清自己是否属于受影响人群，再按官方节点更新 EOI；住房安排则应跟着已确认的学校、工作地点和签证时间线走。",
+        "sections": [
+          [
+            "先确认变化是否适用于你",
+            "Home Affairs 列出的受影响签证是 189 技术独立、190 州担保和 491 偏远地区技术工作签证。公告并不是学生签证或 485 毕业生签证的新打分表；仍在读书、持 485 或准备其他类别申请的人，不应只凭这则消息判断自己的签证状态。",
+            "新规则更重视学历、英语、技能和年龄，也调整伴侣分数，并取消 Professional Year 的加分。各项目的最终分值和资格细节应继续查看 Home Affairs 更新；涉及个人路径时，应向注册移民代理或合资格法律专业人士确认。"
+          ],
+          [
+            "把三个官方日期写进自己的时间线",
+            "从 2027 年 4 月 2 日起，尚未获邀的申请人可以在 SkillSelect 新建或更新 EOI。按旧打分表已经获邀的人，仍要在邀请日期后 60 天内递交，并且最迟不能晚于 2027 年 6 月 30 日；从 7 月 1 日起递交的相关签证申请按新表评估。",
+            "现在可以整理学历证明、英语成绩、工作与伴侣资料，但不要为了追赶日期提交无法证明的内容。EOI、邀请和签证申请是不同阶段；收到确认前，也不要把预期邀请当作已经获批。"
+          ],
+          [
+            "住房不要只跟着 EOI 猜测",
+            "如果学校、实习或工作城市尚未确定，先比较短租、可转租条件和通勤范围，再决定是否签较长租期。计划走 190 或 491 的人，还要把州或地区选择与实际学习、工作和居住安排分开核对，不能用一套房的地址反推自己符合移民条件。",
+            "签约前记录开学、毕业、工作开始、EOI 更新和现有租约结束日期。任何一个节点仍不确定时，都应为搬家、押金、家具和网络开通留出缓冲。"
+          ],
+          [
+            "Zhaofang 能帮到的是找房这一段",
+            "Zhaofang 官网可以按学校、校区、城市、通勤偏好、入住时间和房型比较挂牌，也列出带看、租房申请与入住支持。它不提供移民判断，也不能确认签证资格。",
+            "当学习或工作地点已经明确后，可以用校区和地图筛选缩小范围，再逐套核对可入住日、租期、费用和申请材料。签证问题回到 Home Affairs 或合资格专业人士，租房问题再交给房源、中介和租房服务团队分别确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Australia's skilled-migration points test is changing: what should students and graduates check now?",
+        "summary": "The new test starts on 1 July 2027 and affects subclasses 189, 190 and 491. First establish whether it applies to you, then work to the official EOI dates. Housing plans should follow confirmed study, work and visa timelines.",
+        "sections": [
+          [
+            "Check whether the change applies to you",
+            "Home Affairs lists the affected visas as Skilled Independent 189, Skilled Nominated 190 and Skilled Work Regional 491. The announcement is not a new points test for student visas or the Temporary Graduate 485 visa. Students, 485 holders and people considering other pathways should not infer their status from this announcement alone.",
+            "The revised test places more weight on qualifications, English, skills and age, changes partner points and removes points for a Professional Year. Keep checking Home Affairs for the final detail. For an individual pathway, use a registered migration agent or appropriately qualified legal professional."
+          ],
+          [
+            "Put the three official dates on one timeline",
+            "From 2 April 2027, people who have not been invited can submit a new EOI or update an existing one in SkillSelect. People already invited under the current test must still lodge within 60 days of the invitation and no later than 30 June 2027. Relevant applications lodged from 1 July use the new test.",
+            "You can organise qualification records, English results, employment evidence and partner information now, but do not add claims you cannot prove just to meet a date. An EOI, an invitation and a visa application are separate stages; an expected invitation is not an approval."
+          ],
+          [
+            "Do not let an EOI guess dictate a long lease",
+            "If the city for study, placement or work is not settled, compare shorter stays, transfer conditions and realistic commute areas before committing to a longer lease. Prospective 190 or 491 applicants should verify state or regional requirements separately from their housing search; a rental address alone does not establish migration eligibility.",
+            "Record course, graduation, employment, EOI-update and lease-end dates together. Where any one of them remains uncertain, leave practical buffers for moving, bond, furniture and internet setup."
+          ],
+          [
+            "Where Zhaofang fits—and where it does not",
+            "Zhaofang lists rental search tools by university, campus, city, commute preference, move-in date and property type, alongside viewing, application and settling-in support. It does not provide migration assessments or confirm visa eligibility.",
+            "Once a study or work location is confirmed, use campus and map filters to narrow the area, then verify availability, lease term, costs and application documents for each listing. Keep visa questions with Home Affairs or a qualified professional, and confirm rental questions separately with the listing, agent or housing-support team."
+          ]
+        ]
+      }
+    }
+  ]
+}
