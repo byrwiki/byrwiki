@@ -52,6 +52,19 @@
         "title": "1800MEDICARE adds round-the-clock GP telehealth over the holidays",
         "summary": "From 6 pm on 23 December to 8 am on 4 January 2027, callers to 1800 633 422 can be triaged by a nurse and access free 24-hour GP telehealth when appropriate. The service is open to everyone in Australia, including visitors and international students; emergencies still require 000."
       }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/news/2026/free-transport-wi-fi-trialled-on-regional-trains",
+      "zh": {
+        "title": "NSW TrainLink 两列区域列车开始试行免费 Wi‑Fi",
+        "summary": "试点先在一列 XPT 上线，另一列 Xplorer 计划于 2027 年初加入；并非相关线路每一班车都有 Wi‑Fi，乘客应看车厢标识。连接和流量上限会随地点、客流及网络条件变化，出行前仍应准备离线资料或移动数据。"
+      },
+      "en": {
+        "title": "Free Wi-Fi trial begins on two NSW TrainLink regional trains",
+        "summary": "The trial starts on one XPT, with one Xplorer due to join in early 2027. Not every service on the listed routes will have Wi-Fi, so passengers should look for onboard signage. Coverage and fair-use limits can vary with location, demand and network conditions; keep key files offline or have mobile data available."
+      }
     }
   ],
   "articles": [
@@ -119,6 +132,74 @@
           [
             "When to bring in an event network provider",
             "Get quotes against the same floor plan if the venue cannot specify upload capacity, temporary stalls are far from the main building, or nobody on the crew owns the switchover. EventWiFi lists live streaming planning, wired connections and backup options. Ask what connections, access windows, on-site hours and pricing apply to your venue."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "nsw-trainlink-wifi-safe-remote-work",
+      "brand": "wangluo",
+      "sources": [
+        {
+          "name": "Transport for NSW · Free Transport Wi-Fi trial",
+          "url": "https://transportnsw.info/news/2026/free-transport-wi-fi-trialled-on-regional-trains"
+        },
+        {
+          "name": "Australian Cyber Security Centre · Secure your online activity",
+          "url": "https://www.cyber.gov.au/publication/personal-cyber-security-handbook/secure-your-online-activity"
+        },
+        {
+          "name": "Wangluo · Business IT and cybersecurity",
+          "url": "https://wangluo.au/"
+        }
+      ],
+      "zh": {
+        "title": "坐 NSW TrainLink 办公：免费 Wi‑Fi 可以做什么，哪些工作应换网络？",
+        "summary": "区域列车免费 Wi‑Fi 试点适合浏览、收发普通邮件和轻量协作，但它仍是公共网络。出发前准备离线文件、移动热点和公司的远程办公规则，能减少途中断线和数据风险。",
+        "sections": [
+          [
+            "先确认这班车是否参加试点",
+            "Transport for NSW 表示，试点从一列 XPT 开始，另一列 Xplorer 将于 2027 年初加入。两列车会按运营安排出现在多条区域线路上，但并非这些线路的每一班车都有服务。上车后查看车厢外的标识或座椅口袋说明，再选择“Free Transport Wi-Fi”并接受使用条款。",
+            "服务会综合卫星与 4G、5G 连接，但隧道、偏远路段、同时在线人数和流量限制都可能影响体验。把车票、地址、演示稿和当天必须用的文件先保存到本地；官方也提示列车没有充电设施，出发前应充好电。"
+          ],
+          [
+            "把工作分成公开、一般和敏感三类",
+            "公开网页、普通浏览和不含客户资料的协作文档比较适合试用网络。涉及网银、付款、身份证件、客户名单、后台管理或机密附件时，优先改用移动数据、个人热点或公司批准的连接方式。",
+            "澳大利亚网络安全中心建议核对热点名称、关闭文件共享，并避免在公共 Wi‑Fi 上处理敏感信息。即使网页使用加密连接，也不能把公共网络当作公司的受控办公网络。"
+          ],
+          [
+            "出发前做一次五分钟设备检查",
+            "更新系统和浏览器，确认多因素认证可用，关闭自动加入未知网络和本地文件共享，并测试离线文件能否打开。若公司要求使用 VPN、设备管理或特定登录流程，应在办公室或家中先验证，不要等列车开出后才配置。",
+            "团队还应约定断线时的做法：会议是否改为电话、文件是否允许本地缓存、哪些系统不能在公共场所打开，以及屏幕如何避免被旁人看到。"
+          ],
+          [
+            "企业需要的不只是一个 VPN 开关",
+            "如果员工经常在列车、机场或客户现场办公，先盘点设备、账号、多因素认证、数据分类和远程访问方式，再决定哪些流量必须走企业连接。Wangluo 官网列出的服务包括托管 IT、Microsoft 365 与身份、网络安全及连续性规划；可按企业现状协助梳理设备与远程办公基线，具体工具、范围和费用需在评估后确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Working on NSW TrainLink: what belongs on free Wi-Fi and what needs another connection?",
+        "summary": "The regional-train Wi-Fi trial should suit browsing, ordinary email and light collaboration, but it remains a public network. Offline files, a personal hotspot and a clear company remote-work policy reduce both dropouts and data risk.",
+        "sections": [
+          [
+            "Check whether your train is in the trial",
+            "Transport for NSW says the trial begins on one XPT, with one Xplorer joining in early 2027. The trains can operate across several regional routes, but not every service on those routes will have Wi-Fi. Look for decals or the seat-pocket instructions before selecting “Free Transport Wi-Fi” and accepting the terms.",
+            "The service combines satellite, 4G and 5G connectivity, but tunnels, remote areas, passenger demand and fair-use limits can still affect it. Save tickets, addresses, presentations and essential files offline. Transport for NSW also says there are no charging facilities onboard, so charge devices before departure."
+          ],
+          [
+            "Separate public, routine and sensitive work",
+            "Public websites, general browsing and collaboration that contains no customer data are the more suitable tasks. For banking, payments, identity documents, customer lists, admin consoles or confidential attachments, prefer mobile data, a personal hotspot or a company-approved connection.",
+            "The Australian Cyber Security Centre advises confirming the hotspot name, disabling file sharing and avoiding sensitive activity on public Wi-Fi. An encrypted website connection does not turn a public network into a controlled corporate environment."
+          ],
+          [
+            "Run a five-minute device check before departure",
+            "Install system and browser updates, confirm multi-factor authentication works, disable automatic joining of unknown networks and local file sharing, and test that offline files open correctly. If your employer requires a VPN, device management or a particular sign-in flow, test it at home or in the office before the journey.",
+            "Teams should also agree on a dropout plan: whether meetings switch to phone, which files may be cached locally, which systems must not be opened in public, and how staff will prevent people nearby from seeing the screen."
+          ],
+          [
+            "Business remote work needs more than a VPN toggle",
+            "If staff regularly work from trains, airports or client sites, review devices, accounts, multi-factor authentication, data categories and remote-access paths before choosing which traffic must use a corporate connection. Wangluo lists managed IT, Microsoft 365 and identity, cybersecurity and continuity services. It can help a business assess its device and remote-work baseline; the tools, scope and price should be confirmed after assessment."
           ]
         ]
       }
