@@ -137,6 +137,76 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "australia-cyber-incidents-holiday-small-business-checklist",
+      "brand": "sydney-it-fix",
+      "sources": [
+        {
+          "name": "Prime Minister of Australia · National Cabinet communique",
+          "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+        },
+        {
+          "name": "Australian Cyber Security Centre · Practical cyber security advice",
+          "url": "https://www.cyber.gov.au/guidance/practical-cyber-security-advice"
+        },
+        {
+          "name": "Sydney IT Fix · Small business IT support",
+          "url": "https://www.sydneyitfix.au/business/managed-it-support"
+        }
+      ],
+      "zh": {
+        "title": "澳洲网络事件报告上升：小企业节前关机要检查什么？",
+        "summary": "ASD 称，2026 年 7 月 1 日至 12 月 21 日收到 1,089 起国内网络事件报告，去年同期为 639 起。假期前先更新设备、验证备份、收紧不必要的联网入口，并把事件联系人和官方状态页面留给值班人员。",
+        "sections": [
+          [
+            "先理解这组数字，不把它当作个别行业排名",
+            "国家内阁 12 月 22 日公报称，ASD 在 2026 年 7 月 1 日至 12 月 21 日收到 1,089 起国内网络事件报告，去年同期为 639 起；多数事件涉及数据窃取，也有部分影响核心服务。这个口径是 ASD 收到的报告，并不等于澳洲所有攻击的总数，也不能据此判断某一家企业一定会被攻击。",
+            "公报还提醒，AI 会让诈骗信息、假警报和克隆语音更逼真。员工遇到要求改收款账户、安装远程软件、交出验证码或紧急转账的来电和消息时，应通过官网找到的电话号码或已保存的内部渠道重新核验。"
+          ],
+          [
+            "关门前完成四项基础检查",
+            "ACSC 建议企业尽快安装系统和软件更新，定期备份重要文件与设置，并保留离线副本。节前应实际打开一份备份文件，记录最后一次成功备份的时间；如果只看到“已完成”提示却从未测试恢复，仍不能确认业务可以恢复。",
+            "再盘点假期不需要联网的设备、远程桌面、VPN、NAS、摄像头远程访问和管理后台。没有明确业务需要或负责人的入口应关闭或限制；必要的账号启用多因素认证，管理员账号与日常账号分开使用。"
+          ],
+          [
+            "把“出事后找谁”写成一页",
+            "记录银行、电信商、云服务、域名、邮箱和关键软件的官方状态页与支持电话，并指定谁可以暂停付款、重置账号、隔离设备和通知客户。联系方式要有一份不依赖公司邮箱或同一台电脑的副本。",
+            "ACSC 的 24 小时网络安全热线是 1300 292 371，也可在线报告事件。真正发生异常时，先保存时间、截图、账号和受影响设备等基本证据，不要在未确认范围前随意清除日志或继续使用疑似受控设备。"
+          ],
+          [
+            "Sydney IT Fix 能协助的是技术准备和恢复验证",
+            "Sydney IT Fix 官网列出的企业支持包括设备与网络维护、更新检查、备份与数据保护，以及按需或定期支持。团队可协助盘点设备、检查备份是否能读取、确认网络与远程访问的基础设置，并整理节日期间的技术联系人。",
+            "这些服务不能替代网络保险、法律意见、取证调查或向监管机构报告。若已经发生数据泄露、勒索或账号接管，应先按事件性质联系 ACSC、警方、保险方及合资格的法律或取证专业人员；具体支持范围和费用需在检查后确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Australian cyber reports rose: what should a small business check before the holiday shutdown?",
+        "summary": "ASD says it received 1,089 reports of domestic cyber incidents from 1 July to 21 December 2026, up from 639 in the same period last year. Before closing, update devices, test a backup, remove unnecessary internet exposure and leave incident contacts and official status pages with the duty person.",
+        "sections": [
+          [
+            "Read the figures carefully",
+            "National Cabinet's 22 December communique says ASD received 1,089 reports of domestic cyber incidents between 1 July and 21 December 2026, compared with 639 over the same period last year. Most involved data theft and some disrupted core services. These are reports received by ASD, not a count of every attack in Australia or a prediction that any particular business will be hit.",
+            "The communique also warns that AI can make scam messages, fake alerts and cloned voices more convincing. When a caller or message requests a changed payment account, remote-access software, a one-time code or an urgent transfer, verify it through a number found on the organisation's official website or an established internal channel."
+          ],
+          [
+            "Complete four baseline checks before closing",
+            "ACSC advises businesses to install system and software updates, back up important files and settings regularly, and retain an offline copy. Open a sample file before the break and record the last successful backup. A dashboard saying “complete” is not the same as demonstrating that the business can restore what it needs.",
+            "Review devices, remote desktop services, VPNs, NAS units, camera remote access and admin portals that do not need to remain online. Disable or restrict anything without a clear business need or owner. Turn on multi-factor authentication for required accounts and separate administrator access from everyday use."
+          ],
+          [
+            "Put the incident contacts on one page",
+            "Record official status pages and support numbers for the bank, telecommunications provider, cloud services, domain, email and critical software. Nominate who can pause payments, reset accounts, isolate devices and communicate with customers. Keep a copy of the contacts that does not depend on the company mailbox or a single computer.",
+            "ACSC's 24-hour Australian Cyber Security Hotline is 1300 292 371, and incidents can also be reported online. If something unusual occurs, preserve basic evidence such as times, screenshots, account names and affected devices. Avoid wiping logs or continuing to use a suspected compromised device before the scope is understood."
+          ],
+          [
+            "Where Sydney IT Fix can help",
+            "Sydney IT Fix lists business support covering device and network maintenance, update checks, backup and data protection, and on-call or scheduled support. It can help inventory devices, check that backup files can be read, review baseline network and remote-access settings, and document technical contacts for the holiday period.",
+            "This work does not replace cyber insurance, legal advice, forensic investigation or regulatory reporting. If data exposure, ransomware or account takeover has already occurred, contact ACSC, police, the insurer and qualified legal or forensic professionals as appropriate. The exact support scope and price should be confirmed after an assessment."
+          ]
+        ]
+      }
     }
   ]
 }
