@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-23",
+  "briefs": [
+    {
+      "date": "2026-12-23",
+      "source": "NSW Police",
+      "url": "https://ebizprd.police.nsw.gov.au/media/130393.html",
+      "zh": {
+        "title": "新州假期双倍扣分从 12 月 24 日持续至 1 月 3 日",
+        "summary": "新州警方确认，双倍扣分适用于超速、开车使用手机、安全带和摩托车头盔相关违法。警方的圣诞及新年行动也持续至 2027 年 1 月 3 日；长途出发前可查 Live Traffic，并给拥堵和天气留出时间。"
+      },
+      "en": {
+        "title": "NSW holiday double demerits run from 24 December to 3 January",
+        "summary": "NSW Police says double demerits apply to speeding, mobile-phone, seatbelt and motorcycle-helmet offences. The Christmas and New Year operation also runs through 3 January 2027; check Live Traffic before a long drive and allow for congestion and weather."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/places/nsw/north-sydney/forecast/",
+      "zh": {
+        "title": "悉尼 23 日午后可能出现强雷暴，紫外线指数预计达 13",
+        "summary": "气象局 23 日早间预报称，悉尼午后至晚间可能有破坏性大风、大冰雹和可导致山洪的强降雨；北悉尼最高约 33°C，紫外线等级为极端。外出前应继续查看最新警报，雷暴时避开树下、海边和积水路段。"
+      },
+      "en": {
+        "title": "Severe storms are possible in Sydney on 23 December as UV reaches 13",
+        "summary": "The Bureau's morning forecast says damaging winds, large hail and heavy rain that may cause flash flooding are possible from the afternoon into the evening. North Sydney is forecast to reach about 33°C with extreme UV; recheck warnings and avoid trees, exposed coastlines and flooded roads during storms."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Universities Admissions Centre",
+      "url": "https://uac.edu.au/current-applicants/undergraduate-applications-and-offers",
+      "zh": {
+        "title": "UAC 2027 年第一学期主轮录取结果已于今天上午发布",
+        "summary": "UAC 的 12 月第二轮是首批基于 ATAR 的主要录取轮，结果于悉尼时间 12 月 23 日上午 7:30 发布。未拿到理想结果或想调整选择的人，可在 12 月 29 日晚 11:59 前修改下一轮志愿；1 月第一轮结果将在 1 月 8 日发布。"
+      },
+      "en": {
+        "title": "UAC releases the main Semester 1 offer round today",
+        "summary": "UAC's December Round 2 is the first main ATAR-based round, released at 7:30 am Sydney time on 23 December. Applicants who want to adjust their choices for the next round can change preferences by 11:59 pm on 29 December; January Round 1 offers are due on 8 January."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Australian Competition and Consumer Commission",
+      "url": "https://www.accc.gov.au/media-release/freedom-furniture-pays-penalties-for-allegedly-misleading-claims-about-its-sales",
+      "zh": {
+        "title": "ACCC 再次提醒：促销倒计时和“最后一天”必须真实",
+        "summary": "Freedom Furniture 因涉嫌对两次促销结束时间作误导性表述，已支付 39,600 澳元罚款；付款不代表承认违法。节礼日购物不要只看倒计时，可保存页面、比较历史价格、总价与退货条件；商家也应确保限时说法与实际计划一致。"
+      },
+      "en": {
+        "title": "ACCC warns that sale countdowns and end dates must be genuine",
+        "summary": "Freedom Furniture has paid $39,600 in penalties over allegedly misleading claims about when two promotions would end; payment is not an admission of a breach. For Boxing Day, save the listing and compare price history, total cost and return terms rather than relying on a countdown."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "source": "City of Sydney",
+      "url": "https://news.cityofsydney.nsw.gov.au/articles/sydney-stays-open-longer-for-new-years-eve",
+      "zh": {
+        "title": "悉尼市辖区部分非持牌商家跨年夜可连续营业至元旦中午",
+        "summary": "符合条件的商店、餐厅、咖啡馆、外卖店及社区和娱乐场所，可从 12 月 31 日连续营业至 1 月 1 日中午，无需另行申请。公告针对非持牌商家；酒牌、人员排班、噪音、食品安全及其他现有条件仍应分别核对。"
+      },
+      "en": {
+        "title": "Eligible unlicensed City of Sydney businesses can trade through to New Year's Day",
+        "summary": "Eligible shops, restaurants, cafés, takeaway outlets and community or entertainment facilities can trade continuously from 31 December to noon on 1 January without a separate application. The notice is for unlicensed businesses; liquor, staffing, noise, food-safety and existing approval conditions still need separate checks."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "uac-offer-to-sydney-rental-plan",
+      "brand": "zhaofang",
+      "sources": [
+        {
+          "name": "UAC · Undergraduate applications, offers and key dates",
+          "url": "https://uac.edu.au/current-applicants/undergraduate-applications-and-offers"
+        },
+        {
+          "name": "NSW Fair Trading · Changes to rental laws",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws"
+        },
+        {
+          "name": "Zhaofang.au · Campus and suburb rental search",
+          "url": "https://zhaofang.au/"
+        }
+      ],
+      "zh": {
+        "title": "拿到 UAC offer 后，怎样把校区、课表和悉尼租房排到一张时间表？",
+        "summary": "先接受并核实录取条件，再确认实际校区和开学节点，最后才缩小租房范围。仍准备参加下一轮的人，要把 12 月 29 日志愿截止与租房决策分开处理。",
+        "sections": [
+          [
+            "先确认 offer，而不是马上签房",
+            "UAC 说明，12 月第二轮录取于 12 月 23 日发布；如果收到 offer，先按学校要求确认接受方式、截止日期、课程名称和入学条件。UAC 也提醒，想继续调整志愿的人应先接受已经收到的 offer，再更改下一轮志愿。",
+            "把 offer 邮件、学校门户和课程手册放在一起核对。特别确认课程是否有多个校区、第一学期是否必须到校，以及迎新、注册和开课日期；不要只凭大学名称判断住哪里。"
+          ],
+          [
+            "把下一轮志愿和住房承诺分开",
+            "准备参加 1 月第一轮的人，可在悉尼时间 12 月 29 日晚 11:59 前修改志愿，结果于 1 月 8 日发布。部分课程可能等到 1 月才发 offer，因此志愿仍未稳定时，较长租约、不可退住宿或大额预付款都应更谨慎。",
+            "可以先列出每个志愿对应的校区、预计通勤区和可接受的最晚入住日。直到课程与校区确认前，短住、可取消预订或更灵活的入住安排，通常比为了“抢房”过早锁定一个区更容易调整。"
+          ],
+          [
+            "按校区和真实通勤筛选，不只看地图直线距离",
+            "确认校区后，再比较到教学楼的步行、火车、轻轨或巴士路线，并在早晚高峰用实际出发时间查看。相同大学的不同校区可能相距较远；同一城区的两套房，也会因车站入口、换乘和夜间返程不同而有明显差别。",
+            "看房时逐套核对最早入住日、租期、家具、空调、网络、账单、押金和申请材料。挂牌数量和通勤时间都会变化，应以中介或房东书面确认及出行平台当日数据为准。"
+          ],
+          [
+            "签约前把新州租房规则一起核对",
+            "NSW Fair Trading 列出的现行规则包括：租金通常每年最多上涨一次，租客必须获得免费的银行转账租金支付方式，开始租约时不得收取背景调查或制备协议等额外费用。2027 年还将有申请隐私、标准申请表和广告图片披露相关改革，但尚未开始的条款不能当作已经生效。",
+            "Zhaofang 可按大学、校区、城区、入住时间和通勤偏好比较公开挂牌，并提供中文带看和申请支持；具体可服务范围、费用和每套房状态需要另行确认。它不能替代学校录取确认、法律意见或对房源真实性的独立核验。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "After a UAC offer: put campus, course dates and Sydney housing on one timeline",
+        "summary": "Accept and verify the offer conditions first, confirm the actual campus and course dates, and only then narrow the rental search. If you are still entering the next round, keep the 29 December preference deadline separate from any housing commitment.",
+        "sections": [
+          [
+            "Confirm the offer before signing for housing",
+            "UAC says December Round 2 offers were released on 23 December. If you receive one, follow the institution's instructions to verify how and when to accept it, the course title and any conditions. UAC also advises applicants who want to change preferences to accept an existing offer before making changes for a later round.",
+            "Compare the offer email, institution portal and course handbook. Check whether the course uses more than one campus, whether first-semester attendance is on site, and the dates for orientation, enrolment and teaching. A university name alone is not enough to choose a suburb."
+          ],
+          [
+            "Keep the next offer round separate from a lease commitment",
+            "Applicants entering January Round 1 can change preferences until 11:59 pm Sydney time on 29 December, with offers released on 8 January. Some courses may wait until January to make offers, so be cautious with long leases, non-refundable accommodation or large advance payments while your preferences remain unsettled.",
+            "List the campus, possible commute areas and latest acceptable move-in date for each preference. Until the course and campus are settled, a short stay, cancellable booking or more flexible arrival arrangement is usually easier to adjust than choosing a suburb simply because listings feel urgent."
+          ],
+          [
+            "Search by campus and real travel time, not straight-line distance",
+            "Once the campus is confirmed, compare walking, train, light-rail and bus trips to the teaching buildings using the time you would actually travel. Campuses of the same university can be far apart, and two homes in one suburb can have very different journeys because of station access, transfers and late-night services.",
+            "For every listing, verify the available date, lease term, furniture, air conditioning, internet, bills, bond and application documents. Listing counts and travel times change; rely on written confirmation from the agent or landlord and current journey-planner data."
+          ],
+          [
+            "Check NSW rental rules before you sign",
+            "NSW Fair Trading lists current protections including rent increases generally limited to once a year, a fee-free bank-transfer option for rent, and a ban on charging prospective tenants for background checks or preparation of the tenancy agreement. Further privacy, standard-form and altered-image disclosure reforms are expected in 2027, but provisions that have not commenced should not be treated as current law.",
+            "Zhaofang can compare public listings by university, campus, suburb, move-in date and commute preference, with Chinese-language viewing and application support listed on its site. Service area, fees and the status of each property must be confirmed separately. It does not replace admission confirmation, legal advice or independent verification of a listing."
+          ]
+        ]
+      }
+    }
+  ]
+}
