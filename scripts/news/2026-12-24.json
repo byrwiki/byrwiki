@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-24",
+  "briefs": [
+    {
+      "date": "2026-12-23",
+      "source": "Australian Competition and Consumer Commission",
+      "url": "https://www.accc.gov.au/media-release/accc-grants-class-exemption-for-cyber-attack-responses",
+      "zh": {
+        "title": "澳洲为网络攻击应对启用临时竞争法集体豁免",
+        "summary": "ACCC 表示，符合条件的企业可在应对和恢复网络攻击时进行必要协作，豁免期覆盖 2026 年 12 月 15 日至 2027 年 6 月 14 日。它不包括竞争对手之间的定价协议，企业仍须遵守通知、记录和审批等条件；需要使用时应先阅读决定书和业务指南。"
+      },
+      "en": {
+        "title": "Australia activates a class exemption for coordinated cyber-attack response",
+        "summary": "The ACCC says eligible businesses can coordinate where necessary to respond to and recover from cyber attacks, with the exemption covering 15 December 2026 to 14 June 2027. It does not cover price agreements between competitors, and notification, record-keeping and approval conditions still apply; read the determination and business guide before relying on it."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Australian Communications and Media Authority",
+      "url": "https://www.acma.gov.au/temporary-changes-acma-online-services",
+      "zh": {
+        "title": "ACMA 部分在线服务今日中午起暂停至 1 月 4 日",
+        "summary": "ACMA 将从 12 月 24 日中午 12 点至 2027 年 1 月 4 日上午 8 点暂停部分门户，包括公共联系表和 ACMA Assist，以降低网络风险。官网一般信息和 BetStop 继续运行；有监管事项要办理的人应先确认所需入口是否受影响。"
+      },
+      "en": {
+        "title": "Some ACMA online services pause from noon today until 4 January",
+        "summary": "ACMA will suspend some portals, including public contact forms and ACMA Assist, from noon on 24 December to 8 am on 4 January 2027 as a cyber-risk precaution. General website information and BetStop remain available; check whether the channel you need is affected before attempting a regulatory task."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Australian Taxation Office",
+      "url": "https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security",
+      "zh": {
+        "title": "ATO 假期关闭部分服务，但主要在线申报和付款仍可使用",
+        "summary": "ATO 将在 12 月 24 日至 1 月 4 日间关闭部分服务以降低新兴网络威胁暴露。ATO 明确表示其系统未被攻破、纳税人数据未因此泄露；个人、企业和代理的 ATO Online 仍可申报和付款，办理前应查看受影响服务清单。"
+      },
+      "en": {
+        "title": "ATO limits some holiday services while core online lodgment and payment remain available",
+        "summary": "The ATO is taking some services offline from 24 December to 4 January to reduce exposure to emerging cyber threats. It says its systems have not been breached and taxpayer data has not been compromised; ATO Online for individuals, businesses and agents still supports lodgment and payment, so check the affected-services list before starting a task."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Transport for NSW",
+      "url": "https://www.transport.nsw.gov.au/news-and-events/media-releases/all-maritime-hands-on-deck-for-sydney-harbour-boxing-day-spectacular",
+      "zh": {
+        "title": "悉尼至霍巴特帆船赛开赛时段将实施港区水上管制",
+        "summary": "节礼日中午 12 点至下午 2:20，悉尼港赛道周边将设置禁入区，部分水域从上午 11:30 起实行 6 节限速和禁浪要求。皮划艇、桨板等被动船只在禁入时段不得进入相关区域；自驾船观赛者应先看官方地图并听从水警和海事人员指引。"
+      },
+      "en": {
+        "title": "Sydney Harbour restrictions set for the Boxing Day yacht-race start",
+        "summary": "Exclusion zones around the Sydney to Hobart start operate from noon to 2:20 pm on Boxing Day, with six-knot and no-wash restrictions in some areas from 11:30 am. Kayaks, paddleboards and other passive craft cannot enter the restricted areas during the exclusion period; boat spectators should check the official map and follow Maritime and Police directions."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Australian Signals Directorate · Australian Cyber Security Centre",
+      "url": "https://www.cyber.gov.au/guidance/practical-cyber-security-advice",
+      "zh": {
+        "title": "ACSC 发布面向家庭和企业的实用网络安全指引",
+        "summary": "新指引建议启用通行密钥或独特长密码、多因素认证、及时更新与离线备份，并通过官网电话核验意外的付款或资料请求。小企业还应关闭假期不需要的联网系统、确认事件联系人；遇到网络事件可拨打 24 小时热线 1300 292 371。"
+      },
+      "en": {
+        "title": "ACSC publishes practical cyber-security advice for households and businesses",
+        "summary": "The guidance recommends passkeys or long unique passphrases, multi-factor authentication, prompt updates and offline backups, plus verifying unexpected payment or information requests through official contact details. Small businesses should also disconnect systems not needed over the break and confirm incident contacts; the 24-hour cyber hotline is 1300 292 371."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "acma-ato-holiday-service-changes-business-continuity",
+      "brand": "wangluo",
+      "sources": [
+        {
+          "name": "ACMA · Temporary changes to online services",
+          "url": "https://www.acma.gov.au/temporary-changes-acma-online-services"
+        },
+        {
+          "name": "ATO · Precautionary system-security steps",
+          "url": "https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security"
+        },
+        {
+          "name": "ASD's ACSC · Practical cyber security advice",
+          "url": "https://www.cyber.gov.au/guidance/practical-cyber-security-advice"
+        },
+        {
+          "name": "Wangluo · Business IT, cybersecurity and continuity",
+          "url": "https://wangluo.au/"
+        }
+      ],
+      "zh": {
+        "title": "ACMA 和 ATO 假期调整在线服务：小企业怎样准备数字业务连续性？",
+        "summary": "服务暂停不等于机构遭入侵，但会暴露企业是否过度依赖单一门户、邮箱或管理员。先核对官方停机范围，再为必须完成的工作、身份验证和紧急联系人准备可执行的替代路径。",
+        "sections": [
+          [
+            "先区分“预防性暂停”和“系统被攻破”",
+            "ACMA 表示，部分门户从 12 月 24 日中午至 1 月 4 日上午暂停，是在网络威胁升高期间降低暴露面的预防措施。ATO 同样将部分服务离线，但明确说明系统没有被攻破，纳税人数据也没有因网络事件受损。",
+            "收到停机截图或转发消息时，直接回到机构官网核对服务名称、开始和恢复时间。不要因为“部分服务暂停”就推断所有功能不可用，也不要通过陌生链接寻找所谓备用登录入口。"
+          ],
+          [
+            "把节日期间必须做的事列成一张表",
+            "分别写下工资与供应商付款、税务申报、域名和邮箱续费、客户支持、云端文件以及远程访问的负责人、截止日期和登录入口。ATO Online 仍可供个人、企业和代理申报及付款；ACMA 的一般网页和 BetStop 也继续运行，但具体门户需要逐项确认。",
+            "对受影响的事项，保存官方公告和尝试办理的时间记录，并查看机构给出的替代联系方式。不要把截止日期、是否延期或罚款处理建立在猜测上；需要依赖监管机构承诺时，应保留书面依据。"
+          ],
+          [
+            "给账号和联络方式准备独立备份",
+            "如果所有恢复邮件、验证码和支持联系人都只存在于同一个邮箱或同一部手机，一次账号问题就可能同时切断业务与求助渠道。把银行、电信商、域名、邮箱、会计和关键软件的官方联系方式保存在受控的离线副本，并为值班人员写清升级路径。",
+            "按 ACSC 建议启用多因素认证、安装更新、保留离线备份，并通过官网找到的号码核验意外请求。替代方案不等于共享管理员密码；应继续使用个人账号、最小权限和可追踪的审批。"
+          ],
+          [
+            "Wangluo 能协助的是依赖梳理和技术验证",
+            "Wangluo 官网列出的服务包括托管 IT、Microsoft 365 与身份、网络安全与连续性、备份可见性以及恢复规划。企业可据此委托团队盘点关键系统、账号所有权、备份状态和供应商联系人，并验证一项服务停机后业务怎样继续。",
+            "具体支持范围、响应时间和费用需要评估后确认。若已经发生数据泄露、勒索或账号接管，应同时联系 ACSC、保险方及合资格的法律或取证专业人员；一般 IT 连续性检查不能替代正式的事件响应。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "ACMA and ATO holiday service changes: how should a small business plan digital continuity?",
+        "summary": "A precautionary service pause is not the same as a confirmed breach, but it can reveal dependence on a single portal, mailbox or administrator. Confirm the official outage scope, then prepare workable alternatives for essential tasks, authentication and escalation contacts.",
+        "sections": [
+          [
+            "Separate a precautionary pause from a confirmed compromise",
+            "ACMA says some portals will pause from noon on 24 December to 8 am on 4 January to reduce exposure during heightened cyber threats. The ATO is also taking some services offline, but explicitly says its systems have not been breached and taxpayer data has not been compromised by an incident.",
+            "When an outage screenshot or forwarded message arrives, return to the agency's official site to confirm the service name and start and restoration times. Do not assume every function is unavailable, and do not follow an unfamiliar link claiming to provide an alternative login."
+          ],
+          [
+            "Put essential holiday tasks on one sheet",
+            "List the owner, deadline and login path for payroll and supplier payments, tax lodgments, domain and email renewals, customer support, cloud files and remote access. ATO Online remains available for individuals, businesses and agents to lodge and pay. ACMA's general website and BetStop also remain online, but each required portal should be checked separately.",
+            "For an affected task, retain the official notice and a record of when access was attempted, then use the alternative contact channel the agency provides. Do not guess whether a deadline, extension or penalty treatment applies; keep written support for any agency assurance you rely on."
+          ],
+          [
+            "Keep account recovery and contacts independent",
+            "If recovery emails, verification codes and support contacts all depend on one mailbox or phone, a single account problem can cut off both operations and help. Store controlled offline copies of official contacts for the bank, telecommunications provider, domain, email, accountant and critical software, and give the duty person a clear escalation path.",
+            "Follow ACSC advice by enabling multi-factor authentication, applying updates, maintaining offline backups and verifying unexpected requests through contact details found on official sites. A fallback does not mean sharing an administrator password; retain individual accounts, least privilege and auditable approval."
+          ],
+          [
+            "Where Wangluo can help",
+            "Wangluo lists managed IT, Microsoft 365 and identity, cybersecurity and continuity, backup visibility and recovery planning. A business can use this scope to inventory critical systems, account ownership, backup status and supplier contacts, then test how work continues when one service is unavailable.",
+            "The exact scope, response time and price need confirmation after assessment. If data exposure, ransomware or account takeover has already occurred, also contact ACSC, the insurer and qualified legal or forensic specialists as appropriate. A general IT continuity review does not replace formal incident response."
+          ]
+        ]
+      }
+    }
+  ]
+}
