@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-25",
+  "briefs": [
+    {
+      "date": "2026-12-25",
+      "source": "Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/places/nsw/redfern/forecast/",
+      "zh": {
+        "title": "悉尼圣诞节有强降雨、大风和危险海浪风险",
+        "summary": "气象局今天上午更新的悉尼预报显示，降雨概率 95%，预计 25–90 毫米，并可能出现带来山洪风险的强雷暴和破坏性大风；沿岸大浪也不适合游泳、冲浪或岩钓。外出前应再查所在区警报，遇积水道路不要驶入。"
+      },
+      "en": {
+        "title": "Heavy rain, damaging winds and hazardous surf threaten Sydney on Christmas Day",
+        "summary": "The Bureau's Friday update gives Sydney a 95% chance of rain and a possible 25–90 mm, with severe thunderstorms, flash-flooding rain and damaging winds possible. Large surf is also hazardous for swimming, surfing and rock fishing. Recheck warnings for your suburb before leaving and never drive into floodwater."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Telecommunications Industry Ombudsman",
+      "url": "https://www.tio.com.au/news/holiday-closure-and-temporary-changes-to-our-online-services",
+      "zh": {
+        "title": "TIO 假期关闭在线投诉入口，紧急断网应先联系运营商",
+        "summary": "电信业申诉专员办公室从 12 月 24 日下午 4 点关闭至 2027 年 1 月 4 日上午 8 点，在线新投诉、进度查询和会员门户暂不可用。期间仍可邮件提交或补充材料，但会在重开后处理；紧急电话或网络故障应直接找运营商，并保留故障编号和沟通记录。"
+      },
+      "en": {
+        "title": "TIO closes online complaint portals over the break; urgent outages go to providers first",
+        "summary": "The Telecommunications Industry Ombudsman is closed from 4 pm on 24 December to 8 am on 4 January 2027, with new online complaints, case tracking and the member portal unavailable. Complaints or updates can still be emailed but will be reviewed after reopening. Contact the provider directly for an urgent phone or internet problem and retain the fault number and correspondence."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
+      "zh": {
+        "title": "租房申请资料成为数据泄露风险焦点",
+        "summary": "ABC 报道指出，租房者常被要求通过第三方平台提交身份证件、工资单、银行资料和推荐人信息，而数据还可能贯穿付款、维修和检查环节。申请前可先看平台隐私政策、只提交与评估直接相关的资料、给副本加用途水印，并记录上传了什么；若怀疑资料被滥用，可先向机构投诉，再向 OAIC 求助。"
+      },
+      "en": {
+        "title": "Rental applications put identity and financial data in the privacy spotlight",
+        "summary": "ABC reports that renters are often required to upload identity documents, payslips, financial records and referee details through third-party platforms, with more data generated through payments, maintenance and inspections. Check the privacy policy, provide only information relevant to the assessment, watermark copies for their stated use and record what was uploaded. Raise suspected misuse with the organisation first, then the OAIC if unresolved."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager/",
+      "zh": {
+        "title": "OpenAI 推出 Voyager，并向部分机构开放 GPT‑Ada",
+        "summary": "OpenAI 发布 Voyager 计划，让选定企业和研究机构较早使用前沿能力，首个模型 GPT‑Ada 涵盖芯片设计、软件与 GPU 内核优化、3D 内容、机器人和预测等方向。这不是面向所有用户的常规公开发布；机构需要按具体问题申请，公开案例与性能数字也应视为 OpenAI 及合作方披露的早期结果。"
+      },
+      "en": {
+        "title": "OpenAI launches Voyager with GPT‑Ada for selected organisations",
+        "summary": "OpenAI's Voyager program gives selected companies and research organisations earlier access to frontier capabilities. Its first model, GPT‑Ada, is being applied to chip design, software and GPU-kernel optimisation, editable 3D content, robotics and forecasting. This is not a general public release: organisations apply around a defined problem, and the published demonstrations and performance figures are early results reported by OpenAI and partners."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "sydney-christmas-storm-internet-power-preparation",
+      "brand": "sydney-it-fix",
+      "sources": [
+        {
+          "name": "Bureau of Meteorology · Wet and windy Christmas for eastern Australia",
+          "url": "https://www.bom.gov.au/video/severe-weather-update-wet-and-windy-christmas-for-eastern-australia"
+        },
+        {
+          "name": "NSW SES · Electricity, gas and water safety",
+          "url": "https://www.ses.nsw.gov.au/plan-and-prepare/electricity-gas-and-water-safety"
+        },
+        {
+          "name": "Sydney IT Fix · Christmas and New Year emergency support",
+          "url": "https://www.sydneyitfix.au/christmas-it-support"
+        }
+      ],
+      "zh": {
+        "title": "悉尼圣诞遇上暴雨大风：断电、断网前后怎样安全处理？",
+        "summary": "今天的悉尼预报包含强降雨、破坏性大风和山洪风险。先遵从气象局与 SES 警报，把人身和用电安全放在第一位；确认安全后，再判断问题来自供电、运营商线路还是家中设备，并只为关键设备安排备用连接。",
+        "sections": [
+          [
+            "先处理天气和用电风险，不要急着重启设备",
+            "气象局 12 月 25 日上午的悉尼预报给出 25–90 毫米降雨范围，并提示可能出现强雷暴、山洪风险、破坏性大风和危险海浪。出门、开车或前往海边前，应查看所在区的最新预警；不要进入积水道路，也不要靠近倒伏树木或电线。",
+            "NSW SES 建议在恶劣天气到来前给手机和移动电源充电，并在安全且仍有电时拔掉电脑、游戏机、智能设备和电视等敏感电器。发现倒落电线时至少远离 8 米，提醒旁人并联系供电商或紧急服务；不要自行接驳发电机或改动房屋电路。"
+          ],
+          [
+            "断网时先分清供电、运营商和本地网络",
+            "如果整屋停电，普通 NBN 设备、路由器和 Wi‑Fi 节点通常也会停止工作，即使外部电信线路仍正常。若电力正常，先看 NBN 连接盒、光猫或调制解调器的指示灯，再用手机移动数据查看运营商故障信息，并保存故障编号。",
+            "不要在雷雨、进水或设备发热冒味时反复插拔。只有在环境安全、设备干燥且供电稳定时，才按运营商指引重启连接盒和路由器。若设备疑似进水、被浪涌损坏或电源线异常，应保持断电并交给合资格人员检查。"
+          ],
+          [
+            "备用网络只保关键业务，不承诺替代全部宽带",
+            "手机热点或 4G、5G 路由器可以临时承载消息、必要办公和少量收款设备，但可用性取决于当地基站、室内信号、网络拥塞和剩余电量。先连接最重要的设备，暂停大文件同步、系统更新和高码率视频，再观察数据与电池消耗。",
+            "备用网络不能解决停电本身。要让多个 Wi‑Fi 节点、收银机、摄像头或整套办公室网络继续运行，还需要分别核算每台设备的供电和运行时间。Starlink 同样需要电源、开阔视野和安全的安装位置；强风暴雨期间不应临时爬高架设。"
+          ],
+          [
+            "什么时候联系运营商、SES 或 IT 支持",
+            "有生命危险拨打 000；洪水、暴风雨或海啸紧急援助拨打 NSW SES 132 500。供电中断先查看电费单上的配电网络公司，电话或 NBN 故障先联系运营商。将 IT 支持留给室内设备诊断、路由器或 Wi‑Fi 配置、故障证据整理和安全条件允许时的备用网络部署。",
+            "Sydney IT Fix 官网说明圣诞和新年期间继续接听紧急网络与电脑求助，并可按情况提供远程排查、上门支持和 4G、5G 备用网络。能否当天到场、移动信号、设备可用性和费用都需在接单时确认；天气或道路不安全时，应等待应急部门允许通行。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Heavy rain and wind in Sydney: what to do before and after a power or internet outage",
+        "summary": "Sydney's Christmas Day forecast includes heavy rain, damaging winds and flash-flood risk. Follow Bureau and SES warnings first and put personal and electrical safety ahead of connectivity. Once it is safe, separate a power failure from a provider fault or local equipment problem, then reserve backup connectivity for essential devices.",
+        "sections": [
+          [
+            "Deal with weather and electrical hazards before rebooting anything",
+            "The Bureau's Friday morning Sydney forecast gives a possible 25–90 mm of rain and warns of severe thunderstorms, flash flooding, damaging winds and hazardous surf. Check the latest warning for your location before travelling or going to the coast. Never enter floodwater and stay clear of fallen trees and powerlines.",
+            "NSW SES advises charging phones and power banks before severe weather and, while it is still safe and power remains on, unplugging sensitive equipment such as computers, consoles, smart devices and televisions. Stay at least eight metres from a fallen line, warn others and contact the electricity distributor or emergency services. Do not improvise generator connections or alter household wiring."
+          ],
+          [
+            "Separate power, provider and local-network faults",
+            "During a whole-property outage, NBN equipment, the router and Wi-Fi nodes will normally stop even if the external telecommunications network is still operating. If power remains on, check the lights on the NBN connection box or modem, use mobile data to view the provider's outage information and keep the fault reference number.",
+            "Do not repeatedly plug and unplug equipment during lightning, water ingress, overheating or a burning smell. Only restart the connection box and router when the area is safe, equipment is dry and power is stable, following the provider's instructions. Keep water-damaged, surge-damaged or abnormal equipment disconnected for qualified inspection."
+          ],
+          [
+            "Use backup internet for essentials, not as an unlimited replacement",
+            "A phone hotspot or 4G/5G router may carry messages, essential work and a small number of payment devices, but performance depends on local towers, indoor signal, congestion and battery life. Connect priority devices first, pause large synchronisation jobs, updates and high-bitrate video, and monitor data and power use.",
+            "Backup internet does not solve a power outage. Keeping multiple Wi-Fi nodes, tills, cameras or a whole office network running requires a separate power and runtime calculation for every device. Starlink also needs power, a clear sky view and a safe installation position; do not climb or improvise a mount during high winds or heavy rain."
+          ],
+          [
+            "Know when to call the provider, SES or IT support",
+            "Call 000 for life-threatening emergencies and NSW SES on 132 500 for emergency help in floods, storms or tsunamis. For an electricity outage, use the distributor listed on the power bill; for a phone or NBN fault, contact the telecommunications provider. IT support belongs after those steps: indoor equipment diagnosis, router and Wi-Fi configuration, evidence gathering and backup connectivity where conditions are safe.",
+            "Sydney IT Fix says it remains available for urgent network and computer enquiries over Christmas and New Year, with remote troubleshooting, on-site support and 4G/5G backup options depending on the case. Same-day attendance, mobile coverage, equipment availability and price must be confirmed when booking. If weather or roads are unsafe, wait until emergency authorities say travel is appropriate."
+          ]
+        ]
+      }
+    }
+  ]
+}
