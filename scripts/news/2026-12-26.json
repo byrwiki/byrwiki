@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-26",
+  "briefs": [
+    {
+      "date": "2026-12-25",
+      "source": "NSW State Emergency Service",
+      "url": "https://www.ses.nsw.gov.au/news/christmas-day-floods-and-storms-impact-nsw",
+      "zh": {
+        "title": "圣诞风暴后 NSW SES 提醒节礼日沿海和低洼地区继续警惕",
+        "summary": "截至 12 月 25 日下午 2:30，NSW SES 已处理 850 起事件和 9 起洪水救援，其中悉尼都会区 514 起。悉尼及 Hunter 的情况预计逐步缓和，但 Illawarra、South Coast 和异常高潮位仍可能受影响；出行前应在 Hazards Near Me 为住址和度假地分别设置关注区域，洪水和风暴紧急援助拨 132 500。"
+      },
+      "en": {
+        "title": "NSW SES urges continued Boxing Day caution after Christmas storms",
+        "summary": "By 2:30 pm on 25 December, NSW SES had responded to 850 incidents and nine flood rescues, including 514 incidents in the metropolitan zone. Conditions around Sydney and the Hunter were expected to ease, while the Illawarra, South Coast and areas exposed to unusually high tides could still be affected. Set watch zones for both home and holiday locations in Hazards Near Me; call 132 500 for flood and storm emergency help."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "source": "Ausgrid",
+      "url": "https://www.ausgrid.com.au/outages-and-issues/power-outage-update",
+      "zh": {
+        "title": "Ausgrid 在新增风暴停电后继续抢修，预计恢复时间可能调整",
+        "summary": "Ausgrid 表示，多数较早受影响用户已恢复供电，但圣诞节当天的新一轮恶劣天气又造成停电，部分地区仍有明显风暴损坏。用户应以地址查询实时停电地图；遇到倒落电线须按仍带电处理，至少保持 8 米距离，并通过官网或 13 13 88 报告。"
+      },
+      "en": {
+        "title": "Ausgrid continues restoration after fresh storm outages",
+        "summary": "Ausgrid says supply has returned for most customers affected by earlier storms, but further severe weather on Christmas Day caused new outages and some areas still have significant damage. Check the live outage map for the address because restoration estimates may change. Treat fallen wires as live, stay at least eight metres away and report hazards online or on 13 13 88."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/events/2026/12/sydney-hobart-yacht-race-2026",
+      "zh": {
+        "title": "悉尼至霍巴特帆船赛今天 1 点开赛，多条渡轮暂停且西线有施工",
+        "summary": "悉尼港排除区于中午至下午 2:20 生效，F1 Manly、Manly Fast Ferry、F7 Double Bay 和 F9 Watsons Bay 会分时段暂停，另有巴士补充服务。Parramatta 与 Olympic Park、Lidcombe 与 Olympic Park 之间部分路段以巴士代替列车；前往海港观赛或其他节礼日活动，应在出发前用 Trip Planner 重查。"
+      },
+      "en": {
+        "title": "Sydney Hobart start brings ferry suspensions and western-line trackwork today",
+        "summary": "A Sydney Harbour exclusion zone operates from noon to 2:20 pm for the 1 pm race start. F1 Manly, Manly Fast Ferry, F7 Double Bay and F9 Watsons Bay services are suspended for specified periods, with extra buses on some routes. Buses also replace trains on parts of the Parramatta–Olympic Park and Lidcombe–Olympic Park corridors. Recheck the Trip Planner before travelling."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "OpenAI",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "zh": {
+        "title": "OpenAI 已在部分 ChatGPT 与 Codex 场景停用 GPT‑5.6 Sol 和 Terra",
+        "summary": "OpenAI 的 12 月 23 日更新称，符合条件的付费用户在 Chat 中不再使用 GPT‑5.6 Sol，在 Work 中不再使用 Sol 和 Terra；受影响的 Codex 对话会在下一条消息时切换到可用替代模型。Luna 仍可用于 Work 与 Codex，部分工作区例外保留，API 不受此次调整影响。"
+      },
+      "en": {
+        "title": "OpenAI retires GPT‑5.6 Sol and Terra in selected ChatGPT and Codex contexts",
+        "summary": "OpenAI's 23 December notes say GPT‑5.6 Sol has been retired in Chat and Sol and Terra in Work for eligible paid users. Affected Codex threads switch to a supported replacement on the next message. Luna remains available in Work and Codex, some workspaces retain exceptions, and the change does not affect the API."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "zh": {
+        "title": "Google DeepMind 公布 AI 智能体运行前安全检查的早期评估",
+        "summary": "这套安全监督智能体会在自主智能体执行命令、访问链接或传送数据前检查具体动作，并将规则、Google 安全工具与选择性 AI 推理结合。Google 报告称，在 Gemini 3.8 Flash 的第三方测试中，叠加该层后成功提示注入攻击接近减少三倍；结果仍是特定测试和早期部署，不代表所有智能体或攻击场景都达到同样效果。"
+      },
+      "en": {
+        "title": "Google DeepMind reports early results for runtime security oversight of AI agents",
+        "summary": "The security oversight agent examines proposed actions before an autonomous agent runs commands, follows links or moves data, combining code-based rules, Google security tools and selective AI reasoning. Google reports nearly three times fewer successful prompt-injection attacks when the layer was added in third-party testing on Gemini 3.8 Flash. These are early results from defined tests and deployments, not a universal security guarantee."
+      }
+    }
+  ],
+  "articles": []
+}
