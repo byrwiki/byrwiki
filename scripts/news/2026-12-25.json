@@ -124,6 +124,80 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "rental-application-data-privacy-checklist",
+      "brand": "zhaofang",
+      "sources": [
+        {
+          "name": "ABC News · Renters' data and cybersecurity risk",
+          "url": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630"
+        },
+        {
+          "name": "OAIC · Australian Privacy Principle 3 collection guidance",
+          "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-3-app-3-collection-of-solicited-personal-information"
+        },
+        {
+          "name": "NSW Fair Trading · Changes to rental laws",
+          "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws"
+        },
+        {
+          "name": "Zhaofang · Sydney and Melbourne student housing search",
+          "url": "https://zhaofang.au/"
+        }
+      ],
+      "zh": {
+        "title": "申请悉尼租房前，怎样减少身份证件和财务资料暴露？",
+        "summary": "租房申请可能集中护照、驾照、工资单、银行记录和推荐人资料。先确认谁收集、为什么需要、保存多久，再按申请阶段提供必要材料；同时区分现行规则与尚未生效的新州改革。",
+        "sections": [
+          [
+            "先画出资料会经过谁",
+            "ABC 12 月 24 日的报道指出，租客资料不只出现在首次申请，也可能继续进入租金支付、维修和例行检查平台。开始填写前，记录中介、房东、申请平台和后续物业管理工具的名称，并查看各自的隐私政策、联系方式和资料披露对象。",
+            "不要把同一家公司运营、同一登录页面或中介发来的链接，自动理解为资料只保存在一个地方。若表格跳转到第三方服务，先核对网址和申请编号；通过房源广告或中介官网公开电话确认链接，避免把证件上传到仿冒页面。"
+          ],
+          [
+            "按阶段提供资料，不要一次交出全部文件",
+            "OAIC 的 APP 3 指引强调，受《隐私法》约束的机构只能收集其职能或活动合理必要的个人信息。指引列出的租房案例包括：在申请阶段对所有人收集完整身份证件、签证到期日、紧急联系人或车辆资料，可能超出当时核验身份和付款能力所需；相关 2026 年裁定仍在复审中，不能把它简化为所有中介都绝对不得询问。",
+            "实际申请时可以逐项询问用途、是否必填、谁能查看以及未成功申请后的删除安排。只提交当前阶段确实需要的内容，遮盖与目的无关的号码或交易明细前先询问接收方是否接受；给副本加上房源地址、用途和日期水印，也应确保关键信息仍可核验。"
+          ],
+          [
+            "把现行要求和 2027 年改革分开",
+            "NSW Fair Trading 表示，限制租房资料收集、使用、存储和销毁，并引入标准申请表的新法律已经通过，但截至 12 月 25 日尚未生效，配套法规和实施材料仍在制定，预计 2027 年开始。申请人现在不能仅凭未来改革，断言某个资料请求已经违反这些新条款。",
+            "现阶段遇到疑问，可要求中介说明评估所需资料和替代核验办法，并保存表格、隐私通知、上传清单及往来邮件。怀疑个人资料处理不当，应先向有关机构投诉；若回复不满意，再查看 OAIC 的投诉范围和流程。租赁权利争议可咨询 NSW Fair Trading 或租客法律服务。"
+          ],
+          [
+            "找房协助不应变成额外的资料中转站",
+            "请任何找房或带看服务协助时，先把需求分为房源筛选、看房、申请准备和正式递交四步。学校或工作地点、入住时间、预算和房型通常足以开始筛选；护照、银行记录和完整收入证明不应为了初步推荐而在多个聊天软件中反复转发。",
+            "Zhaofang 官网提供悉尼和墨尔本的校区与城区找房入口，并列有悉尼中文带看和申请协助。具体服务范围、费用、房源状态以及由谁接收申请材料，需要在委托前书面确认。涉及敏感文件时，优先使用中介指定且已核验的安全渠道；找房协助不能替代中介的正式申请流程、隐私法律意见或对房源真实性的独立核验。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Before a Sydney rental application: reduce exposure of identity and financial documents",
+        "summary": "A rental application can combine passports, licences, payslips, bank records and referee details. Confirm who is collecting each item, why it is needed and how long it is kept, then provide necessary material by stage while separating current rules from NSW reforms that have not started.",
+        "sections": [
+          [
+            "Map where the information will travel",
+            "ABC's 24 December report notes that renter data can extend beyond the first application into payment, maintenance and routine-inspection platforms. Before completing a form, record the agent, landlord, application platform and any later property-management service, then read each privacy policy, contact method and stated disclosure list.",
+            "A shared brand, login screen or link from an agent does not necessarily mean the information stays in one system. If the form moves to a third-party service, verify the domain and application reference. Use a public phone number from the listing or agency website to confirm the link before uploading identity documents."
+          ],
+          [
+            "Provide information by stage rather than all at once",
+            "OAIC's APP 3 guidance says an entity covered by the Privacy Act may collect only personal information reasonably necessary for its functions or activities. Its rental examples include collecting full identity documents, visa-expiry details, emergency contacts or vehicle information from every applicant when less information may be enough at that stage. The relevant 2026 determination is under review, so these examples should not be reduced to a claim that every such question is automatically prohibited in every case.",
+            "Ask what each field is for, whether it is mandatory, who can access it and when an unsuccessful applicant's material will be deleted. Provide only what the current stage requires. Before redacting unrelated numbers or transaction details, ask whether the recipient will accept the redaction. A purpose-and-date watermark can reduce reuse risk, but it must leave required information verifiable."
+          ],
+          [
+            "Separate current requirements from the 2027 reforms",
+            "NSW Fair Trading says legislation limiting how rental information is collected, used, stored and destroyed, and introducing a standard application form, has passed but had not commenced by 25 December. Regulations and implementation material are still being developed, with commencement expected in 2027. Applicants should not rely on future provisions as if they already apply.",
+            "For a current concern, ask the agent to explain the assessment need and any alternative verification method, and keep the form, privacy notice, upload list and correspondence. Raise suspected mishandling with the organisation first, then check the OAIC complaint process if the response is unsatisfactory. NSW Fair Trading or a tenancy legal service can address separate tenancy-rights questions."
+          ],
+          [
+            "Housing help should not create another document relay",
+            "When using a search or inspection service, separate the job into listing search, viewing, application preparation and formal submission. A campus or workplace, move-in date, budget and housing type are usually enough to begin a search. Passports, bank records and complete income documents should not be repeatedly forwarded through several messaging accounts merely to obtain an initial shortlist.",
+            "Zhaofang provides Sydney and Melbourne campus and suburb search entry points and lists Mandarin-language inspection and application help in Sydney. Confirm the scope, fee, listing status and who receives application documents in writing before proceeding. For sensitive files, prefer an agent-designated channel that you have independently verified. Search assistance does not replace the agent's formal process, privacy legal advice or independent verification of a listing."
+          ]
+        ]
+      }
     }
   ]
 }
