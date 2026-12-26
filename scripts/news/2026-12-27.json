@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-27",
+  "briefs": [
+    {
+      "date": "2026-12-26",
+      "source": "ABC News · Telstra",
+      "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
+      "zh": {
+        "title": "Telstra 开始恢复 NSW 与 ACT 的 4G/5G 移动数据服务",
+        "summary": "Telstra 表示，受影响的移动数据服务从 12 月 26 日下午 5:58 起开始恢复，部分用户可能仍有残余影响；当时的报道指语音通话和 Triple Zero 未受影响。若数据仍异常，先查看运营商故障页，再按 Telstra 建议重启手机后重试。"
+      },
+      "en": {
+        "title": "Telstra begins restoring 4G/5G mobile data in NSW and the ACT",
+        "summary": "Telstra said affected mobile data services began returning from 5:58 pm on 26 December, although some customers could still see residual effects; voice calls and Triple Zero were understood to be unaffected. If data remains unavailable, check the carrier's outage page and then restart the phone before retrying, as Telstra advised."
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
+      "zh": {
+        "title": "Bunnings 计划从 2027 年起逐步推广人脸识别，隐私机构提醒生物信息风险",
+        "summary": "Bunnings 计划 2 月先在南澳门店启用，并从 2027 年年中起逐步推广到全国。澳洲隐私专员办公室提醒，人脸等生物特征泄露后无法像密码一样更换；顾客可在进店前查看告示和隐私说明，了解采集目的、匹配规则与保存时间。"
+      },
+      "en": {
+        "title": "Bunnings plans a 2027 facial-recognition rollout as privacy risks draw scrutiny",
+        "summary": "Bunnings plans to switch the system on in South Australian stores in February and progressively expand it nationally from mid-2027. Australia's privacy regulator warns that biometric traits cannot be replaced like a password; shoppers can check entrance notices and privacy information for the purpose, matching rules and retention period before entering."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "zh": {
+        "title": "ChatGPT 与 Codex 的声音生成功能向付费网页版和桌面版开放",
+        "summary": "该功能可通过文字生成并叠加音效、环境声、器乐和合成语音，面向全球付费方案逐步开放；ChatGPT 需要使用 Work 并开启较高推理。它目前不支持 API、声音克隆、输入音频编辑或指定艺术家风格，使用前应按这些边界设计流程。"
+      },
+      "en": {
+        "title": "Sound generation reaches paid ChatGPT and Codex users on web and desktop",
+        "summary": "The feature can generate and layer effects, ambience, instrumental music and synthetic speech from text, with global availability for paid plans; ChatGPT requires Work with higher reasoning. It currently has no API access, voice cloning, uploaded-audio editing or specific-artist imitation, so workflows should be planned around those limits."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Australian Signals Directorate · ACSC",
+      "url": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+      "zh": {
+        "title": "ACSC 更新仿冒邮件和电话提醒：不要安装对方指定的远程控制软件",
+        "summary": "诈骗者可能冒用 ACSC 标志，以紧急语气索要密码、银行资料、钱款，或要求安装 AnyDesk、TeamViewer。ACSC 不会这样索取信息或要求购买礼品卡、加密货币；可挂断后自行拨打 1300 CYBER1 核实，不要使用来电者提供的替代号码。"
+      },
+      "en": {
+        "title": "ACSC refreshes impersonation warning: do not install remote-access tools on request",
+        "summary": "Scammers may copy ACSC branding, create urgency and ask for passwords, bank details, money, AnyDesk or TeamViewer. ACSC says it will not make those requests or ask for gift cards or cryptocurrency; hang up and independently call 1300 CYBER1 to verify, rather than using an alternative number supplied by the caller."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "telstra-mobile-data-outage-business-backup-checklist",
+      "brand": "sydney-it-fix",
+      "sources": [
+        {
+          "name": "ABC News · Telstra mobile data restoration update",
+          "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
+        },
+        {
+          "name": "Telstra · Outage information",
+          "url": "https://www.telstra.com.au/outages/mass-disruption"
+        },
+        {
+          "name": "ACMA · Mobile outages and what to check",
+          "url": "https://www.acma.gov.au/mobile-outages-and-network-interference"
+        },
+        {
+          "name": "Sydney IT Fix · Emergency and backup internet",
+          "url": "https://www.sydneyitfix.au/services/backup-internet"
+        }
+      ],
+      "zh": {
+        "title": "移动数据大范围故障后，悉尼小企业怎样检查自己的备用网络？",
+        "summary": "12 月 26 日的 Telstra 移动数据故障说明，能连上备用路由器不等于业务已有真正冗余。先分清故障范围，再核对主线、备用线路和供电是否存在共同依赖，并用一次受控切换测试验证恢复流程。",
+        "sections": [
+          [
+            "先判断是运营商故障，还是店内设备故障",
+            "Telstra 表示，NSW 与 ACT 受影响的 4G/5G 数据服务从下午 5:58 起开始恢复，部分用户仍可能看到残余影响。遇到类似情况，先用另一条连接查看运营商故障页，记录受影响的服务、地址、开始时间和现象；不要因为一台手机无法上网就立即重置整个店内网络。",
+            "ACMA 建议用户查看运营商通知和官网。运营商宣布恢复后，再重启终端并分别测试数据、语音、POS、云端后台和摄像头远程访问；仍未恢复时，把记录交给运营商报障。"
+          ],
+          [
+            "核对主线与备线是否真的分开",
+            "把 NBN、固定无线、移动数据和卫星连接列成一张表，写明每条线路实际使用的上游网络、路由器、SIM、供电和覆盖位置。两个不同品牌并不自动代表两条独立的物理网络，采购前应确认各自实际承载网络。",
+            "对收款、电话、订单和远程办公等关键业务，安排一次低峰期切换测试：断开主线，记录备用线路接手时间、哪些设备没有自动恢复、带宽是否足够，以及恢复主线后连接能否正常回切。"
+          ],
+          [
+            "把网络恢复顺序写成一页清单",
+            "先恢复收款、订单和必要通信，再恢复员工访客 Wi-Fi、视频和非必要同步。清单要写出运营商账号、故障页、设备位置、重启顺序、谁有后台权限，以及无法联网时使用的联系电话和人工流程。",
+            "若备用设备依赖同一处市电，停电时仍会一起失效。UPS 或电池只能维持其额定负载和时长；应把光猫、路由器、交换机、接入点与关键终端分别计算，不要只给备用网关供电。"
+          ],
+          [
+            "什么时候需要现场配置备用网络",
+            "如果现场没有第二条可用连接、现有路由器不支持自动切换，或 POS、CCTV 与办公设备必须保持原有网段，通常需要先做现场信号和设备检查。Sydney IT Fix 官网列有双运营商 4G/5G、带电池网关、可选 Starlink，以及租用、购买或接入现有网络的方案。",
+            "这些选项并非每个地址都适用：移动网络速度取决于现场信号，Starlink 需要合适的天空视野和走线，费用也按现场情况确认。询价时应提供地址、关键设备、预计用量、停机容忍时间和现有网络管理权限。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "After a widespread mobile-data fault, how should a Sydney small business test its backup internet?",
+        "summary": "Telstra's 26 December mobile-data issue is a reminder that connecting a spare router is not the same as having resilient operations. Identify the fault domain, map shared dependencies across primary and backup links, and prove the recovery path with a controlled failover test.",
+        "sections": [
+          [
+            "Separate a carrier outage from an on-site equipment fault",
+            "Telstra said affected 4G/5G data services in NSW and the ACT began returning from 5:58 pm, with some residual effects possible. During a similar incident, use another connection to check the carrier's outage page and record the affected service, address, start time and symptoms. Do not reset the whole business network merely because one handset has lost data.",
+            "ACMA advises checking carrier notifications and websites. Once restoration is announced, restart endpoints and separately test data, voice, payment terminals, cloud consoles and remote camera access. If service remains unavailable, give the carrier the fault record."
+          ],
+          [
+            "Check whether the primary and backup paths are genuinely separate",
+            "List NBN, fixed wireless, mobile and satellite links in one table, including the underlying network, router, SIM, power source and coverage location for each. Two retail brands do not automatically prove physical diversity, so confirm the network that actually carries each service before buying it as a backup.",
+            "For payments, phones, orders and remote work, run a low-traffic failover test. Disconnect the primary link, record takeover time, note which devices fail to recover, confirm that backup capacity is adequate, and verify that services return cleanly when the primary link comes back."
+          ],
+          [
+            "Write the recovery order on one page",
+            "Restore payments, orders and essential communications first, then staff or guest Wi-Fi, video and non-essential synchronisation. The runbook should include carrier accounts, outage pages, equipment locations, restart order, administrator access, offline phone numbers and manual workarounds.",
+            "If every device depends on the same mains supply, a power cut can still disable both links. A UPS or battery only supports its rated load and runtime. Account separately for the modem or NTD, router, switches, access points and critical endpoints rather than powering only the backup gateway."
+          ],
+          [
+            "When on-site backup configuration is useful",
+            "A site assessment is usually needed when there is no second viable link, the router cannot fail over automatically, or POS, CCTV and office devices must remain on their existing network. Sydney IT Fix publicly lists dual-carrier 4G/5G, a battery-backed gateway, optional Starlink, and rental, purchase or integration options.",
+            "No option fits every address. Mobile performance depends on signal at the site, Starlink needs a suitable sky view and cable path, and pricing is confirmed per site. For a quote, provide the address, critical devices, expected usage, acceptable downtime and available network administration access."
+          ]
+        ]
+      }
+    }
+  ]
+}
