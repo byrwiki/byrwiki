@@ -67,5 +67,76 @@
       }
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "slug": "sydney-harbour-large-event-connectivity-plan",
+      "brand": "eventwifi",
+      "sources": [
+        {
+          "name": "Transport for NSW · Sydney Hobart Yacht Race 2026",
+          "url": "https://transportnsw.info/events/2026/12/sydney-hobart-yacht-race-2026"
+        },
+        {
+          "name": "Australian Government · How to prepare your business for a network outage",
+          "url": "https://www.infrastructure.gov.au/media-communications/phone/communications-network-outages-emergencies-and-natural-disasters/how-prepare-your-business-network-outage"
+        },
+        {
+          "name": "EventWiFi · Event WiFi and temporary internet",
+          "url": "https://eventwifi.au/"
+        }
+      ],
+      "zh": {
+        "title": "悉尼港大型活动遇上密集人流：支付、工作人员和直播网络怎样提前规划？",
+        "summary": "悉尼至霍巴特帆船赛的交通安排再次说明，大型活动会在短时间内把人流集中到多个地点。活动主办方不应把手机显示有信号等同于支付、工作人员通信和直播都已有保障，而应先划分关键业务，再准备独立连接和失效预案。",
+        "sections": [
+          [
+            "先把“现场有信号”和“关键业务可用”分开",
+            "Transport for NSW 预计 12 月 26 日悉尼港沿岸及 Sydney Heads 的多个观景点出现大量人流，并为渡轮暂停、道路拥堵和公共交通改线作出安排。它没有承诺现场移动数据容量，因此主办方不能仅凭日常手机体验推断活动高峰时的网络表现。",
+            "在场地确认阶段，分别记录签到、票务、EFTPOS、工作人员通信、直播、媒体上传、摄像头和访客上网需要覆盖的区域、设备数量与最忙时段。覆盖地图适合初筛运营商，但不能代替在真实场地和预期负载下的测试。"
+          ],
+          [
+            "按业务重要性划分网络，而不是让所有设备挤在一起",
+            "先保障收款、票务、工作人员和制作系统，再决定是否开放访客 Wi‑Fi。把支付、工作人员、制作设备和访客分到不同网络，可以为关键流量保留容量，也便于在某类设备异常时缩小排查范围。",
+            "直播还要单独核对持续上传能力，而不是只看下载测速的峰值。正式活动前应按实际摆位测试编码器、收银终端和工作人员设备，并记录主连接中断后由谁切换、哪些服务暂停、客户怎样得到通知。"
+          ],
+          [
+            "备份连接必须连同人员和流程一起测试",
+            "澳洲政府的企业断网指南建议不要依赖单一通信方式，可考虑由不同供应商提供电话和互联网，或准备两个不同运营商的 SIM；对于 EFTPOS，也可考虑同时支持内置 SIM 和 Wi‑Fi 的终端。备份的意义是主路径不可用时仍有另一条可执行的路径。",
+            "不同运营商并不自动代表完全独立，备用 4G/5G 也可能受电力、信号或现场人流影响。活动前要实际完成一次切换演练，并保存工作人员、场地方、电信商和技术支持的离线联系方式；发生紧急情况时，人员安全和官方指示优先。"
+          ],
+          [
+            "EventWiFi 能协助的是场地评估、网络设计和现场验证",
+            "EventWiFi 官网列出的服务包括临时互联网、活动 Wi‑Fi、4G/5G 路由器租赁、支付网络、直播连接、场勘与覆盖规划。团队可根据地址、日期、场地平面图、峰值人数和设备用途，评估连接选项，将工作人员、访客、支付和摄像头网络分开，并按约定安装、测试、支持和撤场。",
+            "具体连接、设备数量、支持时段和费用需要按场地书面确认；官网说明项目按现场条件报价。本文不表示 EventWiFi 参与悉尼至霍巴特帆船赛，也不代表任何公共移动网络在特定观景点一定可用。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Large Sydney Harbour crowds: how should organisers plan payment, staff and streaming connectivity?",
+        "summary": "Transport planning for the Sydney Hobart start shows how a major event can concentrate people across several locations in a short window. Organisers should not treat a phone showing signal as proof that payments, staff communications and live streaming are protected. Map the critical workflows first, then design independent connections and a failure plan.",
+        "sections": [
+          [
+            "Separate 'there is signal' from 'critical services will work'",
+            "Transport for NSW expects large crowds at vantage points around Sydney Harbour and Sydney Heads on 26 December, with ferry suspensions, heavier traffic and public-transport changes planned around the event. It does not promise mobile-data capacity at those locations, so an organiser cannot infer peak-event performance from an ordinary-day phone test.",
+            "During venue confirmation, list the areas, device counts and busiest periods for registration, ticketing, EFTPOS, staff communications, live streaming, media uploads, cameras and guest access. Coverage maps can help shortlist carriers, but they do not replace testing at the actual site and for the expected workload."
+          ],
+          [
+            "Prioritise business functions instead of putting every device together",
+            "Protect payments, ticketing, staff and production systems first, then decide whether guest Wi‑Fi is appropriate. Separating payment, staff, production and guest devices can preserve capacity for essential traffic and narrow the fault domain when one device group has a problem.",
+            "Streaming needs a separate check of sustained upload, not just a peak download result. Before doors open, test encoders, payment terminals and staff devices in their working positions, and document who switches connections, which services pause and how customers are informed if the primary path fails."
+          ],
+          [
+            "Test the people and process behind the backup connection",
+            "Australian Government business-outage guidance says not to depend on one form of communication and suggests considering different providers for phone and internet, or two SIMs from different providers. For EFTPOS, it also suggests considering terminals that support both an embedded SIM and Wi‑Fi. The point of a backup is to preserve an executable path when the primary one is unavailable.",
+            "Different carriers do not automatically mean complete independence, and backup 4G or 5G can still be affected by power, signal conditions or crowd demand. Run a real failover exercise before the event and keep offline contact details for staff, the venue, telecommunications providers and technical support. In an emergency, safety and official directions come first."
+          ],
+          [
+            "Where EventWiFi can help",
+            "EventWiFi lists temporary internet, event Wi‑Fi, 4G/5G router hire, payment networks, live-stream connectivity, site surveys and coverage planning. Using the address, dates, floor plan, peak headcount and device use, the team can assess connection options, separate staff, guest, payment and camera networks, and install, test, support and remove the setup as agreed.",
+            "The connection, equipment count, support window and price must be confirmed in writing for the site; the website says jobs are quoted per site. This article does not imply that EventWiFi is involved in the Sydney Hobart Yacht Race, or that any public mobile network is guaranteed at a particular vantage point."
+          ]
+        ]
+      }
+    }
+  ]
 }
