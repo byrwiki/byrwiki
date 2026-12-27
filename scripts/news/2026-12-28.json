@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-28",
+  "briefs": [
+    {
+      "date": "2026-12-27",
+      "source": "Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/places/nsw/barangaroo/forecast",
+      "zh": {
+        "title": "悉尼周一晴热、紫外线极强，周三升至 36°C 后跨年夜或有雷雨",
+        "summary": "BOM 12 月 27 日晚发布的悉尼地区预报显示，28 日最高约 29°C、紫外线指数预计达 12；30 日最高约 36°C并可能有雷雨，31 日降雨概率较高。预报仍会更新，户外活动应在当天重查气温、雷雨和警报，安排防晒、饮水与可撤离的室内方案。"
+      },
+      "en": {
+        "title": "Sydney starts the week sunny with extreme UV before a hotter, stormier midweek",
+        "summary": "The Bureau of Meteorology's Sydney-area forecast issued on the evening of 27 December puts Monday near 29°C with a UV index of 12, then Wednesday near 36°C with a possible storm and a higher chance of rain on New Year's Eve. Forecasts can change: recheck temperature, storm and warning information on the day, and plan shade, water and an indoor fallback for outdoor activities."
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "source": "ABC News · Scamwatch",
+      "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+      "zh": {
+        "title": "澳洲今年已有 478 份报告提及 Booking.com 相关诈骗",
+        "summary": "ABC 引述国家反诈骗中心数据称，截至 10 月已有 478 份报告提及 Booking.com，其中 94 人合计损失 15.2 万澳元，手法包括假房源和钓鱼信息。收到改用银行转账、外部链接或紧急补款的要求时，不要沿用消息里的联系方式，应从官方 App、官网或自行查到的号码重新核实。"
+      },
+      "en": {
+        "title": "Australian scam reports mentioning Booking.com reach 478 this year",
+        "summary": "ABC reports National Anti-Scam Centre figures showing 478 reports mentioning Booking.com to October, with 94 people losing a combined A$152,000 through scams including fake listings and phishing. If a message asks for a bank transfer, an external payment link or an urgent extra payment, do not use the contact details in that message; verify through the official app, website or a number you find independently."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Australian Competition and Consumer Commission",
+      "url": "https://www.accc.gov.au/accc-online-services-temporarily-closed-as-a-precaution",
+      "zh": {
+        "title": "ACCC 多项在线表格暂停至 1 月 4 日中午",
+        "summary": "ACCC 为降低网络安全风险，已从 12 月 24 日中午暂停部分在线门户、登记册和表格，计划于 2027 年 1 月 4 日中午前恢复。需要提交召回、强制报告或诈骗资料的人，应从 ACCC 公告进入对应的临时邮箱或替代安排，不要把资料发给搜索结果中的非官方地址。"
+      },
+      "en": {
+        "title": "Several ACCC online services remain unavailable until noon on 4 January",
+        "summary": "The ACCC has paused selected portals, registers and forms from noon on 24 December as a cyber-security precaution and plans to restore them by noon on 4 January 2027. Anyone lodging recall, mandatory-report or scam information should follow the temporary email or alternative arrangement linked from the ACCC notice, rather than sending sensitive material to an address found on an unofficial page."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "source": "ACCC Product Safety",
+      "url": "https://www.productsafety.gov.au/recalls/croaking-frog-fidget-keychain",
+      "zh": {
+        "title": "Croaking Frog Fidget Keychain 因纽扣电池仓不安全被全国召回",
+        "summary": "All Brands Toys 的青蛙发声减压钥匙扣不符合纽扣电池强制标准，儿童可接触电池；产品曾于 2025 年 12 月 8 日至 2026 年 10 月 28 日在全澳及线上销售。消费者应立即停用并远离儿童，退回购买处可全额退款且无需购物凭证；疑似吞入电池不要等待症状，应立即联系急救或中毒信息中心。"
+      },
+      "en": {
+        "title": "Croaking Frog Fidget Keychain recalled over an insecure button-battery compartment",
+        "summary": "All Brands Toys' Croaking Frog Fidget Keychain does not meet the mandatory button-battery standards because children can access the battery. It was sold nationally and online from 8 December 2025 to 28 October 2026. Stop using it, keep it away from children and return it for a full refund without proof of purchase; if ingestion is suspected, seek urgent medical advice rather than waiting for symptoms."
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Australian Department of Industry, Science and Resources",
+      "url": "https://www.minister.industry.gov.au/charlton/media/commercial-accelerator-program-support-homegrown-ai-companies-turn-innovation-scale",
+      "zh": {
+        "title": "12 家澳洲 AI 公司入选首届 Buy Australian AI 商业加速计划",
+        "summary": "政府公布的首届名单涵盖诈骗识别、网络安全、合规和生产力工具；八周计划将于 2027 年 2 月开始，让入选公司与银行及保险机构测试商业场景。对采购方而言，这不是政府认证或采购承诺，评估产品时仍需核对数据处理、性能证据、集成范围和责任分工。"
+      },
+      "en": {
+        "title": "Twelve Australian AI companies join the first Buy Australian AI commercial accelerator",
+        "summary": "The inaugural cohort covers scam detection, cyber security, compliance and productivity tools. An eight-week program starting in February 2027 will connect the companies with major banks and an insurer to test commercial use cases. Selection is not a government certification or procurement commitment; buyers still need evidence on data handling, performance, integration scope and accountability."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "button-battery-product-safety-before-3d-printing-enclosures",
+      "brand": "au3d-printing",
+      "sources": [
+        {
+          "name": "ACCC Product Safety · Croaking Frog Fidget Keychain recall",
+          "url": "https://www.productsafety.gov.au/recalls/croaking-frog-fidget-keychain"
+        },
+        {
+          "name": "ACCC Product Safety · Products containing button batteries safety standard",
+          "url": "https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-safety-standard"
+        },
+        {
+          "name": "ACCC Product Safety · Products containing button batteries information standard",
+          "url": "https://www.productsafety.gov.au/business/search-mandatory-standards/button-and-coin-batteries-mandatory-standards/products-containing-button-and-coin-batteries-mandatory-information-standard"
+        },
+        {
+          "name": "AU3D Printing · About the Sydney studio",
+          "url": "https://au3d.au/about/"
+        }
+      ],
+      "zh": {
+        "title": "要 3D 打印带纽扣电池的外壳或玩具，设计前先确认哪些安全责任？",
+        "summary": "最新钥匙扣召回说明，电池仓能装得下并不等于儿童无法打开，也不等于产品可以在澳洲销售。定制打印前先确定用途、使用者、供电方式和供应链角色，再把安全结构、警示与合规测试交给有相应能力的人确认。",
+        "sections": [
+          [
+            "先判断这是个人原型，还是准备供应给消费者的产品",
+            "ACCC 的纽扣电池规则适用于在澳洲供应的新品和二手消费品，也涵盖使用、依靠或配有纽扣电池的消费品及配件。制造、进口、分销或零售链条中的供应者都可能承担产品安全责任；少量制作或由客户提供图纸，并不会自动让商品脱离强制标准。",
+            "开始建模前写清产品由谁使用、是否可能接触儿童、是否出售或赠送、由谁装配电池和电子件，以及谁负责最终测试与说明文件。若只是用于尺寸验证的非功能原型，也应标明不得装电、不得交给儿童或投入使用，避免样件被误当成成品。"
+          ],
+          [
+            "电池盖有螺丝，不等于已经满足安全标准",
+            "ACCC 的概述要求含纽扣电池的消费品在正常使用或可预见的误用中不能释放电池；可由用户更换的电池仓要能抵抗幼童打开。适用要求还可能涉及不可脱落的紧固件，以及跌落、撞击、挤压、受力和更换电池后的合规测试。",
+            "3D 打印的层纹、材料方向、壁厚、公差和反复拆装都会影响卡扣与螺丝座强度。设计评审应同时看开启方式、紧固件是否会丢失、盖板破裂后的电池可达性，以及老化或受热后尺寸变化；单次手拧检查不能代替适用标准规定的测试。"
+          ],
+          [
+            "把警示、包装和证据留存纳入交付清单",
+            "澳洲的信息标准要求，含纽扣电池的商品按其包装和说明形式提供醒目、清晰的安全警示；仅在网页描述中写一句“请小心”通常不足以覆盖包装、说明书或未包装商品的要求。供应者还要能够证明产品在供应前通过适用的合规测试。",
+            "项目清单应包括适用标准、材料和版本号、装配图、紧固件规格、警示位置、使用与更换说明、测试样品和测试记录。若设计、材料或装配方式发生变化，应由负责合规的人判断是否需要重新测试；不要把普通打印质检记录当成法规合规证明。"
+          ],
+          [
+            "AU3D 可以承接打印与原型沟通，但合规范围要另行确认",
+            "AU3D 官网公开的服务包括从 STL、3MF、STEP 文件或照片制作定制件、替换件和原型，并使用 PLA、PETG、TPU 等材料进行 FDM 打印。客户可据此沟通尺寸、材料、颜色、数量和交付；官网并未据此宣称提供纽扣电池产品认证或法规测试。",
+            "询价时应主动说明成品是否带电池、是否面向儿童、是个人样件还是准备供应的商品，并提交电池、电子件、紧固件和装配要求。打印方可以就可制造性和样件迭代确认范围，但供应者仍应让具备相应标准与测试能力的专业方确认设计、警示和合规证据。本文不表示 AU3D 与本次召回有关。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Before 3D-printing a button-battery enclosure or toy, which safety responsibilities need an owner?",
+        "summary": "The latest keychain recall shows that fitting a battery into an enclosure does not prove that a child cannot access it or that the finished product may be supplied in Australia. Establish the use, user, power source and supply-chain roles before printing, then have the safety design, warnings and compliance tests confirmed by appropriately capable specialists.",
+        "sections": [
+          [
+            "Decide whether this is a personal prototype or a consumer product",
+            "Australia's button-battery rules cover new and second-hand consumer goods supplied in Australia, including goods and accessories that use, are powered by or operate with button or coin batteries. A manufacturer, importer, distributor or retailer in the supply chain can carry product-safety duties. A short production run or a customer-supplied model does not automatically remove the product from the mandatory standards.",
+            "Before modelling, record who will use the item, whether children may encounter it, whether it will be sold or given away, who installs the battery and electronics, and who owns final testing and instructions. If it is a non-functional fit prototype, mark it as not to be powered, given to children or put into service so that the sample is not mistaken for a finished product."
+          ],
+          [
+            "A screw in the battery cover is not proof of compliance",
+            "The ACCC overview says a consumer product containing a button battery must not release it during use or reasonably foreseeable misuse, and a user-replaceable compartment must resist access by young children. Depending on the applicable standard, requirements may also cover captive fasteners and testing for drops, impacts, crushing, force and repeated battery replacement.",
+            "Layer direction, material, wall thickness, tolerances and repeated opening can all change the strength of a printed latch or screw boss. A design review should consider the opening sequence, whether a fastener can be lost, battery access after a cover breaks, and dimensional change through heat or ageing. A one-off hand check is not a substitute for the tests required by the applicable standard."
+          ],
+          [
+            "Include warnings, packaging and evidence in the deliverables",
+            "Australia's information standard requires prominent and legible button-battery warnings according to how the product, packaging and instructions are supplied. A short warning on a web page will not necessarily satisfy the requirements for packaging, instructions or unpackaged goods. The supplier must also be able to demonstrate compliance testing before supply.",
+            "The project record should identify the applicable standard, material and version, assembly drawing, fastener specification, warning placement, use and replacement instructions, test samples and test reports. If the design, material or assembly changes, the person responsible for compliance should decide whether retesting is required. Ordinary print-quality records are not regulatory compliance evidence."
+          ],
+          [
+            "AU3D can discuss printing and prototypes; confirm compliance work separately",
+            "AU3D publicly lists custom parts, replacement parts and prototypes made from STL, 3MF, STEP files or photos, using FDM materials including PLA, PETG and TPU. A customer can use that scope to discuss dimensions, material, colour, quantity and delivery. The website does not, on that basis, claim button-battery product certification or regulatory testing.",
+            "A quote request should disclose whether the finished item contains a battery, may be used by children, is a personal sample or will be supplied to others, and include the battery, electronics, fastener and assembly requirements. A printing studio can agree the manufacturability and prototype-iteration scope, while the supplier should have the design, warnings and compliance evidence confirmed by specialists equipped for the relevant standards and tests. This article does not suggest AU3D is connected to the recall."
+          ]
+        ]
+      }
+    }
+  ]
+}
