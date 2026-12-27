@@ -52,6 +52,19 @@
         "title": "ACSC refreshes impersonation warning: do not install remote-access tools on request",
         "summary": "Scammers may copy ACSC branding, create urgency and ask for passwords, bank details, money, AnyDesk or TeamViewer. ACSC says it will not make those requests or ask for gift cards or cryptocurrency; hang up and independently call 1300 CYBER1 to verify, rather than using an alternative number supplied by the caller."
       }
+    },
+    {
+      "date": "2026-12-18",
+      "source": "NSW SharkSmart",
+      "url": "https://www.sharksmart.nsw.gov.au/current-program",
+      "zh": {
+        "title": "NSW 将全年鲨鱼无人机监测扩展至悉尼全部 38 个海滩",
+        "summary": "从 12 月 18 日起，NSW 有 73 个海滩获得全年从清晨到黄昏的无人机监测，其中包括悉尼全部 38 个海滩。监测不能消除风险；下水前可查看 SharkSmart 提醒，在有救生员巡逻的区域和旗帜之间游泳，并遵从临时离水指示。"
+      },
+      "en": {
+        "title": "NSW expands year-round shark-drone monitoring to all 38 Sydney beaches",
+        "summary": "From 18 December, 73 NSW beaches receive year-round drone monitoring from dawn to dusk, including all 38 Sydney beaches. Surveillance does not remove risk: check SharkSmart alerts, swim at patrolled beaches between the flags and follow temporary directions to leave the water."
+      }
     }
   ],
   "articles": [
