@@ -141,6 +141,80 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "verify-sydney-rental-before-paying-bond",
+      "brand": "zhaofang",
+      "sources": [
+        {
+          "name": "ABC News · Booking.com scams warning",
+          "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556"
+        },
+        {
+          "name": "Scamwatch · Buying and selling scams",
+          "url": "https://www.scamwatch.gov.au/types-of-scams/buying-and-selling-scams"
+        },
+        {
+          "name": "NSW Fair Trading · Rental Bonds Online for tenants",
+          "url": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants"
+        },
+        {
+          "name": "Zhaofang.au · Sydney and Melbourne rental search",
+          "url": "https://zhaofang.au/"
+        }
+      ],
+      "zh": {
+        "title": "悉尼租房付款前，怎样核实房源、收款人和押金入口？",
+        "summary": "住宿诈骗会利用真实地址、熟悉的平台名称和紧急付款要求。看房、核对挂牌与经纪身份、确认收款人，再通过新州押金流程付款，可以把“这套房存在”和“对方有权出租”分开验证。",
+        "sections": [
+          [
+            "先判断收到的是平台通知，还是冒充平台的付款消息",
+            "ABC 引述国家反诈骗中心数据称，截至 2026 年 10 月已有 478 份报告提及 Booking.com，94 人合计损失 15.2 万澳元。相关手法包括假房源和在真实预订之后发送钓鱼消息。平台名称、Logo、预订编号或真实地址都可能被复制，不能单独证明消息来自平台或房东。",
+            "遇到“立即补款”“改用银行转账”或“点击新链接验证”的要求，先停止操作。不要回复消息里的号码或链接；自己打开官方 App、手动输入官网，或使用原挂牌中经过独立核实的联系方式确认。"
+          ],
+          [
+            "把房源存在和出租权分成两次核验",
+            "Scamwatch 提醒，诈骗者可能发布不存在的房源，也可能盗用真实房屋的照片和地址。不能实地看房、对方反复以人在海外为由拒绝安排，或在看房前索要押金、租金及护照资料，都是需要暂停的信号。",
+            "实地看房时核对门牌、房号、钥匙和房屋现状，再回到原始挂牌确认租金、入住日、出租方与联系方式。若通过地产经纪办理，应独立核对经纪机构和牌照；不要只使用发帖人转发的证件、推荐联系人或截图。"
+          ],
+          [
+            "付款前先确认费用名称、金额和官方押金流程",
+            "新州的 Rental Bonds Online 页面说明，地产经纪或自行管理的房东必须注册该系统，并把线上缴纳押金作为租客的首选；住宅押金不得超过四周租金。系统会向租客发送开户指引，收款后由 NSW Fair Trading 出具回执并通知出租方。",
+            "付款前要求书面写清这是 holding fee、bond 还是 rent in advance，并核对金额、租约主体和收款人。不要把普通 PayID、银行转账截图或聊天记录当作 Rental Bonds Online 回执；如果收款账户姓名与谈判对象不一致，先暂停并重新核实。"
+          ],
+          [
+            "用找房工具做短名单，但把最终核验留在原挂牌和官方流程",
+            "Zhaofang.au 公开提供按校区、周租、距离、入住日期等条件筛选悉尼和墨尔本房源的工具，也提供地址核查、看房委托及进度查询入口。它适合整理候选和准备问题，但挂牌、价格、可租状态及服务范围仍需在访问时另行确认。",
+            "保存每套候选的原挂牌链接，并记录检查日期、联系人、看房结果、租约草稿、付款说明和回执。需要协助看房时，先确认服务范围与报价；任何找房工具都不能替代对出租权、经纪资质、租约和押金去向的独立核验。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Before paying for a Sydney rental, how do you verify the listing, payee and bond channel?",
+        "summary": "Accommodation scams can borrow real addresses, familiar platform names and urgent payment requests. Inspecting the home, checking the original listing and agent independently, confirming the payee, and using the NSW bond process separate “the property exists” from “this person may rent it out.”",
+        "sections": [
+          [
+            "Decide whether the message is from the platform or impersonates it",
+            "ABC cites National Anti-Scam Centre figures showing 478 reports mentioning Booking.com to October 2026, with 94 people losing a combined A$152,000. Reported methods include fake properties and phishing messages sent after a genuine booking. A platform name, logo, booking reference or real address can be copied and does not prove who sent a payment request.",
+            "Pause if a message demands an urgent top-up, a bank transfer or verification through a new link. Do not reply using the number or link in the message. Open the official app yourself, type the website address, or use contact details from the original listing after independently checking them."
+          ],
+          [
+            "Verify that the property exists, then verify the right to rent it",
+            "Scamwatch warns that a fake ad may describe a property that does not exist or reuse the photos and address of a real home the advertiser does not own. An inability to arrange an inspection, repeated claims that the owner is overseas, or requests for bond, rent or passport details before viewing are reasons to stop.",
+            "At an inspection, match the street and unit number, access and current condition to the ad. Then return to the original listing to confirm the rent, available date, provider and contact details. If an agency is involved, check the agency and licence independently rather than relying on documents, referrals or screenshots supplied by the advertiser."
+          ],
+          [
+            "Confirm the name of every payment and the official bond route",
+            "NSW Rental Bonds Online says an agent or self-managing landlord must be registered and offer the online service as the first option for lodging a residential bond. The bond cannot exceed four weeks' rent. The tenant receives sign-up instructions, and NSW Fair Trading issues a receipt and notifies the rental provider after payment.",
+            "Before paying, get written confirmation of whether the amount is a holding fee, bond or rent in advance, and check the amount, tenancy party and payee. A PayID receipt, bank-transfer screenshot or chat message is not a Rental Bonds Online receipt. Stop and recheck if the bank-account name does not match the person or organisation you expect to pay."
+          ],
+          [
+            "Use search tools for a shortlist, then return to the original ad and official process",
+            "Zhaofang.au publicly provides Sydney and Melbourne rental search tools using campus, weekly rent, distance and move-in date, together with address checks, inspection requests and enquiry tracking. Those tools can organise candidates and questions, while listing availability, price, service coverage and terms still need confirmation at the time.",
+            "Keep the original listing link and record the date checked, contact, inspection result, draft agreement, payment instruction and receipts. If you request inspection help, confirm the service scope and quote first. No rental-search tool replaces independent checks of the right to rent, agent credentials, the agreement or where the bond is held."
+          ]
+        ]
+      }
     }
   ]
 }
