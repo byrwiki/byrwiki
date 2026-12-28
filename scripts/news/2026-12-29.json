@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-29",
+  "briefs": [
+    {
+      "date": "2026-12-18",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/news/2026/plan-ahead-for-major-road-rail-work-across-sydney-this-summer",
+      "zh": {
+        "title": "悉尼假期铁路和道路工程仍在进行，今晚 City Circle 有临时停运",
+        "summary": "Transport for NSW 表示，12 月 26 日至 1 月 22 日的假期工程会影响部分铁路、Warringah Freeway 和海港大桥；12 月 29 日晚 9:40 起，City Circle 及 Wynyard 至 Central 部分列车停运。今天进城、赶机场或参加活动，出发前应重查 Trip Planner 和实时提醒，并预留换乘时间。"
+      },
+      "en": {
+        "title": "Sydney holiday rail and road works continue, with a City Circle closure tonight",
+        "summary": "Transport for NSW says holiday works affect parts of the rail network, the Warringah Freeway and the Harbour Bridge from 26 December to 22 January. From 9:40 pm on 29 December, trains stop on the City Circle and between Wynyard and Central. Recheck Trip Planner and live alerts before travelling today and allow time for alternatives."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
+      "zh": {
+        "title": "ABC 年终盘点：高利率、房价下行与 AI 投资共同改变澳洲经济",
+        "summary": "ABC 12 月 28 日的年终分析称，现金利率在 2026 年升至 4.85%，通胀仍高于目标区间，住房市场和就业承压；同时 AI 与数据中心投资成为少数增长亮点。对家庭和小企业而言，预算、融资和软件采购都应按现金流压力与数据安全一起评估，而不要只看技术热度。"
+      },
+      "en": {
+        "title": "ABC year-end review: rates, housing and AI investment reshaped Australia's economy",
+        "summary": "In its 28 December year-end analysis, ABC reported that the cash rate reached 4.85% in 2026, inflation remained above target, and housing and employment came under pressure, while AI and data-centre investment became a rare growth bright spot. Households and small businesses should assess budgets, finance and software purchases against cash flow and data security, not technology hype alone."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+      "zh": {
+        "title": "韩国政府支持的 AI for All 上线后出现基础错误，官方启动修复",
+        "summary": "路透社 12 月 28 日报道，韩国政府支持的 AI for All 在发布后被用户发现回答简单问题出错，并尝试在语音操作前验证电话号码；开发方计划通过测试反馈和问答训练修复。对企业采购 AI 代理的提醒是：先限定权限、保留人工复核，再逐步开放真实业务动作。"
+      },
+      "en": {
+        "title": "South Korea starts fixing basic errors in its government-backed AI for All service",
+        "summary": "Reuters reported on 28 December that users found basic-answer errors in South Korea's government-backed AI for All service, which also tried to verify phone numbers before voice actions. Developers plan to use testing feedback and question-and-answer training to improve it. For businesses buying AI agents, the lesson is to limit permissions, keep human review and phase in real actions."
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "source": "Australian Government Department of Education",
+      "url": "https://www.education.gov.au/international-education-data-and-research/international-student-monthly-summary-and-data-tables",
+      "zh": {
+        "title": "澳洲国际学生数据：截至 2026 年 8 月人数同比下降 8%",
+        "summary": "教育部发布的最新可选月度数据摘要显示，截至 2026 年 8 月，澳洲共有 738,694 名国际学生，同比下降 8%；入学人次下降 9%，新开学人次下降 12%。准备来澳或续读的学生应把签证、课程、住宿和预算分开核对，不能用全国数据替代学校或城市层面的实际信息。"
+      },
+      "en": {
+        "title": "Australia's international student numbers were down 8% year-on-year to August 2026",
+        "summary": "The Department of Education's latest selectable monthly data summary reports 738,694 international students in Australia to August 2026, down 8% year-on-year; enrolments fell 9% and commencements 12%. Students planning to arrive or continue should check visa, course, housing and budget questions separately rather than treating national figures as a substitute for local or provider-level information."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "small-business-ai-agent-permissions",
+      "brand": "wangluo",
+      "sources": [
+        {
+          "name": "Reuters · South Korea AI for All service",
+          "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+        },
+        {
+          "name": "Australian Cyber Security Centre · Using AI securely in your business",
+          "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business"
+        },
+        {
+          "name": "Australian Cyber Security Centre · Artificial intelligence for small business",
+          "url": "https://www.cyber.gov.au/publication/artificial-intelligence-for-small-business"
+        },
+        {
+          "name": "Wangluo · Business solutions",
+          "url": "https://wangluo.au/"
+        }
+      ],
+      "zh": {
+        "title": "小企业准备接入 AI 代理：先把权限和复核流程设计好",
+        "summary": "韩国 AI for All 的上线修复提醒企业，AI 能否回答问题只是第一关；一旦它可以读文件、调用应用或代发消息，权限和复核才是上线前的核心。小企业可以从低风险任务开始，把数据、账号和人工批准写成清单，再逐步扩大范围。",
+        "sections": [
+          [
+            "先把“会回答”与“能执行”分开",
+            "路透社 12 月 28 日报道，韩国政府支持的 AI for All 发布后出现简单问题回答错误，开发方正通过测试反馈和问答训练修复。这个案例不代表所有 AI 工具都不可靠，但说明演示效果不能直接等同于生产环境的正确性。",
+            "企业应把摘要、分类、草稿等只读或低风险任务，与发邮件、改客户资料、批准付款、操作后台等高影响动作分开。第一阶段只让工具给建议，最后一步由员工确认。"
+          ],
+          [
+            "按最小权限配置账号和数据",
+            "澳大利亚网络安全中心建议企业在启用 AI 前检查供应商信誉、数据存储和处理地点、隐私政策以及输出是否可验证；使用 AI 代理时，还要先弄清它能访问哪些系统、账号和数据。",
+            "实际清单可以包括：单独的测试账号；只读的知识库；不得上传的密码、银行卡、客户身份证件和未公开合同；以及每个连接器的负责人。没有必要的权限就不要开，试用结束后及时删除或收回。"
+          ],
+          [
+            "给每一个自动动作设人工闸门",
+            "ACSC 还提醒，AI 输出可能错误、不完整或带偏差，重要业务决定不能只依赖模型。对于会发送信息、修改业务数据或触发交易的代理，应把审批、日志、撤销方式和异常联系人写入流程。",
+            "小企业可以先选一个可衡量的场景，例如把客户咨询整理成待回复草稿，连续记录错误类型、人工修改时间和数据暴露点。Wangluo 官网公开的业务范围包括企业 IT、Microsoft 365 与身份、网络安全和 AI/工作流生产力；如需落地，可以先做账号、数据和权限盘点，再确认工具、范围和责任边界，不把评估写成某个 AI 产品的背书。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Before a small business connects an AI agent, design permissions and review first",
+        "summary": "The repair work around South Korea's AI for All service is a reminder that answering questions is only the first test. Once an AI tool can read files, call applications or send messages, permissions and review become the pre-launch work. Small businesses can start with low-risk tasks, document data, accounts and approvals, and expand gradually.",
+        "sections": [
+          [
+            "Separate answering from taking action",
+            "Reuters reported on 28 December that South Korea's government-backed AI for All service produced incorrect answers to simple questions after launch, and that developers were using testing feedback and question-and-answer training to fix it. This does not mean every AI tool is unreliable, but it shows that a good demo is not proof of production accuracy.",
+            "Separate summaries, classification and drafts from high-impact actions such as sending email, changing customer records, approving payments or operating an admin console. In the first phase, let the tool recommend and require a person to confirm the final step."
+          ],
+          [
+            "Configure accounts and data around least privilege",
+            "The Australian Cyber Security Centre advises businesses to check an AI provider's reputation, where data is stored and processed, its privacy policy and whether outputs can be verified. For AI agents, it also says to understand which systems, accounts and data the tool can access before enabling it.",
+            "A practical register can include a separate test account; a read-only knowledge base; passwords, bank details, identity documents and unpublished contracts that must not be uploaded; and an owner for every connector. Do not enable access that is not needed, and remove it when a trial ends."
+          ],
+          [
+            "Put a human gate on every automated action",
+            "ACSC also warns that AI outputs can be incorrect, incomplete or biased, so important business decisions should not rely on a model alone. For an agent that sends communications, changes business data or triggers a transaction, document approval, logging, rollback and an escalation contact.",
+            "Start with one measurable task, such as turning customer enquiries into draft replies, and record error types, human editing time and data-exposure points. Wangluo publicly lists business IT, Microsoft 365 and identity, cyber security, and AI/workplace productivity services. If support is needed, begin with an account, data and permission review, then confirm the tools, scope and responsibility boundaries; this is not an endorsement of any particular AI product."
+          ]
+        ]
+      }
+    }
+  ]
+}
