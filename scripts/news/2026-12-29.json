@@ -52,6 +52,19 @@
         "title": "Australia's international student numbers were down 8% year-on-year to August 2026",
         "summary": "The Department of Education's latest selectable monthly data summary reports 738,694 international students in Australia to August 2026, down 8% year-on-year; enrolments fell 9% and commencements 12%. Students planning to arrive or continue should check visa, course, housing and budget questions separately rather than treating national figures as a substitute for local or provider-level information."
       }
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Australian Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/nsw/forecasts/sydneywaters.shtml",
+      "zh": {
+        "title": "悉尼跨年夜水域预报：大概率有雨并可能出现雷暴",
+        "summary": "澳大利亚气象局 12 月 29 日下午 4:05 更新的悉尼港、Pittwater 和 Botany Bay 预报显示，12 月 30 日可能有雷暴和阵风；12 月 31 日降雨概率 95%，下午和晚间可能有雷暴。参加跨年户外或水上活动，应在出发前重查预警、场地安排和交通，不要只按早先天气截图准备。"
+      },
+      "en": {
+        "title": "Sydney New Year's Eve waters forecast: rain likely, with thunderstorms possible",
+        "summary": "The Bureau of Meteorology's 4:05 pm update on 29 December for Sydney Harbour, Pittwater and Botany Bay puts thunderstorms and squalls in the picture on 30 December, and a 95% chance of showers with possible afternoon and evening thunderstorms on 31 December. Recheck warnings, venue arrangements and transport before outdoor or harbour plans rather than relying on an earlier forecast screenshot."
+      }
     }
   ],
   "articles": [
