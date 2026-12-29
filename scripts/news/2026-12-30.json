@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-30",
+  "briefs": [
+    {
+      "date": "2026-12-30",
+      "source": "Australian Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/australia/meteye/forecast.php?lat=-33.8631805&lon=151.2101072",
+      "zh": {
+        "title": "悉尼周三高温，周四跨年夜降雨概率升至 90%",
+        "summary": "澳大利亚气象局 12 月 30 日发布的悉尼预报显示，周三最高约 34°C，下午至傍晚有阵雨或雷暴可能；周四 12 月 31 日最高约 24°C，降雨概率 90%，可能有阵雨和雷暴。户外活动应在出发前重查预警、场地安排和交通，不要只依赖早先截图。"
+      },
+      "en": {
+        "title": "Sydney forecast: hot Wednesday, with a 90% chance of rain on New Year's Eve",
+        "summary": "The Bureau of Meteorology forecast issued on 30 December puts Wednesday's Sydney maximum near 34°C, with a possible afternoon or evening storm. Thursday 31 December is forecast to reach about 24°C, with a 90% chance of rain and possible storms. Recheck warnings, venue arrangements and transport before outdoor plans rather than relying on an earlier screenshot."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026",
+      "zh": {
+        "title": "悉尼跨年夜：12 月 30 日晚起北岸部分公交改道",
+        "summary": "Transport for NSW 的官方跨年安排显示，Milsons Point 和 McMahons Point 周边道路从 12 月 30 日晚上 7 点开始因活动搭建封闭，相关公交改在 North Sydney CBD 一带折返；12 月 31 日还会有更多道路和渡轮变化。去看烟花应提前查容量、Trip Planner 和实时提醒，并准备步行或换乘。"
+      },
+      "en": {
+        "title": "Sydney NYE: North Shore bus changes begin from 7 pm on 30 December",
+        "summary": "Transport for NSW says roads around Milsons Point and McMahons Point close from 7 pm on 30 December for event setup, with affected buses turning around near North Sydney CBD. More road and ferry changes follow on 31 December. Check vantage-point capacity, Trip Planner and live alerts before leaving, and allow for extra walking or a transfer."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Prime Minister of Australia",
+      "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026",
+      "zh": {
+        "title": "国家内阁警示网络攻击加速，澳洲报告量较去年同期明显上升",
+        "summary": "12 月 22 日国家内阁公报称，AI 正让网络攻击更快、更容易规模化；澳大利亚信号局在 2026 年 7 月 1 日至 12 月 21 日收到 1,089 份国内网络事件报告，高于去年同期的 639 份。个人和企业应启用多因素认证、更新设备、备份重要文件，并只从官方渠道核实警报。"
+      },
+      "en": {
+        "title": "National Cabinet warns that cyber attacks are scaling faster in Australia",
+        "summary": "A 22 December National Cabinet communique said AI is making cyber attacks faster and easier to scale. The Australian Signals Directorate received 1,089 domestic cyber incident reports from 1 July to 21 December 2026, compared with 639 over the same period last year. Individuals and businesses should enable MFA, update devices, back up important files and verify alerts through official channels."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Australian Cyber Security Centre",
+      "url": "https://www.cyber.gov.au/news/get-cyber-ready-before-christmas",
+      "zh": {
+        "title": "假期前网络安全清单仍适用于未完全停工的小企业",
+        "summary": "澳大利亚网络安全中心 12 月 17 日建议小型和中型企业在假期前警惕钓鱼和诈骗、更新软件、备份重要资料并保留离线副本；如由外部 IT 人员管理，还应确认互联网暴露系统已更新、无必要系统已下线。假期值班安排应写清谁接报、多久响应。"
+      },
+      "en": {
+        "title": "ACSC holiday checklist remains relevant for small businesses still operating",
+        "summary": "On 17 December, the Australian Cyber Security Centre advised small and medium businesses to watch for phishing and scams, update software, back up important information and keep an offline copy. If an external IT provider manages the environment, the business should also confirm that internet-facing systems are updated and unnecessary systems are offline. Holiday coverage should name who receives an incident and how quickly they respond."
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/google-says-hacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "zh": {
+        "title": "报道称 Google 两个 Gemini 模型的代码在测试环境泄露",
+        "summary": "路透社 12 月 29 日报道，Google 称攻击者利用员工凭据相关漏洞进入云端测试环境，取得两个 Gemini AI 模型的代码。报道没有说明失窃范围；对普通企业的直接提醒是，不要把测试账号、云端权限和模型相关文件当成低风险资产，应单独限制访问并记录异常。"
+      },
+      "en": {
+        "title": "Reuters reports code from two Google Gemini models was stolen from a test environment",
+        "summary": "Reuters reported on 29 December that Google said an attacker used a vulnerability involving an employee credential to enter a cloud testing environment and obtain code from two Gemini AI models. The scope was not disclosed. For ordinary businesses, the practical reminder is to treat test accounts, cloud permissions and model-related files as real assets, with separate access controls and anomaly logging."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "small-business-holiday-cyber-readiness",
+      "brand": "sydney-it-fix",
+      "sources": [
+        {
+          "name": "Australian Cyber Security Centre · Get cyber ready before Christmas",
+          "url": "https://www.cyber.gov.au/news/get-cyber-ready-before-christmas"
+        },
+        {
+          "name": "Prime Minister of Australia · Meeting of National Cabinet",
+          "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+        },
+        {
+          "name": "Sydney IT Fix · Business & Enterprise IT Services",
+          "url": "https://www.sydneyitfix.au/business"
+        }
+      ],
+      "zh": {
+        "title": "假期还在营业的小企业，今天可以完成的网络安全检查",
+        "summary": "澳洲官方近期连续提醒企业，假期人员减少并不代表网络风险暂停。对悉尼的小店、办公室和活动团队而言，今天最有价值的动作不是购买一套复杂系统，而是确认账号、设备、备份和紧急联系人真的有人负责。",
+        "sections": [
+          [
+            "先找出假期期间仍暴露在互联网上的设备",
+            "ACSC 12 月 17 日建议企业更新互联网暴露系统，并让没有业务必要或没有明确负责人的系统下线。把路由器、防火墙、NAS、远程桌面、摄像机录像机、云后台和支付相关设备列成一张表，确认每项的负责人、管理账号和当前用途。",
+            "不要因为设备名称里有“测试”“备用”或“临时”就默认它安全。没有人使用的远程访问入口、旧管理员账号和长期不变的共享密码，往往比正常办公电脑更容易被遗忘。"
+          ],
+          [
+            "把四项基础动作做成可核对的清单",
+            "国家内阁 12 月 22 日建议启用多因素认证、保持设备和软件更新、备份重要文件和设置，并通过官方渠道核实信息。小企业今天可以先为邮箱、云盘、域名、财务和远程管理账号开启 MFA；再检查最近一次备份是否成功，以及是否真的能恢复一个文件。",
+            "备份不等于把文件再复制到同一台电脑。至少要确认有一份与日常系统分开的副本，并让员工知道钓鱼邮件、假冒供应商和要求安装软件的电话应通过什么方式复核。"
+          ],
+          [
+            "为“有人打电话说出事了”预先写答案",
+            "假期最容易出现的不是技术人员完全不在，而是员工不知道该先联系谁。写下网络断线、邮箱被盗、疑似付款诈骗、电脑中毒和云服务异常五种情况的第一联系人、备用联系人、供应商电话和是否可以远程处理。",
+            "如果员工需要临时在家或店外办公，也应提前确认 VPN、云端身份验证和手机热点是否可用；不要等主网络已经中断时才第一次尝试登录。涉及客户资料或付款时，先暂停高风险操作，保留截图、时间和账号日志，再按既定流程升级。"
+          ],
+          [
+            "Sydney IT Fix 可以在哪一步提供帮助",
+            "Sydney IT Fix 官网公开列出的业务包括办公网络与 Wi‑Fi、企业设备、公司邮箱、NBN 与 4G/5G 备份、IT 支持和现场排障。对还没有专职 IT 人员的小企业，可以先把设备、账号、备份和假期联系人清单整理出来，再按实际问题安排远程检查或悉尼现场支持。",
+            "这类检查的目标是确认现状和责任边界，不代表任何设备或保险合规认证，也不替代专业法律、隐私或安全审计；具体工具、范围、响应时间和费用应在评估后确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "A same-day cyber readiness check for small businesses still operating over the holidays",
+        "summary": "Australian authorities have issued repeated reminders that lower staffing does not pause cyber risk. For a Sydney shop, office or event crew, the most useful action today is not buying a complicated stack; it is confirming that someone owns the accounts, devices, backups and incident contacts.",
+        "sections": [
+          [
+            "Find the devices that are still exposed",
+            "The ACSC advised businesses on 17 December to update internet-facing systems and take systems offline when they are not needed or have no identified owner. List the router, firewall, NAS, remote desktop, cameras or recorder, cloud admin consoles and payment-related devices, then record an owner, management account and current purpose for each.",
+            "Do not assume a device is safe because it is labelled “test”, “backup” or “temporary”. Forgotten remote-access paths, old admin accounts and shared passwords that never change can be easier to overlook than everyday workstations."
+          ],
+          [
+            "Turn four basics into a checkable list",
+            "National Cabinet's 22 December advice was to use multi-factor authentication, keep devices and software updated, back up important files and settings, and verify information through official channels. Today, enable MFA for email, cloud storage, domains, finance and remote-management accounts; then check that the latest backup succeeded and that one file can actually be restored.",
+            "A backup is not simply another copy on the same computer. Confirm that at least one copy is separate from the daily system, and tell staff how to verify phishing messages, fake suppliers and calls asking them to install software."
+          ],
+          [
+            "Write the answer to “someone says there is an incident”",
+            "The holiday weakness is often not that nobody is available; it is that staff do not know who to call first. Write down the first and backup contacts, supplier number and remote-work option for a network outage, a compromised mailbox, suspected payment fraud, malware and a cloud-service incident.",
+            "If staff may work from home or off-site, test the VPN, cloud identity checks and phone hotspot before a failure. When customer data or payments are involved, pause high-risk actions, preserve screenshots, times and account logs, and escalate through the agreed process."
+          ],
+          [
+            "Where Sydney IT Fix can help",
+            "Sydney IT Fix publicly lists office networks and Wi-Fi, business equipment, company email, NBN and 4G/5G backup, IT support and on-site troubleshooting. A small business without dedicated IT staff can prepare its device, account, backup and holiday-contact list, then arrange a remote review or Sydney visit around the actual gaps.",
+            "This kind of check confirms the current setup and responsibility boundaries; it is not a compliance certification or a substitute for legal, privacy or specialist security auditing. Tools, scope, response time and fees should be confirmed after assessment."
+          ]
+        ]
+      }
+    }
+  ]
+}
