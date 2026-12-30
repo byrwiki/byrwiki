@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "briefs": [
+    {
+      "date": "2026-12-31",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026",
+      "zh": {
+        "title": "悉尼跨年夜交通：海港大桥 11 点起双向关闭，市区多时段封路",
+        "summary": "Transport for NSW 的跨年安排显示，悉尼 CBD 部分道路从清晨开始分阶段封闭，海港大桥将于 12 月 31 日晚上 11 点至 2027 年 1 月 1 日凌晨 1:30 双向关闭；North Sydney、Milsons Point 和 Pyrmont 也有大范围限制。前往观景点或安排送货、撤场的人应提前查路线，预留更多步行和换乘时间，避免开车进城。"
+      },
+      "en": {
+        "title": "Sydney NYE transport: Harbour Bridge closes both ways from 11 pm",
+        "summary": "Transport for NSW says Sydney CBD roads will close in stages from early morning, with the Harbour Bridge closed in both directions from 11 pm on 31 December to 1:30 am on 1 January 2027. North Sydney, Milsons Point and Pyrmont also have major restrictions. Check the route before leaving, allow extra walking and transfers, and avoid driving into the city where possible."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "source": "NSW Police",
+      "url": "https://www.police.nsw.gov.au/news/news?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwNTA1Lmh0bWwmYWxsPTE%3D",
+      "zh": {
+        "title": "新州警方启动跨年行动，悉尼海港沿线预计约百万人聚集",
+        "summary": "NSW Police 表示，Operation New Year’s Eve 2026 将于 12 月 31 日开始并持续至 2027 年 1 月 1 日，数千名警员将在全州执勤，悉尼海港沿线预计约有一百万人观看烟花。警方提醒尽量乘坐公共交通、提前到达观景点，并注意公共交通和禁酒区的规定。"
+      },
+      "en": {
+        "title": "NSW Police launch New Year's Eve operation as about one million gather around the harbour",
+        "summary": "NSW Police says Operation New Year’s Eve 2026 runs from 31 December to 1 January, with thousands of officers deployed across the state and about one million people expected along Sydney Harbour. Police advise leaving cars at home where possible, arriving early at vantage points and following public-transport and alcohol-free-zone rules."
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "source": "Australian Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/places/nsw/pyrmont/forecast/",
+      "zh": {
+        "title": "悉尼跨年夜最高约 24°C，降雨概率 90% 并可能有雷暴",
+        "summary": "澳大利亚气象局 12 月 31 日预报显示，悉尼地区当天最高约 24°C，下午和傍晚有很高降雨概率，可能出现雷暴；紫外线指数预计达到 12（极高）。户外活动应同时准备雨具、防晒和可撤离方案，出发前重查最新预警。"
+      },
+      "en": {
+        "title": "Sydney New Year's Eve forecast: about 24°C, 90% chance of rain and possible storms",
+        "summary": "The Bureau of Meteorology forecast issued on 31 December puts Sydney's maximum near 24°C, with a 90% chance of rain and possible thunderstorms in the afternoon and evening. The predicted UV Index reaches 12, classified as extreme. Outdoor plans should include rain protection, sun protection and an exit plan, with warnings checked again before departure."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "zh": {
+        "title": "Google 汇总 12 月 AI 更新：Gemini 工作代理扩大到全球企业用户",
+        "summary": "Google 在 12 月 AI 更新汇总中称，面向工作的 Gemini agent 正在全球网页和移动端扩展，可从单一提示框连接企业应用与业务数据，管理员还可纳入 Anthropic 和 OpenAI 模型。对企业用户来说，重点不是立即更换工具，而是先确认数据权限、管理员控制和哪些业务资料允许被调用。"
+      },
+      "en": {
+        "title": "Google says its Gemini work agent is expanding globally",
+        "summary": "In its December AI roundup, Google said the Gemini agent for work is expanding globally on web and mobile, allowing teams to connect enterprise apps and business data from one prompt box, with admin controls that can also include Anthropic and OpenAI models. Businesses should first review data permissions, administrator controls and which information may be connected before changing tools."
+      }
+    }
+  ],
+  "articles": []
+}
