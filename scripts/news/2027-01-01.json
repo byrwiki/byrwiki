@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-01",
+  "briefs": [
+    {
+      "date": "2027-01-01",
+      "source": "NSW Police",
+      "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwNTM3Lmh0bWwmYWxsPTE%3D",
+      "zh": {
+        "title": "悉尼跨年夜逾 16 万人到海港沿线，警方公布行动结果",
+        "summary": "NSW Police 于 2027 年 1 月 1 日凌晨公布，跨年夜悉尼海港沿线约有 16 万多人到场；大雨减少了人流，全州行动中有 56 人以上被捕。警方今早仍在 CBD 及周边维持部署，返程和参加后续活动的人应继续遵守公共交通、禁酒区和现场指引。"
+      },
+      "en": {
+        "title": "More than 160,000 attended Sydney Harbour for NYE as police report operation",
+        "summary": "NSW Police said on 1 January 2027 that more than 160,000 people attended vantage points around Sydney Harbour on New Year's Eve; heavy rain reduced the crowd, and more than 56 arrests were made across the state. Police remained in the CBD and surrounds that morning, so people travelling home or attending follow-on events should continue to follow transport, alcohol-free-zone and venue directions."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "source": "Australian Government Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/nsw/forecasts/sydneywaters.shtml",
+      "zh": {
+        "title": "悉尼水域 1 月 1 日发布强风警告，海上活动需重查预报",
+        "summary": "澳大利亚气象局 1 月 1 日凌晨发布的悉尼港、Pittwater 和 Botany Bay 预报显示，当天有 Strong Wind Warning，上午南风可能达到 20–30 节。海面风浪、阵风和雷雨风险会影响渡轮、划船及海边活动，出发前应查看最新预警和运营方通知。"
+      },
+      "en": {
+        "title": "Strong Wind Warning issued for Sydney waters on 1 January",
+        "summary": "The Bureau of Meteorology forecast issued early on 1 January 2027 carried a Strong Wind Warning for Sydney Harbour, Pittwater and Botany Bay, with southerly winds of 20–30 knots possible in the morning. Wind, wave and storm conditions may affect ferries, boating and foreshore plans, so check the latest warning and operator advice before leaving."
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "source": "Prime Minister of Australia",
+      "url": "https://www.pm.gov.au/media/cheaper-medicines-permanent-free-tafe-and-small-business-support-1-january",
+      "zh": {
+        "title": "澳洲永久 Free TAFE、学生支付和小企业付款规则从 1 月 1 日起变化",
+        "summary": "联邦政府 12 月 31 日公布，永久 Free TAFE 计划从 2027 年 1 月 1 日开始，每年至少支持 10 万个名额；符合条件的学生、学徒和照护者支付也上调。政府还表示，受规则约束的非公司制联邦实体应在 10 个工作日内支付供应商。具体课程和支付资格仍要按官方条件核对。"
+      },
+      "en": {
+        "title": "Permanent Free TAFE, student payments and small-business payment rules begin on 1 January",
+        "summary": "The federal government said on 31 December that permanent Free TAFE starts on 1 January 2027 with at least 100,000 places a year, while some student, apprentice and carer payments rise. It also said non-corporate Commonwealth entities covered by the new procurement rules must pay suppliers within 10 business days. Check the official eligibility and course conditions rather than assuming every student or supplier qualifies."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "source": "Services Australia",
+      "url": "https://www.servicesaustralia.gov.au/some-youth-and-student-payment-rates-increase-from-1-january-2027",
+      "zh": {
+        "title": "部分青年和学生 Centrelink 支付 1 月 1 日自动上调，官方提醒防诈骗",
+        "summary": "Services Australia 表示，部分青年或学生支付从 2027 年 1 月 1 日起上调，符合条件的支付会自动变化，不需要点击链接或重新申请。应直接在 myGov 或 Express Plus Centrelink 中查看金额；不要相信以“调额”为由索要密码、验证码或银行信息的消息。"
+      },
+      "en": {
+        "title": "Some youth and student Centrelink payments rise automatically from 1 January",
+        "summary": "Services Australia says some youth and student payment rates increased from 1 January 2027 and eligible payments will change automatically, with no new application or link to click. Check the amount through myGov or the Express Plus Centrelink app, and treat messages asking for passwords, codes or banking details as potential scams."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486",
+      "zh": {
+        "title": "全球多地 2027 年首日启用新规，AI 聊天机器人监管进入实际执行阶段",
+        "summary": "ABC News 汇总称，纽约州从 1 月 1 日起限制聊天机器人向未成年人提供恋爱陪伴等功能，并要求部分场景验证年龄；美国科罗拉多州也要求在招聘等流程中告知 AI 的实质参与。规则适用范围各不相同，企业使用 AI 时应先确认所在司法辖区、年龄保护和告知义务。"
+      },
+      "en": {
+        "title": "New rules take effect around the world on New Year's Day, including AI chatbot limits",
+        "summary": "ABC News reports that New York State began restricting chatbot romantic-companion features for minors on 1 January and requires age checks for some unsafe features; Colorado also requires notice when AI is materially involved in processes such as recruitment. The rules have different jurisdictions and scopes, so businesses should check local obligations before deploying AI with children or in employment workflows."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "free-tafe-student-payments-sydney-rent-planning-2027",
+      "brand": "zhaofang",
+      "sources": [
+        {
+          "name": "Prime Minister of Australia — Cheaper medicines, permanent free TAFE and small business support from 1 January",
+          "url": "https://www.pm.gov.au/media/cheaper-medicines-permanent-free-tafe-and-small-business-support-1-january"
+        },
+        {
+          "name": "Services Australia — Some youth and student payment rates increase from 1 January",
+          "url": "https://www.servicesaustralia.gov.au/some-youth-and-student-payment-rates-increase-from-1-january-2027"
+        },
+        {
+          "name": "TAFE NSW — Fee-free courses and eligibility",
+          "url": "https://www.tafensw.edu.au/fee-free"
+        },
+        {
+          "name": "找房 — 澳洲留学生租房与生活平台",
+          "url": "https://zhaofang.au/"
+        }
+      ],
+      "zh": {
+        "title": "2027 年悉尼学生规划：Free TAFE 和支付上调，先核对资格再安排租房预算",
+        "summary": "1 月 1 日起，澳洲永久 Free TAFE 计划启动，部分青年和学生支付也自动上调。对准备在悉尼学习或转专业的人，最重要的不是把“免费”或“上调”直接算进预算，而是逐项确认课程、身份、名额和支付资格，再决定租房区域与每月现金流。",
+        "sections": [
+          [
+            "先把“永久计划”和“个人有资格”分开",
+            "联邦政府表示，永久 Free TAFE 每年至少支持 10 万个名额；TAFE NSW 同时说明，2027 年 fee-free 课程仍有资格条件、名额和地点限制，并不保证每个人都能获得免费名额。准备报名的人应直接查看课程页面的 Fee-free 标识、校区、开学时间和申请条件，保留官方确认结果。",
+            "如果你是国际学生、访客或持有临时签证，不要仅凭“Free TAFE”标题判断自己能否申请。课程费用、签证学习限制、保险和身份要求可能由不同规则决定，应向 TAFE NSW 或相关机构核实。"
+          ],
+          [
+            "支付变动要用实际到账额做预算",
+            "Services Australia 表示，部分青年和学生支付从 1 月 1 日自动变化，符合条件的人不需要重新申请。直接在 myGov 或 Express Plus Centrelink 查看你的支付项目和金额，不要把新闻中的统一涨幅当成个人一定会收到的金额。",
+            "把租金、押金、交通、课程材料、电话网络和应急储备分开列出，再用实际到账记录更新现金流。若支付尚未显示，先查看官方账户和资格状态，不要通过陌生短信或社交媒体链接提交资料。"
+          ],
+          [
+            "用校区和通勤倒推租房选择",
+            "课程地点和上课频率会直接影响租金之外的成本。比较房源时，同时记录到校区的通勤时间、换乘次数、最晚回程、网络条件、家具和起租日；短期看起来便宜的房间，如果每天增加很长的通勤，也可能提高总成本。",
+            "找房官网提供按学校、地图、价格、起租日和网络等条件筛选的工具，也列有租房避坑、地址评分和入住支持。它可以帮助把已确认的预算和通勤条件放进筛选流程，但不会替你判断政府支付或 TAFE 资格。"
+          ],
+          [
+            "今年 1 月可以立即做的三步",
+            "第一，打开 TAFE NSW 的 2027 fee-free 页面并保存目标课程的资格和地点信息；第二，在 myGov 核对自己的支付项目，不点击所谓“调额”短信中的链接；第三，按确认后的月度现金流筛选租房，并向中介确认入住日期、费用和合同条款。",
+            "如果资格、课程或支付仍不确定，先把它们标为“未确认”而不是当作收入或减免写进预算。找房平台能协助比较房源、校区和入住安排；教育资助、签证和 Centrelink 资格则应以政府或教育机构的正式答复为准。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Sydney student planning for 2027: check Free TAFE and payment eligibility before setting a rent budget",
+        "summary": "Permanent Free TAFE starts on 1 January and some youth and student payments also change automatically. For anyone planning to study or retrain in Sydney, the practical step is to confirm the course, eligibility, place and payment before choosing a suburb and monthly cash-flow target.",
+        "sections": [
+          [
+            "Separate the permanent programme from your personal eligibility",
+            "The federal government says permanent Free TAFE will support at least 100,000 places each year. TAFE NSW also says 2027 fee-free courses have eligibility, availability and location conditions, and a fee-free place is not guaranteed. Check the course page for the fee-free label, campus, start date and criteria, and keep the official result.",
+            "If you are an international student, visitor or temporary visa holder, do not assume that the words “Free TAFE” mean you qualify. Course fees, visa study conditions, insurance and identity requirements may come from different rules; confirm them with TAFE NSW or the relevant institution."
+          ],
+          [
+            "Budget with the amount you actually receive",
+            "Services Australia says some youth and student payments change from 1 January and eligible payments update automatically. Check the payment type and amount through myGov or the Express Plus Centrelink app rather than treating a general news figure as your personal entitlement.",
+            "Separate rent, bond, transport, course materials, phone and internet costs and an emergency buffer, then update the budget from your actual payment record. If the change is not visible, check the official account and eligibility status; do not submit details through an unfamiliar text or social-media link."
+          ],
+          [
+            "Work backwards from campus and commute",
+            "Course location and attendance frequency affect more than rent. When comparing a room or share house, record commute time, transfers, the last return service, internet conditions, furniture and move-in date alongside the weekly rent. A cheaper room can cost more overall if it adds a long daily commute.",
+            "The Zhaofang website provides filters for school, map, price, move-in date and internet, as well as rental checklists, address scoring and move-in support. It can help turn confirmed budget and commute requirements into a search, but it does not decide government payment or TAFE eligibility."
+          ],
+          [
+            "Three actions to take this January",
+            "First, open the TAFE NSW 2027 fee-free page and save the eligibility and location details for your target course. Second, check the payment item in myGov and avoid links in messages claiming to explain an increase. Third, search for housing using the confirmed monthly cash flow and ask the agent to confirm the move-in date, costs and lease terms.",
+            "If course, eligibility or payment information is still uncertain, mark it as unconfirmed rather than counting it as income or a discount. Zhaofang can help compare listings, campuses and move-in arrangements; education funding, visa and Centrelink eligibility should be confirmed with the government or education provider."
+          ]
+        ]
+      }
+    }
+  ]
+}
