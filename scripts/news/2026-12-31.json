@@ -52,7 +52,91 @@
         "title": "Google says its Gemini work agent is expanding globally",
         "summary": "In its December AI roundup, Google said the Gemini agent for work is expanding globally on web and mobile, allowing teams to connect enterprise apps and business data from one prompt box, with admin controls that can also include Anthropic and OpenAI models. Businesses should first review data permissions, administrator controls and which information may be connected before changing tools."
       }
+    },
+    {
+      "date": "2026-12-31",
+      "source": "Woolworths Group · ASX",
+      "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf",
+      "zh": {
+        "title": "Woolworths 网络事件造成约 10 亿澳元销售影响，线上购物预计 1 月底前恢复",
+        "summary": "Woolworths Group 12 月 31 日向澳交所披露，12 月 8 日至 30 日的网络事件使集团销售额受到约 10 亿澳元影响，其中澳洲食品业务约 8.6 亿澳元；核心运营系统已恢复，澳洲线上购物预计在 2027 年 1 月底前恢复。消费者应通过官方渠道查看服务状态，警惕冒充 Woolworths 或 Everyday Rewards 索要密码、银行信息的消息。"
+      },
+      "en": {
+        "title": "Woolworths says cyber incidents hit sales by about A$1 billion; online shopping targeted for January recovery",
+        "summary": "Woolworths Group told the ASX on 31 December that the cyber incidents affected sales by about A$1 billion between 8 and 30 December, including about A$860 million in Australian Food. Core operational systems are back online and Australian online shopping is expected to return before the end of January 2027. Customers should check official updates and watch for messages impersonating Woolworths or Everyday Rewards that ask for passwords or banking details."
+      }
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "slug": "woolworths-cyber-resilience-small-business",
+      "brand": "sydney-it-fix",
+      "sources": [
+        {
+          "name": "Woolworths Group · ASX — Update on Woolworths Group cyber incidents",
+          "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf"
+        },
+        {
+          "name": "Australian Cyber Security Centre · Small business cyber security handbook",
+          "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook"
+        },
+        {
+          "name": "Sydney IT Fix · Small Business IT Support Sydney",
+          "url": "https://www.sydneyitfix.au/business/managed-it-support"
+        }
+      ],
+      "zh": {
+        "title": "从 Woolworths 网络事件看小企业：恢复能力不是等出事后再补",
+        "summary": "Woolworths 12 月 31 日披露，12 月 8 日至 30 日的网络事件造成约 10 亿澳元销售影响，并预计到 2027 年 1 月底前恢复澳洲线上购物。小企业不一定拥有同样规模的系统，但可以用这次事件检查自己的账号、备份、供应商和业务连续性。",
+        "sections": [
+          [
+            "先区分“系统恢复”和“业务恢复”",
+            "Woolworths 公告称，SAP、仓库管理系统和核心运营云基础设施已经恢复，但库存管理和更广泛的系统恢复仍在推进，线上购物也要到 1 月底前才预计恢复。对小企业来说，电脑能开机、路由器有网，并不代表收款、订单、邮箱、库存和客户沟通都已经恢复。",
+            "把最重要的业务流程列出来：接单、收款、交付、开票、客户通知和员工登录。为每项写下主系统、负责人和临时替代办法，避免只检查一台设备或一个软件。"
+          ],
+          [
+            "用三份清单找出最脆弱的环节",
+            "第一份清单记录域名、邮箱、云盘、财务、POS、路由器、NAS、摄像机和远程管理账号；第二份记录谁拥有管理员权限、是否开启 MFA、最近一次更新和备份时间；第三份记录供应商、保险联系人、ISP、员工和客户在中断时应该收到什么通知。",
+            "澳大利亚网络安全中心建议小企业启用多因素认证、使用唯一密码、及时更新设备和软件，并定期备份且测试恢复。备份要实际恢复一个文件，账号清单也要实际让第二个人按流程找到。"
+          ],
+          [
+            "不要把“临时”和“测试”系统当成低风险",
+            "企业在恢复期间往往需要启用替代流程、临时远程访问或手工记录。这些入口如果没有负责人、期限和关闭计划，可能成为长期遗留风险。临时账号应设置到期时间，远程访问应只开放给需要的人，恢复后再逐项撤销。",
+            "员工收到要求重置密码、付款、安装软件或提供验证码的消息时，应通过已知电话或既有联系人复核，不要直接点击消息里的链接。对外通知也应使用官网、已知邮箱或官方社交账号，避免让客户在混乱中落入钓鱼页面。"
+          ],
+          [
+            "Sydney IT Fix 能在哪一步提供帮助",
+            "Sydney IT Fix 官网公开列出网络与 Wi‑Fi、企业设备、公司邮箱、NBN 与 4G/5G 备份、IT 支持和维护等服务。对没有专职 IT 人员的悉尼小企业，可以先把设备、账号、备份和中断联系人清单整理出来，再安排远程检查或现场支持，确认当前配置和责任边界。",
+            "这类支持可以帮助核对现有环境、备份和网络接入，但不等于合规认证、渗透测试或法律意见；具体范围、响应方式、费用和是否需要专业安全顾问，应在评估后确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "What Woolworths' cyber incident shows small businesses about recovery",
+        "summary": "Woolworths said on 31 December that cyber incidents affected sales by about A$1 billion between 8 and 30 December, with Australian online shopping expected to return by the end of January 2027. A small business will not have the same scale of systems, but it can use the incident to test its accounts, backups, suppliers and continuity plan.",
+        "sections": [
+          [
+            "Separate system recovery from business recovery",
+            "Woolworths said SAP, warehouse management systems and core operational cloud infrastructure are operational again, while inventory management and the wider restoration continue and online shopping is still targeted for the end of January. For a small business, a working computer and an internet connection do not prove that payments, orders, email, stock and customer communications are back.",
+            "List the critical workflows: taking orders, taking payment, delivery, invoicing, customer notices and staff sign-in. For each one, record the main system, owner and temporary fallback so the check does not stop at one device or application."
+          ],
+          [
+            "Use three lists to find the weak points",
+            "The first list should cover domains, email, cloud storage, finance, POS, routers, NAS, cameras and remote-management accounts. The second should record administrator access, MFA, recent updates and backup dates. The third should list suppliers, insurers, the ISP, staff and the messages each group should receive during an outage.",
+            "The Australian Cyber Security Centre recommends MFA, unique passwords, timely updates, regular backups and restore testing for small businesses. Restore one real file, and make sure a second person can find the account and follow the recovery steps."
+          ],
+          [
+            "Do not treat test and temporary systems as low risk",
+            "During recovery, a business may enable alternate workflows, temporary remote access or manual records. Without an owner, expiry date and shutdown plan, those entrances can become permanent forgotten risks. Give temporary accounts an end date, limit remote access to people who need it and remove each exception after recovery.",
+            "When a message asks for a password reset, payment, software installation or verification code, confirm it through a known phone number or existing contact instead of following the message link. Use the official website, known email or verified social account for customer notices so people are not pushed towards phishing pages during confusion."
+          ],
+          [
+            "Where Sydney IT Fix can help",
+            "Sydney IT Fix publicly lists networks and Wi-Fi, business equipment, company email, NBN and 4G/5G backup, IT support and maintenance. A Sydney small business without dedicated IT staff can prepare its device, account, backup and outage-contact lists, then arrange a remote review or site visit to check the current setup and responsibility boundaries.",
+            "This kind of support can help review an existing environment, backup and network access, but it is not a compliance certification, penetration test or legal advice. Confirm scope, response method, fees and whether a specialist security adviser is needed after assessment."
+          ]
+        ]
+      }
+    }
+  ]
 }
