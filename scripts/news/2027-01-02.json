@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-02",
+  "briefs": [
+    {
+      "date": "2027-01-02",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/events/2027/01/bbl-sydney-thunder-v-perth-scorchers",
+      "zh": {
+        "title": "1 月 2 日悉尼多场活动叠加，市区轨道施工影响进出",
+        "summary": "悉尼奥林匹克公园、Moore Park 和 Randwick 今天都有活动；City Circle 以及 Central–Wynyard 区段不运行，部分线路改时刻或由巴士替代。去看 BBL、United Cup、A-League 或 Randwick Race Day 的读者，应提前用 Trip Planner 重排路线并预留换乘时间。"
+      },
+      "en": {
+        "title": "Several Sydney events overlap on 2 January as CBD trackwork changes routes",
+        "summary": "Events are running at Sydney Olympic Park, Moore Park and Randwick today. City Circle services and trains between Central and Wynyard are suspended, while several lines run to changed timetables or use replacement buses. Check Trip Planner early and allow extra time for transfers."
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "source": "Bureau of Meteorology",
+      "url": "https://www.bom.gov.au/places/nsw/barangaroo/forecast/",
+      "zh": {
+        "title": "悉尼周六最高 26°C，紫外线指数预计达极强等级",
+        "summary": "气象局 1 月 1 日晚发布的 Barangaroo/Sydney 预报显示，1 月 2 日局部多云、最高约 26°C、降雨概率 10%，紫外线指数预计达 12（Extreme）。户外活动应按预报时段做好遮阳、防晒和补水，并在出发前重查更新。"
+      },
+      "en": {
+        "title": "Sydney forecast reaches 26°C on Saturday, with an extreme UV index",
+        "summary": "The Bureau of Meteorology forecast issued on Friday night puts Sydney at partly cloudy with a high near 26°C and a 10% chance of rain on 2 January. The predicted UV Index reaches 12, rated Extreme, so plan shade, sun protection and hydration and recheck the forecast before leaving."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+      "zh": {
+        "title": "Google Gemini 3.7 Flash 的新价格阶段从 1 月 1 日生效",
+        "summary": "Google 在模型公告中说明，Gemini 3.7 Flash 的介绍期价格结束后，从 2027 年 1 月 1 日起按每百万 token 1.50 美元输入、7.50 美元输出计费。开发者比较成本时应同时核对模型、上下文长度、缓存和实际用量，不能只看单次演示价格。"
+      },
+      "en": {
+        "title": "Google's Gemini 3.7 Flash pricing phase changes from 1 January",
+        "summary": "Google's model announcement says the introductory pricing ended and the rate from 1 January 2027 is US$1.50 per million input tokens and US$7.50 per million output tokens. Developers comparing costs should also check model choice, context length, caching and actual usage rather than relying on a single demo."
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Google / Kaggle",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "zh": {
+        "title": "Google 与 Kaggle 的免费 AI 评测强化课将于 1 月 25–29 日举行",
+        "summary": "Google 公告称，5 天 AI Evaluation Intensive 将于 2027 年 1 月 25 至 29 日免费进行，内容包括白皮书、播客、代码实验、案例和直播，重点是为 AI agent 建立可重复的评测。想把 AI 从“看起来能用”推进到可验收流程的团队，可先查看课程页面和报名条件。"
+      },
+      "en": {
+        "title": "Google and Kaggle will run a free AI evaluation intensive from 25–29 January",
+        "summary": "Google says the five-day AI Evaluation Intensive will run for free from 25 to 29 January 2027, combining papers, podcasts, codelabs, case studies and livestreams. It focuses on repeatable evaluation for AI agents, useful for teams moving from informal demos to measurable acceptance tests."
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "source": "Transport for NSW · Summer holiday transport",
+      "url": "https://transportnsw.info/news/2026/summer-holiday-transport",
+      "zh": {
+        "title": "1 月周末悉尼 Metro 将增加班次，今天 10 点至 21 点有额外服务",
+        "summary": "Transport for NSW 的假期安排显示，1 月每个周六 10:00–21:00 增加 Metro 服务，部分活动日还会按场馆安排加开班次。不过额外服务不代表所有线路正常，今天的 City Circle 和 Central–Wynyard 施工限制仍需单独查看。"
+      },
+      "en": {
+        "title": "Sydney Metro adds weekend services, including extra trains from 10am to 9pm today",
+        "summary": "Transport for NSW says additional Metro services run on Saturdays in January from 10:00 to 21:00, with further event-specific services where needed. Extra services do not mean every line is normal: today's City Circle and Central–Wynyard trackwork restrictions still apply."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "sydney-january-events-network-plan-2027",
+      "brand": "eventwifi",
+      "sources": [
+        {
+          "name": "Transport for NSW — BBL: Sydney Thunder v Perth Scorchers",
+          "url": "https://transportnsw.info/events/2027/01/bbl-sydney-thunder-v-perth-scorchers"
+        },
+        {
+          "name": "Transport for NSW — A-League Double Header: Sydney FC v Brisbane Roar",
+          "url": "https://transportnsw.info/events/2027/01/league-double-header-sydney-fc-v-brisbane-roar"
+        },
+        {
+          "name": "EventWiFi — Event WiFi Hire & Temporary Internet Australia",
+          "url": "https://eventwifi.au/"
+        },
+        {
+          "name": "EventWiFi — FAQ",
+          "url": "https://eventwifi.au/faq"
+        }
+      ],
+      "zh": {
+        "title": "1 月活动季开始：悉尼场馆怎样把交通、收款和现场网络一起排好？",
+        "summary": "1 月 2 日悉尼多个场馆同时有赛事，轨道施工又改变了部分进出路线。活动方应把观众交通、工作人员进场、EFTPOS/扫码收款和直播网络分别列入运行表，并在开门前完成一次真实环境测试。",
+        "sections": [
+          [
+            "先按场馆和进出时段做运行表",
+            "Transport for NSW 为 Olympic Park 的 BBL 和 Moore Park 的 A-League 都列出了开门、比赛时间和交通限制。City Circle 及 Central–Wynyard 受施工影响，部分线路改道或需要换乘。活动方应把观众提示、供应商进场、设备运输和撤场分别写入同一份时间表，并在当天再次查看 Trip Planner。",
+            "不要只给工作人员一个“到场时间”。把装机、彩排、开门、半场高峰、闭场和撤场分成节点，并指定一名现场人员在交通变化时更新入口和集合点。"
+          ],
+          [
+            "把支付、制作和访客网络拆开",
+            "赛事或活动现场通常同时有收款台、工作人员设备、屏幕/制作设备和观众手机。它们不应默认共用一个开放网络；至少要明确哪些设备负责支付、哪些设备需要稳定上行、哪些只是访客接入，并让场地方确认可用的有线接口和供电位置。",
+            "EventWiFi 的公开说明把支付、工作人员、制作和访客用途作为不同的规划对象，也建议访客网络与支付和制作网络隔离。这里是通用规划原则，不代表该品牌参与了今天的任何活动。"
+          ],
+          [
+            "按上行和高峰人数测试，而不是只看下载速度",
+            "如果有直播，每路直播大约需要 10–20 Mbps 的稳定上行，还要预留余量；同时在线人数和 AP 位置会改变容量。测试应在场馆真实位置进行，让工作人员模拟收款、制作团队推流，并记录主连接中断时备用连接接管的时间。",
+            "现场测试至少覆盖入口、收款台、制作位和观众区。测试结果应记录时间、设备、线路、上行速度、失败现象和切换负责人，方便活动当天快速判断是 Wi‑Fi 覆盖、上游线路还是终端问题。"
+          ],
+          [
+            "什么时候值得提前找临时网络供应商",
+            "当场地方无法确认上行能力、活动需要多路直播、收款台分散在不同区域，或团队没有人负责故障切换时，应在签约后尽早拿平面图和运行表询价。EventWiFi 官网列出活动 Wi‑Fi、临时互联网、直播上行和现场勘察等规划方向；具体设备、线路、值守时间和费用仍需按场地评估确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Sydney's January event season: planning transport, payments and venue internet together",
+        "summary": "Several Sydney venues are hosting events on 2 January while trackwork changes some arrival routes. Organisers should put audience travel, crew load-in, EFTPOS/QR payments and streaming connectivity on separate run-sheet items and test the real setup before doors open.",
+        "sections": [
+          [
+            "Build the run sheet around the venue and access windows",
+            "Transport for NSW lists opening times, event times and travel restrictions for the BBL at Olympic Park and the A-League double header at Moore Park. City Circle and Central–Wynyard restrictions affect some routes. Put audience advice, supplier load-in, equipment delivery and pack-down on the same run sheet, then check Trip Planner again on the day.",
+            "Do not give the crew one generic arrival time. Split the schedule into setup, rehearsal, doors, peak periods, close and pack-down, and nominate one person to update entrances and meeting points if transport changes."
+          ],
+          [
+            "Separate payments, production and guest access",
+            "An event may have payment desks, staff devices, production screens and hundreds of guest phones at the same time. Do not assume they should share one open network. Identify payment terminals, devices that need stable upload, guest access, wired ports and power positions with the venue.",
+            "EventWiFi's public guidance treats payments, staff, production and guest access as separate planning needs and recommends isolating guest Wi-Fi from payment and production networks. This is general planning guidance and does not mean the brand is involved in today's events."
+          ],
+          [
+            "Test for upload and peak demand, not download alone",
+            "A live stream needs roughly 10–20 Mbps of steady upload per stream, with headroom; attendee numbers and access-point locations also change capacity. Test at the real venue positions while staff simulate payments and the production team streams, then record how long the backup takes to take over if the primary link fails.",
+            "Cover the entrance, payment desks, production position and audience area. Record the time, equipment, line, upload result, failure symptoms and switchover owner so the team can distinguish Wi-Fi coverage, upstream capacity and endpoint faults during the event."
+          ],
+          [
+            "When to bring in a temporary network provider",
+            "Seek an early quote against the floor plan and run sheet if the venue cannot confirm upload capacity, the event needs multiple streams, payment desks are spread across the site, or nobody owns the switchover. EventWiFi lists event Wi-Fi, temporary internet, streaming upload and site-survey planning; equipment, connectivity, on-site hours and pricing still need to be assessed for the venue."
+          ]
+        ]
+      }
+    }
+  ]
+}
