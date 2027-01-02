@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-03",
+  "briefs": [
+    {
+      "date": "2026-12-31",
+      "source": "Prime Minister of Australia",
+      "url": "https://www.pm.gov.au/media/cheaper-medicines-permanent-free-tafe-and-small-business-support-1-january",
+      "zh": {
+        "title": "1 月起药品、Free TAFE 和部分小企业付款规则有新变化",
+        "summary": "澳洲政府公布的 1 月 1 日措施包括将一般患者 PBS 处方最高自付额冻结为 25 澳元、继续提供 7.70 澳元优惠卡额度，并启动每年至少 10 万个名额的永久 Free TAFE。向符合条件的非公司联邦实体供货的小企业，付款期限规则也开始要求更快结算；具体资格和州级课程安排仍应以官方页面为准。"
+      },
+      "en": {
+        "title": "January brings changes to medicines, Free TAFE and some small-business payments",
+        "summary": "The Australian Government says the 1 January measures include freezing the maximum PBS co-payment at $25 for general patients and $7.70 for concession cardholders, plus a permanent Free TAFE program with at least 100,000 places a year. Eligible suppliers to non-corporate Commonwealth entities also gain a faster-payment rule; check the official pages for eligibility and state course details."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "source": "Services Australia",
+      "url": "https://www.servicesaustralia.gov.au/news?context=64107&page=0",
+      "zh": {
+        "title": "Centrelink 涨款后，Services Australia 提醒留意冒充官方的诈骗信息",
+        "summary": "Services Australia 在 1 月 1 日的服务更新中提醒，付款调整后可能出现虚假的申请、退款或链接信息。正常的费率变化不要求用户点击陌生链接重新申请；应从 myGov 或 Services Australia 官方网站自行进入账户，发现可疑信息不要提供密码、验证码或银行卡资料。"
+      },
+      "en": {
+        "title": "Services Australia warns about scams after Centrelink payment increases",
+        "summary": "A 1 January Services Australia update warns that fake application, refund or payment messages may follow rate changes. A routine rate increase does not require clicking an unfamiliar link to reapply; open myGov or Services Australia yourself and never provide passwords, codes or card details in response to an unsolicited message."
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "source": "Transport for NSW",
+      "url": "https://transportnsw.info/alerts/details/ems-83172",
+      "zh": {
+        "title": "悉尼 1 月 3 日部分铁路施工，机场和市区行程需重新规划",
+        "summary": "Transport for NSW 的实时提醒显示，1 月 3 日 Cronulla、Waterfall 与 Sydenham 之间由接驳巴士替代列车，City Circle 以及 Central–Wynyard 之间也不运行；前往机场可能需要换乘。携带行李或有无障碍需求的乘客可优先考虑在 Central 换乘，并在出发前重查 Trip Planner。"
+      },
+      "en": {
+        "title": "Sydney trackwork on 3 January affects airport and CBD trips",
+        "summary": "Transport for NSW says buses replace trains between Cronulla, Waterfall and Sydenham on 3 January, while City Circle services and trains between Central and Wynyard are suspended. Airport trips may require a change. Passengers with luggage or accessibility needs should consider changing at Central and recheck Trip Planner before leaving."
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+      "zh": {
+        "title": "Gemini 3.8 Flash 的介绍期价格结束，1 月起按新费率计算",
+        "summary": "Google 的模型公告写明，Gemini 3.8 Flash 的介绍期价格在 2026 年 12 月 31 日结束，2027 年 1 月 1 日起输入为每百万 token 1.50 美元、输出为 7.50 美元。开发者或小团队比较 AI 成本时，应把模型、上下文长度、缓存、调用量和输出长度一起纳入预算，不能只按一次演示估算。"
+      },
+      "en": {
+        "title": "Gemini 3.8 Flash moves to new pricing from 1 January",
+        "summary": "Google’s model announcement says introductory pricing for Gemini 3.8 Flash ended on 31 December 2026, with rates from 1 January 2027 of US$1.50 per million input tokens and US$7.50 per million output tokens. Developers and small teams should budget across model choice, context length, caching, call volume and output length rather than extrapolating from one demo."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "small-business-remote-work-cyber-baseline-2027",
+      "brand": "wangluo",
+      "sources": [
+        {
+          "name": "Prime Minister of Australia — Small-business support from 1 January",
+          "url": "https://www.pm.gov.au/media/cheaper-medicines-permanent-free-tafe-and-small-business-support-1-january"
+        },
+        {
+          "name": "Australian Cyber Security Centre — Cyber security guidance",
+          "url": "https://www.cyber.gov.au/"
+        },
+        {
+          "name": "Wangluo — Business IT and cybersecurity services",
+          "url": "https://wangluo.au/"
+        }
+      ],
+      "zh": {
+        "title": "2027 年小企业开始做远程办公，先建立一份可执行的网络安全基线",
+        "summary": "新年措施关注现金流和技能培训，但小企业真正开始使用云服务、远程登录和 AI 工具后，账号、设备和数据权限也要同步整理。先做一份能验收的基线，比一次性购买复杂系统更容易落地。",
+        "sections": [
+          [
+            "先把账号和设备列清楚",
+            "把员工、承包商和管理员账号分开记录，确认每个账号对应谁、能访问什么、最后一次使用是什么时候。员工离职、设备遗失或项目结束时，能否在当天撤销访问权限，是比“有没有装某个软件”更重要的第一步。",
+            "同时建立设备清单，至少记录电脑、手机、路由器、云盘和关键业务系统。不要把共享密码、个人邮箱和旧设备当成长期的恢复方案。"
+          ],
+          [
+            "把多因素认证和备份变成日常流程",
+            "澳大利亚网络安全中心把实用的账户、更新、备份和诈骗防护建议集中在企业资源中。企业应优先为邮箱、财务、云盘、远程访问和管理员账号开启多因素认证，并确认备份不是与生产设备同一账号、同一地点、同一权限。",
+            "每季度做一次恢复演练：随机找一份文件，验证能否从备份恢复；再检查员工是否知道遇到可疑登录、勒索或付款指令时该联系谁。"
+          ],
+          [
+            "远程访问按业务需要分层",
+            "不是所有员工都需要进入整套内部系统。把公开资料、日常协作、客户文件、财务系统和管理员操作分层，分别规定允许使用的设备、网络和认证方式。公共 Wi-Fi 可以用于普通浏览，但不应成为处理客户资料或网银的默认环境。",
+            "如果使用 AI 工具，也要写清楚哪些客户信息、合同、身份证件或源码不能直接上传，并保留人工复核和撤销权限。这样既能提高效率，也能减少“工具能用但责任不清”的风险。"
+          ],
+          [
+            "什么时候需要外部 IT 协助",
+            "如果企业已经有多地员工、共享账号、临时承包商、远程访问或监控设备，却没有统一清单和离职撤权流程，可以先做一次小范围评估，而不是直接购买一整套产品。Wangluo 官网将企业 IT、Microsoft 365 与身份、网络安全和连续性列为服务方向，可协助梳理现有设备、账号、网络和恢复流程；实际工具、范围与费用需要根据现场和业务系统确认。"
+          ]
+        ]
+      },
+      "en": {
+        "title": "A practical remote-work cyber baseline for small businesses in 2027",
+        "summary": "The new year brings support for cash flow and training, but businesses adopting cloud services, remote access and AI tools also need to organise accounts, devices and data permissions. A testable baseline is easier to implement than buying a complex stack all at once.",
+        "sections": [
+          [
+            "Start with an account and device register",
+            "Record employees, contractors and administrators separately, including who owns each account, what it can access and when it was last used. Being able to revoke access on the day someone leaves, a device is lost or a project ends matters more than simply having a particular app installed.",
+            "Create a device register covering computers, phones, routers, cloud storage and critical business systems. Shared passwords, personal email accounts and old devices should not become permanent recovery plans."
+          ],
+          [
+            "Make MFA and backups routine",
+            "The Australian Cyber Security Centre brings together practical business guidance on accounts, updates, backups and scam protection. Prioritise multi-factor authentication for email, finance, cloud storage, remote access and administrator accounts, and make sure backups do not share the same account, location and permissions as production data.",
+            "Run a recovery exercise each quarter: choose a file and verify it can be restored, then make sure staff know who to contact after a suspicious login, ransomware incident or unusual payment instruction."
+          ],
+          [
+            "Tier remote access by business need",
+            "Not every worker needs access to the full internal environment. Separate public material, routine collaboration, customer files, finance systems and administrator actions, then define which devices, networks and authentication methods are allowed for each. Public Wi-Fi may be fine for ordinary browsing, but it should not be the default environment for customer data or online banking.",
+            "If the business uses AI tools, specify which customer information, contracts, identity documents or source code must not be uploaded, and retain human review and the ability to revoke access. This improves efficiency without leaving responsibility unclear."
+          ],
+          [
+            "When to bring in outside IT help",
+            "A focused assessment is worthwhile when a business already has staff in several locations, shared accounts, temporary contractors, remote access or cameras but no consistent register or offboarding process. Wangluo lists business IT, Microsoft 365 and identity, cybersecurity and continuity among its service areas and can help review devices, accounts, networks and recovery workflows; the actual tools, scope and price should be confirmed against the business environment."
+          ]
+        ]
+      }
+    }
+  ]
+}
